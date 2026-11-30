@@ -1,6 +1,173 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "days": [
+  {
+   "date": "2026-11-30",
+   "label": "30 novembre 2026",
+   "title": "RGSP à Bobo, alphabet tifinagh et alternance en Espagne",
+   "items": [
+    {
+     "h": "La 23e RGSP s’ouvre à Bobo-Dioulasso",
+     "t": "La 23e Rencontre Gouvernement/Secteur privé (RGSP) se tient les 30 novembre et 1er décembre 2026 à Bobo-Dioulasso, couplée à la 7e Semaine de l’industrie burkinabè (SIB), qui dure jusqu’au 4 décembre. La veille, dimanche 29 novembre, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a reçu une délégation de la Chambre de commerce et d’industrie du Burkina (CCI-BF) conduite par Roland Achille Sow.",
+     "q": "Qui préside la délégation consulaire spéciale de la CCI-BF reçue par le Premier ministre le 29 novembre 2026 ? (Roland Achille Sow)",
+     "qcm": {
+      "q": "Qui conduisait la délégation de la CCI-BF reçue par le Premier ministre le 29 novembre 2026 à Bobo-Dioulasso, à la veille de la 23e RGSP ?",
+      "o": [
+       "Serge Gnaniodem Poda",
+       "Idrissa Nassa",
+       "Roland Achille Sow",
+       "Moumouni Zoungrana"
+      ],
+      "a": "C",
+      "e": "Roland Achille Sow préside la délégation consulaire spéciale de la CCI-BF ; Serge Gnaniodem Poda, ministre de l’Industrie, assistait à l’audience."
+     }
+    },
+    {
+     "h": "UEMOA : Zoungrana préside le Cadre de concertation",
+     "t": "À la clôture de la 17e session de la Conférence ministérielle du Cadre de concertation de l’UEMOA sur l’emploi et la formation professionnelle, le 27 novembre 2026 à Diamniadio (Dakar), le ministre burkinabè Pr Moumouni Zoungrana a été désigné président du Cadre de concertation. Un programme avec le BIT vise l’insertion de 100 000 jeunes.",
+     "q": "Quel ministre burkinabè a été porté à la tête du Cadre de concertation de l’UEMOA sur l’emploi le 27 novembre 2026 ? (Pr Moumouni Zoungrana)",
+     "qcm": {
+      "q": "Le Pr Moumouni Zoungrana, désigné le 27 novembre 2026 président du Cadre de concertation de l’UEMOA sur l’emploi et la formation professionnelle, est ministre burkinabè chargé :",
+      "o": [
+       "de l’Enseignement secondaire et de la Formation professionnelle et technique",
+       "de la Fonction publique",
+       "de l’Économie et des Finances",
+       "de la Santé"
+      ],
+      "a": "A",
+      "e": "Moumouni Zoungrana est ministre de l’Enseignement secondaire et de la Formation professionnelle et technique ; la session s’est tenue au CICAD de Diamniadio, près de Dakar."
+     }
+    },
+    {
+     "h": "Langue tamasheq : un alphabet tifinagh de 33 lettres",
+     "t": "Le samedi 28 novembre 2026 à Ouagadougou, la sous-commission nationale de la langue tamasheq, créée en 1992, a présenté le tifinagh, écriture propre aux Kel Tamasheq, comptant 33 caractères, ainsi qu’un premier lexique administratif de 220 mots. Le Burkina recense 59 langues nationales.",
+     "q": "Combien de caractères compte l’alphabet tifinagh présenté par la communauté tamasheq le 28 novembre 2026 à Ouagadougou ? (33)",
+     "qcm": {
+      "q": "Le 28 novembre 2026 à Ouagadougou, la sous-commission nationale de la langue tamasheq a présenté l’alphabet tifinagh. Combien de caractères compte-t-il ?",
+      "o": [
+       "26",
+       "28",
+       "36",
+       "33"
+      ],
+      "a": "D",
+      "e": "L’alphabet tifinagh présenté compte 33 caractères ; un lexique administratif de 220 mots a aussi été conçu."
+     }
+    },
+    {
+     "h": "SIPSIS : cinq priorités pour la santé dans l’AES",
+     "t": "La 2e édition du Salon international des professionnels de santé et de l’intégration des soins (SIPSIS) s’est close le samedi 28 novembre 2026 à Ouagadougou, sous la présidence du ministre de la Santé Robert Lucien Jean-Claude Kargougou, avec 514 participants. Le laboratoire de biologie médicale du Centre Muraz y a été cité comme le premier du Burkina accrédité ISO 15189.",
+     "q": "Quel laboratoire burkinabè est le premier accrédité à la norme ISO 15189, selon le SIPSIS 2026 ? (Le laboratoire de biologie médicale du Centre Muraz)",
+     "qcm": {
+      "q": "Selon les travaux du 2e SIPSIS clos le 28 novembre 2026, quelle structure possède le premier laboratoire de biologie médicale accrédité ISO 15189 au Burkina Faso ?",
+      "o": [
+       "Le CHU Yalgado Ouédraogo",
+       "Le Centre Muraz",
+       "Le CHU Sourô Sanou",
+       "Le Laboratoire national de santé publique"
+      ],
+      "a": "B",
+      "e": "Le laboratoire de biologie médicale du Centre Muraz, à Bobo-Dioulasso, est présenté comme le premier accrédité ISO 15189 au Burkina."
+     }
+    },
+    {
+     "h": "Sports traditionnels : le Niger gagne à Dédougou",
+     "t": "La 2e édition du Grand Meeting des sports traditionnels s’est tenue du 26 au 28 novembre 2026 à Dédougou (région du Bankui), avec environ 300 athlètes du Burkina, du Mali et du Niger en lutte, tir à l’arc et sports équestres. Au classement par équipes, le Niger termine 1er devant le Burkina Faso et le Mali ; le Burkinabè Kévin Mossé remporte la lutte individuelle.",
+     "q": "Quel pays a remporté le classement par équipes du 2e Grand Meeting des sports traditionnels de Dédougou (26-28 novembre 2026) ? (Le Niger)",
+     "qcm": {
+      "q": "Parmi ces disciplines, lesquelles figuraient au programme du 2e Grand Meeting des sports traditionnels de Dédougou (26-28 novembre 2026) ?",
+      "o": [
+       "La lutte",
+       "Le cyclisme",
+       "Le tir à l’arc",
+       "La natation"
+      ],
+      "a": "AC",
+      "e": "Le meeting comportait la lutte, le tir à l’arc et les sports équestres ; le Niger a gagné le classement par équipes."
+     }
+    },
+    {
+     "h": "AES : vers une régulation commune des marchés publics",
+     "t": "Les 26 et 27 novembre 2026 à Ouagadougou, les autorités de régulation de la commande publique du Burkina Faso et du Niger (ARCOP) et du Mali (ARMDS) ont travaillé à un mécanisme commun de coopération au sein de la Confédération des États du Sahel : harmonisation des règles, procédures numériques, prévention des fraudes et traitement des recours.",
+     "q": "Quels pays étaient représentés aux travaux sur la régulation commune des marchés publics de l’AES, les 26 et 27 novembre 2026 à Ouagadougou ? (Burkina Faso, Mali et Niger)",
+     "qcm": {
+      "q": "Comment s’appelle l’autorité malienne de régulation des marchés publics ayant participé aux travaux de l’AES les 26 et 27 novembre 2026 à Ouagadougou ?",
+      "o": [
+       "L’ARCOP",
+       "L’ARMDS",
+       "L’ARCEP",
+       "La DGCMEF"
+      ],
+      "a": "B",
+      "e": "Le Mali était représenté par l’ARMDS (Autorité de régulation des marchés publics et des délégations de service public) ; le Burkina et le Niger, par leur ARCOP."
+     }
+    },
+    {
+     "h": "Espagne : la droite remporte les législatives",
+     "t": "Aux élections générales anticipées du dimanche 29 novembre 2026, le Parti populaire (PP) d’Alberto Núñez Feijóo est arrivé en tête ; avec Vox (Santiago Abascal), il dépasse la majorité absolue de 176 sièges sur 350 au Congrès des députés. Le Premier ministre socialiste sortant Pedro Sánchez (PSOE) a reconnu sa défaite.",
+     "q": "Quel parti est arrivé en tête des élections générales espagnoles du 29 novembre 2026 ? (Le Parti populaire d’Alberto Núñez Feijóo)",
+     "qcm": {
+      "q": "Combien de sièges faut-il pour la majorité absolue au Congrès des députés espagnol, renouvelé le 29 novembre 2026 ?",
+      "o": [
+       "151",
+       "176",
+       "201",
+       "226"
+      ],
+      "a": "B",
+      "e": "Le Congrès compte 350 députés : la majorité absolue est de 176 sièges, dépassée ensemble par le PP et Vox."
+     }
+    },
+    {
+     "h": "Guinée : premières élections régionales",
+     "t": "Le dimanche 29 novembre 2026, la Guinée a organisé ses premières élections des conseillers régionaux, au suffrage indirect : ce sont les conseillers communaux élus le 31 mai 2026 qui votent. Les conseillers régionaux et communaux éliront à leur tour, le 20 décembre 2026, les deux tiers des membres du Sénat créé par la Constitution de septembre 2025.",
+     "q": "Qui étaient les électeurs des premières élections régionales de Guinée, le 29 novembre 2026 ? (Les conseillers communaux)",
+     "qcm": {
+      "q": "Le 29 novembre 2026, la Guinée a tenu ses premières élections régionales. Quelles affirmations sont exactes ?",
+      "o": [
+       "Le scrutin était au suffrage universel direct",
+       "Les électeurs étaient les conseillers communaux",
+       "Elles préparent l’élection des sénateurs prévue le 20 décembre 2026",
+       "Elles ont été reportées à 2028"
+      ],
+      "a": "BC",
+      "e": "Scrutin indirect réservé aux conseillers communaux ; conseillers régionaux et communaux éliront les deux tiers des sénateurs le 20 décembre 2026."
+     }
+    },
+    {
+     "h": "TIDM : l’Argentine déboutée sur le projet Sea Lion",
+     "t": "Le samedi 28 novembre 2026, le Tribunal international du droit de la mer (TIDM) a rejeté la demande de l’Argentine visant à suspendre le projet pétrolier Sea Lion, au nord des îles Malouines (Falkland), estimant que l’affaire ne pouvait être dissociée du différend de souveraineté sur l’archipel.",
+     "q": "Quelle juridiction a rejeté le 28 novembre 2026 la demande argentine contre le projet pétrolier Sea Lion près des Malouines ? (Le Tribunal international du droit de la mer)",
+     "qcm": {
+      "q": "Le Tribunal international du droit de la mer (TIDM), qui s’est prononcé le 28 novembre 2026 sur le projet Sea Lion près des Malouines, a son siège à :",
+      "o": [
+       "La Haye",
+       "Genève",
+       "New York",
+       "Hambourg"
+      ],
+      "a": "D",
+      "e": "Le TIDM, créé par la Convention des Nations unies sur le droit de la mer (Montego Bay, 1982), siège à Hambourg (Allemagne)."
+     }
+    },
+    {
+     "h": "Lewis Pugh traverse le détroit d’Ormuz à la nage",
+     "t": "Selon ONU Info (28 novembre 2026), le nageur britannique Lewis Pugh, Patron des océans de l’ONU, a parcouru à la nage 15 km du détroit d’Ormuz en trois jours, pour alerter sur les dégâts environnementaux du conflit au Moyen-Orient.",
+     "q": "Quel détroit Lewis Pugh a-t-il traversé à la nage, selon ONU Info du 28 novembre 2026 ? (Le détroit d’Ormuz)",
+     "qcm": {
+      "q": "Le détroit d’Ormuz, traversé à la nage par Lewis Pugh (ONU Info, 28 novembre 2026), relie le golfe Persique au :",
+      "o": [
+       "golfe d’Oman",
+       "golfe d’Aden",
+       "golfe de Guinée",
+       "golfe du Mexique"
+      ],
+      "a": "A",
+      "e": "Le détroit d’Ormuz sépare l’Iran de la péninsule arabique (Oman, Émirats) et relie le golfe Persique au golfe d’Oman."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "label": "29 novembre 2026",
@@ -8,147 +175,147 @@
    "items": [
     {
      "h": "AES : vers des achats groupés de médicaments",
-     "t": "Le mercredi 25 novembre 2026 à Ouagadougou, les ministres de la Santé du Burkina (Robert Lucien Jean-Claude Kargougou), du Mali (Assa Badiallo Touré) et du Niger (Garba Hakimi) ont validé trois documents de coopération : un mécanisme d’achat groupé de médicaments et produits de santé, la coordination de la surveillance et de la riposte aux épidémies, et le rapprochement des réglementations pharmaceutiques. Selon la ministre malienne, 90 % des produits de santé de l’espace AES viennent de l’extérieur ; les textes seront soumis aux chefs d’État.",
      "q": "Quelle part des produits de santé de l’espace AES est importée, selon la ministre malienne de la Santé ? (90 %)",
      "qcm": {
-      "q": "Qui est le ministre de la Santé du Niger qui a pris part à la réunion des ministres de la Santé de l’AES à Ouagadougou en novembre 2026 ?",
+      "a": "C",
+      "e": "Garba Hakimi représente le Niger ; Kargougou est le ministre burkinabè, Assa Badiallo Touré la ministre malienne, et Aminata Zerbo/Sabané est ministre burkinabè de la Transition digitale.",
       "o": [
        "Robert Lucien Jean-Claude Kargougou",
        "Assa Badiallo Touré",
        "Garba Hakimi",
        "Aminata Zerbo/Sabané"
       ],
-      "a": "C",
-      "e": "Garba Hakimi représente le Niger ; Kargougou est le ministre burkinabè, Assa Badiallo Touré la ministre malienne, et Aminata Zerbo/Sabané est ministre burkinabè de la Transition digitale."
-     }
+      "q": "Qui est le ministre de la Santé du Niger qui a pris part à la réunion des ministres de la Santé de l’AES à Ouagadougou en novembre 2026 ?"
+     },
+     "t": "Le mercredi 25 novembre 2026 à Ouagadougou, les ministres de la Santé du Burkina (Robert Lucien Jean-Claude Kargougou), du Mali (Assa Badiallo Touré) et du Niger (Garba Hakimi) ont validé trois documents de coopération : un mécanisme d’achat groupé de médicaments et produits de santé, la coordination de la surveillance et de la riposte aux épidémies, et le rapprochement des réglementations pharmaceutiques. Selon la ministre malienne, 90 % des produits de santé de l’espace AES viennent de l’extérieur ; les textes seront soumis aux chefs d’État."
     },
     {
      "h": "3 014 VDP bientôt en reconversion",
-     "t": "Le mercredi 25 novembre 2026 à Ouagadougou, la Brigade des volontaires pour la défense de la patrie (BVDP) et l’établissement public Burkina Suudu Bawdè (BSB) ont signé un accord pour former et réinsérer 3 014 VDP en fin d’engagement, dans plus de 40 filières réparties sur 26 sites. La filière la plus demandée est l’embouche bovine (914 bénéficiaires).",
      "q": "Combien de VDP en fin d’engagement seront formés grâce à l’accord BVDP – Burkina Suudu Bawdè ? (3 014)",
      "qcm": {
-      "q": "Quelles affirmations sur l’accord BVDP – Burkina Suudu Bawdè du 25 novembre 2026 sont exactes ?",
+      "a": "AB",
+      "e": "L’accord vise 3 014 VDP dans plus de 40 filières sur 26 sites, et l’embouche bovine est la filière la plus demandée.",
       "o": [
        "Il concerne 3 014 VDP en fin d’engagement",
        "La formation porte sur plus de 40 filières",
        "La formation a lieu sur un site unique à Ouagadougou",
        "La filière la plus demandée est l’informatique"
       ],
-      "a": "AB",
-      "e": "L’accord vise 3 014 VDP dans plus de 40 filières sur 26 sites, et l’embouche bovine est la filière la plus demandée."
-     }
+      "q": "Quelles affirmations sur l’accord BVDP – Burkina Suudu Bawdè du 25 novembre 2026 sont exactes ?"
+     },
+     "t": "Le mercredi 25 novembre 2026 à Ouagadougou, la Brigade des volontaires pour la défense de la patrie (BVDP) et l’établissement public Burkina Suudu Bawdè (BSB) ont signé un accord pour former et réinsérer 3 014 VDP en fin d’engagement, dans plus de 40 filières réparties sur 26 sites. La filière la plus demandée est l’embouche bovine (914 bénéficiaires)."
     },
     {
      "h": "7e Forum international sino-burkinabè",
-     "t": "La 7e édition du Forum international sino-burkinabè s’est tenue les 26 et 27 novembre 2026 à l’Université libre du Burkina (ULB), à Ouagadougou, sur le thème « Échanges culturels et humains sino-burkinabè : quelle coopération dans un contexte de révolution ? ». Organisée par le Club des jeunes pour la promotion de la coopération sino-burkinabè (CJPC-BF), elle avait pour parrain l’ambassadeur de Chine, Zhao Deyong.",
      "q": "Quelle édition du Forum international sino-burkinabè s’est tenue en novembre 2026 ? (la 7e)",
      "qcm": {
-      "q": "Qui était le parrain de la 7e édition du Forum international sino-burkinabè (26-27 novembre 2026) ?",
+      "a": "B",
+      "e": "L’ambassadeur de Chine, Zhao Deyong, était le parrain de cette édition organisée par le CJPC-BF à l’ULB.",
       "o": [
        "Le recteur de l’Université Joseph Ki-Zerbo",
        "L’ambassadeur de Chine au Burkina, Zhao Deyong",
        "Le ministre des Affaires étrangères, Karamoko Jean Marie Traoré",
        "Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo"
       ],
-      "a": "B",
-      "e": "L’ambassadeur de Chine, Zhao Deyong, était le parrain de cette édition organisée par le CJPC-BF à l’ULB."
-     }
+      "q": "Qui était le parrain de la 7e édition du Forum international sino-burkinabè (26-27 novembre 2026) ?"
+     },
+     "t": "La 7e édition du Forum international sino-burkinabè s’est tenue les 26 et 27 novembre 2026 à l’Université libre du Burkina (ULB), à Ouagadougou, sur le thème « Échanges culturels et humains sino-burkinabè : quelle coopération dans un contexte de révolution ? ». Organisée par le Club des jeunes pour la promotion de la coopération sino-burkinabè (CJPC-BF), elle avait pour parrain l’ambassadeur de Chine, Zhao Deyong."
     },
     {
      "h": "Foire « Pépites d’entreprises » au CENASA",
-     "t": "Du 27 au 29 novembre 2026, le Centre national des arts, du spectacle et de l’audiovisuel (CENASA), à Ouagadougou, accueille la foire de la 7e édition de « Pépites d’entreprises », programme de la chaîne de télévision BF1 : 400 jeunes entrepreneurs, formés pendant dix mois, y exposent leurs produits.",
      "q": "Quelle chaîne de télévision porte le programme « Pépites d’entreprises » ? (BF1)",
      "qcm": {
-      "q": "Combien de jeunes entrepreneurs exposent à la foire « Pépites d’entreprises » au CENASA (27-29 novembre 2026) ?",
+      "a": "C",
+      "e": "La 7e édition de Pépites d’entreprises met en avant 400 jeunes entrepreneurs formés pendant dix mois.",
       "o": [
        "100",
        "250",
        "400",
        "1 000"
       ],
-      "a": "C",
-      "e": "La 7e édition de Pépites d’entreprises met en avant 400 jeunes entrepreneurs formés pendant dix mois."
-     }
+      "q": "Combien de jeunes entrepreneurs exposent à la foire « Pépites d’entreprises » au CENASA (27-29 novembre 2026) ?"
+     },
+     "t": "Du 27 au 29 novembre 2026, le Centre national des arts, du spectacle et de l’audiovisuel (CENASA), à Ouagadougou, accueille la foire de la 7e édition de « Pépites d’entreprises », programme de la chaîne de télévision BF1 : 400 jeunes entrepreneurs, formés pendant dix mois, y exposent leurs produits."
     },
     {
      "h": "Universités : le siège de l’Université virtuelle inauguré",
-     "t": "Le jeudi 26 novembre 2026 à Ouagadougou, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a inauguré une série d’infrastructures universitaires : le siège de l’Université virtuelle, deux espaces numériques ouverts, de nouveaux bâtiments à l’École polytechnique de Ouagadougou et un amphithéâtre à l’Université Joseph Ki-Zerbo.",
      "q": "Quel siège universitaire le Premier ministre a-t-il inauguré le 26 novembre 2026 ? (celui de l’Université virtuelle)",
      "qcm": {
-      "q": "Quelles infrastructures le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a-t-il inaugurées le 26 novembre 2026 à Ouagadougou ?",
+      "a": "AB",
+      "e": "Le 26 novembre, le Premier ministre a inauguré à Ouagadougou le siège de l’Université virtuelle et un amphithéâtre à l’Université Joseph Ki-Zerbo, entre autres.",
       "o": [
        "Le siège de l’Université virtuelle",
        "Un amphithéâtre à l’Université Joseph Ki-Zerbo",
        "Un hôpital universitaire à Bobo-Dioulasso",
        "Un nouveau stade de football à Koudougou"
       ],
-      "a": "AB",
-      "e": "Le 26 novembre, le Premier ministre a inauguré à Ouagadougou le siège de l’Université virtuelle et un amphithéâtre à l’Université Joseph Ki-Zerbo, entre autres."
-     }
+      "q": "Quelles infrastructures le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a-t-il inaugurées le 26 novembre 2026 à Ouagadougou ?"
+     },
+     "t": "Le jeudi 26 novembre 2026 à Ouagadougou, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a inauguré une série d’infrastructures universitaires : le siège de l’Université virtuelle, deux espaces numériques ouverts, de nouveaux bâtiments à l’École polytechnique de Ouagadougou et un amphithéâtre à l’Université Joseph Ki-Zerbo."
     },
     {
      "h": "Mali : statistique, or et découpage au Conseil des ministres",
-     "t": "Le vendredi 27 novembre 2026, le Conseil des ministres présidé à Koulouba par le général d’armée Assimi Goïta a approuvé le 4e Schéma directeur de la statistique 2026-2030 et attribué à Roscan Gold Mali SARL un permis d’exploitation de grande mine d’or à Kandiolé-Nord (cercle de Kéniéba, région de Kayes), pour 12 ans au maximum. Selon les projections issues du 5e Recensement général de la population présentées au même Conseil, le Mali compte 19 régions, 159 cercles et 815 communes.",
      "q": "Dans quelle région malienne se trouve le nouveau permis de grande mine d’or de Kandiolé-Nord ? (Kayes)",
      "qcm": {
-      "q": "Selon le Conseil des ministres malien du 27 novembre 2026, combien de régions compte le Mali ?",
+      "a": "A",
+      "e": "Le communiqué indique 19 régions, 159 cercles, 815 communes et 7 arrondissements dans le district de Bamako.",
       "o": [
        "19",
        "8",
        "10",
        "22"
       ],
-      "a": "A",
-      "e": "Le communiqué indique 19 régions, 159 cercles, 815 communes et 7 arrondissements dans le district de Bamako."
-     }
+      "q": "Selon le Conseil des ministres malien du 27 novembre 2026, combien de régions compte le Mali ?"
+     },
+     "t": "Le vendredi 27 novembre 2026, le Conseil des ministres présidé à Koulouba par le général d’armée Assimi Goïta a approuvé le 4e Schéma directeur de la statistique 2026-2030 et attribué à Roscan Gold Mali SARL un permis d’exploitation de grande mine d’or à Kandiolé-Nord (cercle de Kéniéba, région de Kayes), pour 12 ans au maximum. Selon les projections issues du 5e Recensement général de la population présentées au même Conseil, le Mali compte 19 régions, 159 cercles et 815 communes."
     },
     {
      "h": "Ouganda : premier essai africain d’un vaccin ARNm contre Ebola",
-     "t": "Le vendredi 27 novembre 2026, l’Uganda Virus Research Institute a lancé avec le laboratoire Moderna le premier essai clinique africain (phase I) d’un vaccin à ARNm contre le virus Ebola de souche Bundibugyo, avec 224 volontaires sains âgés de 1 à 65 ans. Cette souche est à l’origine de l’épidémie qui touche la RDC depuis mai 2026.",
      "q": "Quelle souche du virus Ebola vise l’essai de vaccin à ARNm lancé en Ouganda le 27 novembre 2026 ? (Bundibugyo)",
      "qcm": {
-      "q": "Quelles affirmations sur l’essai vaccinal lancé en Ouganda le 27 novembre 2026 sont exactes ?",
+      "a": "ABC",
+      "e": "L’essai de phase I porte sur un vaccin à ARNm de Moderna contre Ebola Bundibugyo, pas sur le paludisme.",
       "o": [
        "Il teste un vaccin à ARNm",
        "Il vise la souche Bundibugyo du virus Ebola",
        "Il est mené avec le laboratoire Moderna",
        "Il vise le parasite du paludisme"
       ],
-      "a": "ABC",
-      "e": "L’essai de phase I porte sur un vaccin à ARNm de Moderna contre Ebola Bundibugyo, pas sur le paludisme."
-     }
+      "q": "Quelles affirmations sur l’essai vaccinal lancé en Ouganda le 27 novembre 2026 sont exactes ?"
+     },
+     "t": "Le vendredi 27 novembre 2026, l’Uganda Virus Research Institute a lancé avec le laboratoire Moderna le premier essai clinique africain (phase I) d’un vaccin à ARNm contre le virus Ebola de souche Bundibugyo, avec 224 volontaires sains âgés de 1 à 65 ans. Cette souche est à l’origine de l’épidémie qui touche la RDC depuis mai 2026."
     },
     {
      "h": "Taïwan : Chiang Wan-an réélu maire de Taipei",
-     "t": "Lors des élections locales du samedi 28 novembre 2026 à Taïwan, le maire sortant de Taipei, Chiang Wan-an (Kuomintang, KMT), a été réélu pour un second mandat face à Puma Shen, du Parti démocrate progressiste (DPP) au pouvoir, qui a reconnu sa défaite ; le DPP a toutefois progressé au niveau national.",
      "q": "Qui a été réélu maire de Taipei le 28 novembre 2026 ? (Chiang Wan-an)",
      "qcm": {
-      "q": "À quel parti appartient Chiang Wan-an, réélu maire de Taipei le 28 novembre 2026 ?",
+      "a": "B",
+      "e": "Chiang Wan-an est membre du Kuomintang, principal parti d’opposition ; son adversaire Puma Shen était le candidat du DPP au pouvoir.",
       "o": [
        "Parti démocrate progressiste (DPP)",
        "Kuomintang (KMT)",
        "Parti communiste chinois",
        "Parti du peuple de Taïwan (TPP)"
       ],
-      "a": "B",
-      "e": "Chiang Wan-an est membre du Kuomintang, principal parti d’opposition ; son adversaire Puma Shen était le candidat du DPP au pouvoir."
-     }
+      "q": "À quel parti appartient Chiang Wan-an, réélu maire de Taipei le 28 novembre 2026 ?"
+     },
+     "t": "Lors des élections locales du samedi 28 novembre 2026 à Taïwan, le maire sortant de Taipei, Chiang Wan-an (Kuomintang, KMT), a été réélu pour un second mandat face à Puma Shen, du Parti démocrate progressiste (DPP) au pouvoir, qui a reconnu sa défaite ; le DPP a toutefois progressé au niveau national."
     },
     {
      "h": "Espagne : élections générales anticipées",
-     "t": "Ce dimanche 29 novembre 2026, plus de 38,6 millions d’électeurs espagnols sont appelés aux urnes pour des élections générales anticipées, convoquées le 5 octobre par le président du gouvernement, le socialiste Pedro Sánchez. Ses principaux adversaires sont Alberto Núñez Feijóo (Parti populaire) et Santiago Abascal (Vox).",
      "q": "Qui a convoqué les élections générales anticipées du 29 novembre 2026 en Espagne ? (Pedro Sánchez)",
      "qcm": {
-      "q": "À quel parti appartient Pedro Sánchez, président du gouvernement espagnol ?",
+      "a": "D",
+      "e": "Pedro Sánchez dirige le PSOE ; le PP est le parti d’Alberto Núñez Feijóo et Vox celui de Santiago Abascal.",
       "o": [
        "Parti populaire (PP)",
        "Vox",
        "Podemos",
        "Parti socialiste ouvrier espagnol (PSOE)"
       ],
-      "a": "D",
-      "e": "Pedro Sánchez dirige le PSOE ; le PP est le parti d’Alberto Núñez Feijóo et Vox celui de Santiago Abascal."
-     }
+      "q": "À quel parti appartient Pedro Sánchez, président du gouvernement espagnol ?"
+     },
+     "t": "Ce dimanche 29 novembre 2026, plus de 38,6 millions d’électeurs espagnols sont appelés aux urnes pour des élections générales anticipées, convoquées le 5 octobre par le président du gouvernement, le socialiste Pedro Sánchez. Ses principaux adversaires sont Alberto Núñez Feijóo (Parti populaire) et Santiago Abascal (Vox)."
     }
    ]
   },
@@ -2041,173 +2208,6 @@
       "q": "Quelle organisation a adopté, le 16 novembre 1995, la Déclaration de principes sur la tolérance, à l’origine de la journée internationale du 16 novembre ?"
      },
      "t": "Le 16 novembre est la Journée internationale de la tolérance, proclamée par les Nations unies ; cette date rappelle l’adoption par l’UNESCO, le 16 novembre 1995, de la Déclaration de principes sur la tolérance."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-15",
-   "label": "15 novembre 2026",
-   "title": "AES, Étalons et sommet de la Francophonie",
-   "items": [
-    {
-     "h": "Conseil des ministres de l’AES à Ouagadougou",
-     "q": "Quelle ville a accueilli la session extraordinaire du Conseil des ministres de l’AES des 11 et 12 novembre 2026 ? (Ouagadougou)",
-     "qcm": {
-      "a": "B",
-      "e": "Les ministres ont fait le bilan de la feuille de route de l’An II de la Confédération, adoptée en février 2026.",
-      "o": [
-       "Adopter une monnaie commune",
-       "Évaluer la mise en œuvre de la feuille de route de l’An II",
-       "Élire un nouveau président de la Confédération",
-       "Admettre un quatrième État membre"
-      ],
-      "q": "Quel était l’objet principal de la session du Conseil des ministres de l’AES des 11 et 12 novembre 2026 ?"
-     },
-     "t": "Les 11 et 12 novembre 2026, une session extraordinaire du Conseil des ministres de la Confédération AES s’est tenue à Ouagadougou pour évaluer la mise en œuvre de la feuille de route de l’An II, adoptée en février 2026. Elle était présidée par le général Célestin Simporé, ministre d’État, ministre de la Guerre et de la Défense patriotique."
-    },
-    {
-     "h": "Les trois piliers de l’AES",
-     "q": "Qui assure la présidence de la Confédération AES en novembre 2026 ? (Le capitaine Ibrahim Traoré)",
-     "qcm": {
-      "a": "ACD",
-      "e": "Les trois piliers de l’AES sont la Défense-Sécurité, la Diplomatie et le Développement.",
-      "o": [
-       "La Défense et la Sécurité",
-       "La Monnaie et la Banque centrale",
-       "La Diplomatie",
-       "Le Développement"
-      ],
-      "q": "Parmi les propositions suivantes, lesquelles sont des piliers de la Confédération AES ?"
-     },
-     "t": "Avant la session ministérielle des 11 et 12 novembre 2026, les hauts fonctionnaires des trois piliers de la Confédération AES se sont réunis : Défense et Sécurité, Diplomatie, et Développement. La session a aussi adopté une motion spéciale de remerciement au capitaine Ibrahim Traoré, président de la Confédération."
-    },
-    {
-     "h": "Étalons 1-0 Mauritanie",
-     "q": "Qui a marqué le but de la victoire du Burkina Faso contre la Mauritanie le 13 novembre 2026 ? (Elohim Kaboré)",
-     "qcm": {
-      "a": "D",
-      "e": "Le match de la 3e journée des éliminatoires de la CAN 2027 s’est joué au stade du 4-Août de Ouagadougou.",
-      "o": [
-       "Stade Wobi de Bobo-Dioulasso",
-       "Stade municipal de Ouagadougou",
-       "Stade Sangoulé Lamizana",
-       "Stade du 4-Août de Ouagadougou"
-      ],
-      "q": "Dans quel stade les Étalons ont-ils battu la Mauritanie (1-0) le 13 novembre 2026 ?"
-     },
-     "t": "Le 13 novembre 2026, au stade du 4-Août de Ouagadougou, le Burkina Faso a battu la Mauritanie 1-0 lors de la 3e journée des éliminatoires de la CAN 2027 (groupe F), grâce à un but d’Elohim Kaboré dans le temps additionnel (90e+4). Les Étalons comptent 7 points, à égalité avec le Bénin."
-    },
-    {
-     "h": "4e Semaine du cinéma sino-burkinabè",
-     "q": "Combien de films sont programmés à la 4e Semaine du cinéma sino-burkinabè ? (14 films)",
-     "qcm": {
-      "a": "A",
-      "e": "L’ABCA, qui intègre désormais le FESPACO, organise l’événement en partenariat avec l’ambassade de Chine.",
-      "o": [
-       "L’Agence burkinabè de la cinématographie et de l’audiovisuel (ABCA)",
-       "Le Bureau burkinabè du droit d’auteur (BBDA)",
-       "Le Conseil supérieur de la communication (CSC)",
-       "La Radiodiffusion Télévision du Burkina (RTB)"
-      ],
-      "q": "Quelle structure burkinabè organise la 4e Semaine du cinéma sino-burkinabè (12-15 novembre 2026) avec l’ambassade de Chine ?"
-     },
-     "t": "La 4e Semaine du cinéma sino-burkinabè se tient du 12 au 15 novembre 2026 à Ouagadougou et Bobo-Dioulasso, avec 14 films (7 chinois et 7 burkinabè). Organisée par l’ABCA avec l’ambassade de Chine, elle a pour thème « Échanges culturels et humains sino-africains »."
-    },
-    {
-     "h": "AES : cinq chantiers numériques",
-     "q": "Lors de quel événement les conventions numériques de l’AES doivent-elles être signées ? (La Semaine du Numérique, 24-27 novembre 2026)",
-     "qcm": {
-      "a": "A",
-      "e": "Dr Aminata Zerbo/Sabané est la ministre de la Transition digitale, des Postes et des Communications électroniques.",
-      "o": [
-       "Dr Aminata Zerbo/Sabané",
-       "Pr Aminata Ouédraogo",
-       "Dr Fatoumata Traoré",
-       "Mme Rasmata Kaboré"
-      ],
-      "q": "Quelle est la ministre burkinabè de la Transition digitale, des Postes et des Communications électroniques citée lors de cette rencontre AES ?"
-     },
-     "t": "Réunis à Ouagadougou du 3 au 5 novembre 2026, les experts et ministres du numérique du Burkina, du Mali et du Niger ont préparé cinq chantiers communs, dont l’interconnexion des infrastructures, l’achat groupé de bande passante Internet et un dispositif régional de réponse aux incidents informatiques. Les conventions doivent être signées lors de la Semaine du Numérique, du 24 au 27 novembre 2026."
-    },
-    {
-     "h": "20e Sommet de la Francophonie",
-     "q": "Dans quelle ville se tient le 20e Sommet de la Francophonie ? (Phnom Penh, Cambodge)",
-     "qcm": {
-      "a": "C",
-      "e": "La Rwandaise Louise Mushikiwabo dirige l’OIF depuis 2018 ; Michaëlle Jean l’a précédée.",
-      "o": [
-       "Michaëlle Jean",
-       "Ngozi Okonjo-Iweala",
-       "Louise Mushikiwabo",
-       "Nkosazana Dlamini-Zuma"
-      ],
-      "q": "Qui est la secrétaire générale sortante de l’OIF, candidate à un troisième mandat au sommet de Phnom Penh ?"
-     },
-     "t": "Le 20e Sommet de la Francophonie se tient les 15 et 16 novembre 2026 à Phnom Penh (Cambodge), sur le thème « Réinvestir dans la paix pour une prospérité partagée et une stabilité durable ». La Rwandaise Louise Mushikiwabo, secrétaire générale de l’OIF depuis 2018, y brigue un troisième mandat."
-    },
-    {
-     "h": "Clôture des JOJ Dakar 2026",
-     "q": "Quel pays a terminé premier au tableau des médailles des JOJ Dakar 2026 ? (La Chine)",
-     "qcm": {
-      "a": "B",
-      "e": "L’Égypte a fini 4e avec 6 médailles d’or, devant l’Éthiopie (5e) et le Sénégal (6e).",
-      "o": [
-       "Le Sénégal",
-       "L’Égypte",
-       "Le Kenya",
-       "L’Éthiopie"
-      ],
-      "q": "Quelle nation africaine a terminé la mieux classée au tableau des médailles des JOJ Dakar 2026 ?"
-     },
-     "t": "Les Jeux olympiques de la jeunesse de Dakar 2026, premier événement olympique organisé en Afrique, se sont achevés le 13 novembre 2026. La Chine termine en tête du tableau des médailles (18 en or) ; l’Égypte est la première nation africaine (4e) et le Sénégal, pays hôte, 6e."
-    },
-    {
-     "h": "Jensen Huang quitte Nvidia",
-     "q": "Qui assure l’intérim à la tête de Nvidia après la démission de Jensen Huang ? (Colette Kress)",
-     "qcm": {
-      "a": "D",
-      "e": "Nvidia a été cofondée en 1993 ; Jensen Huang l’a dirigée pendant 33 ans.",
-      "o": [
-       "1984",
-       "1998",
-       "2004",
-       "1993"
-      ],
-      "q": "En quelle année Jensen Huang a-t-il cofondé Nvidia, qu’il a quittée le 12 novembre 2026 ?"
-     },
-     "t": "Le 12 novembre 2026, Jensen Huang, cofondateur de Nvidia en 1993, a démissionné de la direction du géant américain des puces, avec effet immédiat, après 33 ans à sa tête. La directrice financière Colette Kress assure l’intérim."
-    },
-    {
-     "h": "Léon XIV au Pérou",
-     "q": "De quel diocèse péruvien le pape Léon XIV a-t-il été évêque de 2015 à 2023 ? (Chiclayo)",
-     "qcm": {
-      "a": "B",
-      "e": "Robert Francis Prevost a été élu pape le 8 mai 2025 sous le nom de Léon XIV ; le 21 avril 2025 est la date du décès du pape François.",
-      "o": [
-       "21 avril 2025",
-       "8 mai 2025",
-       "13 mars 2013",
-       "18 mai 2025"
-      ],
-      "q": "Quelle est la date de l’élection du pape Léon XIV ?"
-     },
-     "t": "Le pape Léon XIV effectue du 11 au 16 novembre 2026 son premier voyage apostolique au Pérou depuis son élection le 8 mai 2025, avec des étapes à Lima, Chiclayo, Cusco et Pucallpa. Avant son élection, Robert Francis Prevost avait été évêque de Chiclayo de 2015 à 2023."
-    },
-    {
-     "h": "Sommet de l’APEC à Shenzhen",
-     "q": "Combien d’économies membres compte l’APEC ? (21)",
-     "qcm": {
-      "a": "C",
-      "e": "La Chine accueille l’APEC en 2026 et la réunion des dirigeants a lieu à Shenzhen.",
-      "o": [
-       "Shanghai",
-       "Pékin",
-       "Shenzhen",
-       "Canton"
-      ],
-      "q": "Dans quelle ville chinoise se tient la réunion des dirigeants de l’APEC les 18 et 19 novembre 2026 ?"
-     },
-     "t": "Les dirigeants des 21 économies membres du Forum de coopération économique Asie-Pacifique (APEC) se réunissent les 18 et 19 novembre 2026 à Shenzhen, en Chine, pays hôte de l’APEC en 2026."
     }
    ]
   }
