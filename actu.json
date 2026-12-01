@@ -1,6 +1,173 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "days": [
+  {
+   "date": "2026-12-01",
+   "label": "mardi 1er décembre 2026",
+   "title": "Parenté à plaisanterie à l’UNESCO, promotion « Relance » et procès Duterte",
+   "items": [
+    {
+     "h": "Parenté à plaisanterie : dossier AES examiné par l’UNESCO",
+     "t": "La 21e session du Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel de l’UNESCO se tient du 30 novembre au 5 décembre 2026 à Xiamen (Chine), sous la présidence du vice-ministre chinois Gao Zheng. Le mercredi 2 décembre 2026, elle examine la candidature commune du Burkina Faso, du Mali et du Niger pour les « pratiques et expressions liées à la parenté et l’alliance à plaisanterie », défendue par le ministre Pingdwendé Gilbert Ouédraogo.",
+     "q": "Dans quelle ville chinoise se tient la 21e session du Comité du patrimoine culturel immatériel de l’UNESCO (30 novembre – 5 décembre 2026) ? (Xiamen)",
+     "qcm": {
+      "q": "Quelle pratique le Burkina Faso, le Mali et le Niger présentent-ils ensemble à l’UNESCO lors de la 21e session du Comité du patrimoine immatériel (Xiamen, 2026) ?",
+      "o": [
+       "Le Fespaco",
+       "La parenté et l’alliance à plaisanterie",
+       "Le Faso Danfani",
+       "La Semaine nationale de la culture"
+      ],
+      "a": "B",
+      "e": "La candidature commune des trois pays de l’AES porte sur les pratiques et expressions liées à la parenté et l’alliance à plaisanterie, examinée le 2 décembre 2026."
+     }
+    },
+    {
+     "h": "IFPB : 943 lauréats pour la promotion « Relance »",
+     "t": "Le samedi 28 novembre 2026 à Ouagadougou, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a présidé la sortie de la 2e promotion de l’Institut des finances publiques du Burkina (IFPB), baptisée « Relance » : 943 lauréats (391 du cycle A, 300 du cycle B, 252 du cycle C). Le directeur général de l’IFPB est Barthélemy Dabré.",
+     "q": "Quel nom porte la 2e promotion de l’Institut des finances publiques du Burkina, sortie le 28 novembre 2026 ? (Relance)",
+     "qcm": {
+      "q": "Combien de lauréats compte la promotion « Relance » de l’IFPB, sortie le 28 novembre 2026 ?",
+      "o": [
+       "700",
+       "877",
+       "1 200",
+       "943"
+      ],
+      "a": "D",
+      "e": "La 2e promotion de l’IFPB, baptisée « Relance », compte 943 lauréats répartis entre les cycles A, B et C."
+     }
+    },
+    {
+     "h": "VIH : campagne nationale de dépistage jusqu’au 8 décembre",
+     "t": "Le ministère de la Santé a lancé le 26 novembre 2026 une campagne nationale de conseil et de dépistage volontaire du VIH, couplée au dépistage de la syphilis, jusqu’au 8 décembre 2026, avec un objectif de 150 000 personnes. Le Burkina compte environ 90 000 personnes vivant avec le VIH et une prévalence de 0,5 %.",
+     "q": "Quelle est la prévalence du VIH au Burkina Faso citée lors de la campagne de dépistage de novembre-décembre 2026 ? (0,5 %)",
+     "qcm": {
+      "q": "Quelles affirmations sur la campagne de dépistage lancée au Burkina le 26 novembre 2026 sont exactes ?",
+      "o": [
+       "Elle dure jusqu’au 8 décembre 2026",
+       "Elle vise 1,5 million de personnes",
+       "Elle couple le dépistage du VIH et de la syphilis",
+       "Elle est réservée aux femmes enceintes"
+      ],
+      "a": "AC",
+      "e": "La campagne, ouverte à tous, court du 26 novembre au 8 décembre 2026, vise 150 000 personnes et associe dépistage du VIH et de la syphilis."
+     }
+    },
+    {
+     "h": "Diaspora : 1re session du conseil de la SNGD",
+     "t": "Le lundi 30 novembre 2026 à Ouagadougou, le ministère des Affaires étrangères a tenu la première session du conseil d’orientation et de supervision de la Stratégie nationale de gestion de la diaspora (SNGD) 2025-2029, adoptée en avril 2025. Plus de 15,8 milliards de F CFA sont à mobiliser sur trois ans.",
+     "q": "Quelle période couvre la Stratégie nationale de gestion de la diaspora (SNGD) du Burkina ? (2025-2029)",
+     "qcm": {
+      "q": "Quelle est la période couverte par la Stratégie nationale de gestion de la diaspora (SNGD), dont le conseil de supervision s’est réuni le 30 novembre 2026 ?",
+      "o": [
+       "2025-2029",
+       "2023-2027",
+       "2026-2030",
+       "2024-2028"
+      ],
+      "a": "A",
+      "e": "La SNGD, adoptée en avril 2025, couvre la période 2025-2029."
+     }
+    },
+    {
+     "h": "50 ans de la mission médicale chinoise",
+     "t": "Dans une tribune publiée le 30 novembre 2026 par Sidwaya, l’ambassadeur de Chine au Burkina, Deyong Zhao, a rappelé les 50 ans de la mission médicale chinoise, arrivée pour la première fois au Burkina en 1976 : plus de 100 000 patients pris en charge et plus de 5 000 interventions chirurgicales. La Chine a aussi construit l’hôpital de l’amitié de Koudougou (1988).",
+     "q": "En quelle année la première mission médicale chinoise est-elle arrivée au Burkina ? (1976)",
+     "qcm": {
+      "q": "En quelle année la première mission médicale chinoise est-elle arrivée sur le territoire burkinabè ?",
+      "o": [
+       "1960",
+       "1983",
+       "1976",
+       "1994"
+      ],
+      "a": "C",
+      "e": "La première mission médicale chinoise est arrivée en 1976, d’où le cinquantenaire célébré en 2026."
+     }
+    },
+    {
+     "h": "Niger : mesures contre trois sociétés pétrolières",
+     "t": "Le samedi 28 novembre 2026, les autorités du Niger ont annoncé des mesures contre trois sociétés pétrolières liées au groupe chinois CNPC — CNPC-NP, la Société de raffinage de Zinder (SORAZ) et WAPCO, exploitant de l’oléoduc Niger-Bénin — qu’elles accusent de ne pas respecter le protocole de partenariat signé le 18 mai 2026.",
+     "q": "Quelle société exploite l’oléoduc d’exportation du pétrole nigérien vers le Bénin ? (WAPCO)",
+     "qcm": {
+      "q": "Parmi ces sociétés, lesquelles ont été visées par les mesures annoncées par le Niger le 28 novembre 2026 ?",
+      "o": [
+       "CNPC-NP",
+       "Orano",
+       "SORAZ",
+       "TotalEnergies"
+      ],
+      "a": "AC",
+      "e": "Les mesures visent CNPC-NP, la SORAZ et WAPCO ; Orano (uranium) et TotalEnergies n’étaient pas concernés."
+     }
+    },
+    {
+     "h": "Journée mondiale de lutte contre le sida",
+     "t": "Ce mardi 1er décembre 2026, la Journée mondiale de lutte contre le sida, célébrée depuis 1988, a pour thème « Mettre fin au sida commence par la garantie de l’accès ». Selon l’ONUSIDA, qui fête ses 30 ans, le monde a enregistré en 2025 environ 1,2 million de nouvelles infections et 570 000 décès liés au sida, et 32,1 millions de personnes étaient sous traitement.",
+     "q": "Depuis quelle année la Journée mondiale de lutte contre le sida est-elle célébrée le 1er décembre ? (1988)",
+     "qcm": {
+      "q": "Combien de nouvelles infections à VIH l’ONUSIDA a-t-il recensées dans le monde en 2025 ?",
+      "o": [
+       "Environ 570 000",
+       "Environ 1,2 million",
+       "Environ 9 millions",
+       "Environ 32,1 millions"
+      ],
+      "a": "B",
+      "e": "En 2025, on compte environ 1,2 million de nouvelles infections ; 570 000 correspond aux décès et 32,1 millions aux personnes sous traitement."
+     }
+    },
+    {
+     "h": "CPI : ouverture du procès de Rodrigo Duterte",
+     "t": "Le lundi 30 novembre 2026, le procès de l’ancien président philippin Rodrigo Duterte s’est ouvert devant la Cour pénale internationale (CPI) à La Haye (Pays-Bas). Poursuivi pour crimes contre l’humanité liés à sa « guerre contre la drogue », il a plaidé non coupable.",
+     "q": "Devant quelle juridiction le procès de l’ex-président philippin Rodrigo Duterte s’est-il ouvert le 30 novembre 2026 ? (la Cour pénale internationale, à La Haye)",
+     "qcm": {
+      "q": "De quoi l’ancien président philippin Rodrigo Duterte est-il accusé devant la CPI, dont le procès s’est ouvert le 30 novembre 2026 ?",
+      "o": [
+       "De génocide",
+       "De crimes contre l’humanité",
+       "De crime d’agression",
+       "De corruption"
+      ],
+      "a": "B",
+      "e": "Rodrigo Duterte est poursuivi pour crimes contre l’humanité liés à sa campagne antidrogue ; il a plaidé non coupable."
+     }
+    },
+    {
+     "h": "CEEAC : le retrait du Rwanda acté",
+     "t": "Réunis le vendredi 27 novembre 2026 à Sipopo (Guinée équatoriale) pour le 27e sommet ordinaire de la Communauté économique des États de l’Afrique centrale (CEEAC), les chefs d’État ont acté le retrait du Rwanda, que Kigali avait annoncé en juin 2025.",
+     "q": "Quel pays a vu son retrait de la CEEAC acté lors du sommet de Sipopo du 27 novembre 2026 ? (le Rwanda)",
+     "qcm": {
+      "q": "Quel État membre a vu son retrait de la CEEAC acté par les chefs d’État le 27 novembre 2026 ?",
+      "o": [
+       "Le Burundi",
+       "L’Angola",
+       "Le Cameroun",
+       "Le Rwanda"
+      ],
+      "a": "D",
+      "e": "Le retrait du Rwanda, annoncé en juin 2025, a été acté lors du 27e sommet ordinaire de la CEEAC à Sipopo."
+     }
+    },
+    {
+     "h": "F1 : Antonelli gagne au Qatar",
+     "t": "Le dimanche 29 novembre 2026, l’Italien Kimi Antonelli (Mercedes), déjà sacré le 1er novembre au Mexique plus jeune champion du monde de l’histoire de la Formule 1, a remporté le Grand Prix du Qatar à Lusail, sa 10e victoire de la saison, devant son coéquipier George Russell.",
+     "q": "Qui a remporté le Grand Prix de F1 du Qatar le 29 novembre 2026 ? (Kimi Antonelli, Mercedes)",
+     "qcm": {
+      "q": "Quelles affirmations sur Kimi Antonelli sont exactes ?",
+      "o": [
+       "Il pilote pour Ferrari",
+       "Il est devenu le plus jeune champion du monde de F1 en 2026",
+       "Il est de nationalité italienne",
+       "Il a terminé 2e du GP du Qatar 2026"
+      ],
+      "a": "BC",
+      "e": "L’Italien Kimi Antonelli (Mercedes), plus jeune champion du monde de l’histoire, a gagné le GP du Qatar le 29 novembre 2026."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "label": "30 novembre 2026",
@@ -8,163 +175,163 @@
    "items": [
     {
      "h": "La 23e RGSP s’ouvre à Bobo-Dioulasso",
-     "t": "La 23e Rencontre Gouvernement/Secteur privé (RGSP) se tient les 30 novembre et 1er décembre 2026 à Bobo-Dioulasso, couplée à la 7e Semaine de l’industrie burkinabè (SIB), qui dure jusqu’au 4 décembre. La veille, dimanche 29 novembre, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a reçu une délégation de la Chambre de commerce et d’industrie du Burkina (CCI-BF) conduite par Roland Achille Sow.",
      "q": "Qui préside la délégation consulaire spéciale de la CCI-BF reçue par le Premier ministre le 29 novembre 2026 ? (Roland Achille Sow)",
      "qcm": {
-      "q": "Qui conduisait la délégation de la CCI-BF reçue par le Premier ministre le 29 novembre 2026 à Bobo-Dioulasso, à la veille de la 23e RGSP ?",
+      "a": "C",
+      "e": "Roland Achille Sow préside la délégation consulaire spéciale de la CCI-BF ; Serge Gnaniodem Poda, ministre de l’Industrie, assistait à l’audience.",
       "o": [
        "Serge Gnaniodem Poda",
        "Idrissa Nassa",
        "Roland Achille Sow",
        "Moumouni Zoungrana"
       ],
-      "a": "C",
-      "e": "Roland Achille Sow préside la délégation consulaire spéciale de la CCI-BF ; Serge Gnaniodem Poda, ministre de l’Industrie, assistait à l’audience."
-     }
+      "q": "Qui conduisait la délégation de la CCI-BF reçue par le Premier ministre le 29 novembre 2026 à Bobo-Dioulasso, à la veille de la 23e RGSP ?"
+     },
+     "t": "La 23e Rencontre Gouvernement/Secteur privé (RGSP) se tient les 30 novembre et 1er décembre 2026 à Bobo-Dioulasso, couplée à la 7e Semaine de l’industrie burkinabè (SIB), qui dure jusqu’au 4 décembre. La veille, dimanche 29 novembre, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a reçu une délégation de la Chambre de commerce et d’industrie du Burkina (CCI-BF) conduite par Roland Achille Sow."
     },
     {
      "h": "UEMOA : Zoungrana préside le Cadre de concertation",
-     "t": "À la clôture de la 17e session de la Conférence ministérielle du Cadre de concertation de l’UEMOA sur l’emploi et la formation professionnelle, le 27 novembre 2026 à Diamniadio (Dakar), le ministre burkinabè Pr Moumouni Zoungrana a été désigné président du Cadre de concertation. Un programme avec le BIT vise l’insertion de 100 000 jeunes.",
      "q": "Quel ministre burkinabè a été porté à la tête du Cadre de concertation de l’UEMOA sur l’emploi le 27 novembre 2026 ? (Pr Moumouni Zoungrana)",
      "qcm": {
-      "q": "Le Pr Moumouni Zoungrana, désigné le 27 novembre 2026 président du Cadre de concertation de l’UEMOA sur l’emploi et la formation professionnelle, est ministre burkinabè chargé :",
+      "a": "A",
+      "e": "Moumouni Zoungrana est ministre de l’Enseignement secondaire et de la Formation professionnelle et technique ; la session s’est tenue au CICAD de Diamniadio, près de Dakar.",
       "o": [
        "de l’Enseignement secondaire et de la Formation professionnelle et technique",
        "de la Fonction publique",
        "de l’Économie et des Finances",
        "de la Santé"
       ],
-      "a": "A",
-      "e": "Moumouni Zoungrana est ministre de l’Enseignement secondaire et de la Formation professionnelle et technique ; la session s’est tenue au CICAD de Diamniadio, près de Dakar."
-     }
+      "q": "Le Pr Moumouni Zoungrana, désigné le 27 novembre 2026 président du Cadre de concertation de l’UEMOA sur l’emploi et la formation professionnelle, est ministre burkinabè chargé :"
+     },
+     "t": "À la clôture de la 17e session de la Conférence ministérielle du Cadre de concertation de l’UEMOA sur l’emploi et la formation professionnelle, le 27 novembre 2026 à Diamniadio (Dakar), le ministre burkinabè Pr Moumouni Zoungrana a été désigné président du Cadre de concertation. Un programme avec le BIT vise l’insertion de 100 000 jeunes."
     },
     {
      "h": "Langue tamasheq : un alphabet tifinagh de 33 lettres",
-     "t": "Le samedi 28 novembre 2026 à Ouagadougou, la sous-commission nationale de la langue tamasheq, créée en 1992, a présenté le tifinagh, écriture propre aux Kel Tamasheq, comptant 33 caractères, ainsi qu’un premier lexique administratif de 220 mots. Le Burkina recense 59 langues nationales.",
      "q": "Combien de caractères compte l’alphabet tifinagh présenté par la communauté tamasheq le 28 novembre 2026 à Ouagadougou ? (33)",
      "qcm": {
-      "q": "Le 28 novembre 2026 à Ouagadougou, la sous-commission nationale de la langue tamasheq a présenté l’alphabet tifinagh. Combien de caractères compte-t-il ?",
+      "a": "D",
+      "e": "L’alphabet tifinagh présenté compte 33 caractères ; un lexique administratif de 220 mots a aussi été conçu.",
       "o": [
        "26",
        "28",
        "36",
        "33"
       ],
-      "a": "D",
-      "e": "L’alphabet tifinagh présenté compte 33 caractères ; un lexique administratif de 220 mots a aussi été conçu."
-     }
+      "q": "Le 28 novembre 2026 à Ouagadougou, la sous-commission nationale de la langue tamasheq a présenté l’alphabet tifinagh. Combien de caractères compte-t-il ?"
+     },
+     "t": "Le samedi 28 novembre 2026 à Ouagadougou, la sous-commission nationale de la langue tamasheq, créée en 1992, a présenté le tifinagh, écriture propre aux Kel Tamasheq, comptant 33 caractères, ainsi qu’un premier lexique administratif de 220 mots. Le Burkina recense 59 langues nationales."
     },
     {
      "h": "SIPSIS : cinq priorités pour la santé dans l’AES",
-     "t": "La 2e édition du Salon international des professionnels de santé et de l’intégration des soins (SIPSIS) s’est close le samedi 28 novembre 2026 à Ouagadougou, sous la présidence du ministre de la Santé Robert Lucien Jean-Claude Kargougou, avec 514 participants. Le laboratoire de biologie médicale du Centre Muraz y a été cité comme le premier du Burkina accrédité ISO 15189.",
      "q": "Quel laboratoire burkinabè est le premier accrédité à la norme ISO 15189, selon le SIPSIS 2026 ? (Le laboratoire de biologie médicale du Centre Muraz)",
      "qcm": {
-      "q": "Selon les travaux du 2e SIPSIS clos le 28 novembre 2026, quelle structure possède le premier laboratoire de biologie médicale accrédité ISO 15189 au Burkina Faso ?",
+      "a": "B",
+      "e": "Le laboratoire de biologie médicale du Centre Muraz, à Bobo-Dioulasso, est présenté comme le premier accrédité ISO 15189 au Burkina.",
       "o": [
        "Le CHU Yalgado Ouédraogo",
        "Le Centre Muraz",
        "Le CHU Sourô Sanou",
        "Le Laboratoire national de santé publique"
       ],
-      "a": "B",
-      "e": "Le laboratoire de biologie médicale du Centre Muraz, à Bobo-Dioulasso, est présenté comme le premier accrédité ISO 15189 au Burkina."
-     }
+      "q": "Selon les travaux du 2e SIPSIS clos le 28 novembre 2026, quelle structure possède le premier laboratoire de biologie médicale accrédité ISO 15189 au Burkina Faso ?"
+     },
+     "t": "La 2e édition du Salon international des professionnels de santé et de l’intégration des soins (SIPSIS) s’est close le samedi 28 novembre 2026 à Ouagadougou, sous la présidence du ministre de la Santé Robert Lucien Jean-Claude Kargougou, avec 514 participants. Le laboratoire de biologie médicale du Centre Muraz y a été cité comme le premier du Burkina accrédité ISO 15189."
     },
     {
      "h": "Sports traditionnels : le Niger gagne à Dédougou",
-     "t": "La 2e édition du Grand Meeting des sports traditionnels s’est tenue du 26 au 28 novembre 2026 à Dédougou (région du Bankui), avec environ 300 athlètes du Burkina, du Mali et du Niger en lutte, tir à l’arc et sports équestres. Au classement par équipes, le Niger termine 1er devant le Burkina Faso et le Mali ; le Burkinabè Kévin Mossé remporte la lutte individuelle.",
      "q": "Quel pays a remporté le classement par équipes du 2e Grand Meeting des sports traditionnels de Dédougou (26-28 novembre 2026) ? (Le Niger)",
      "qcm": {
-      "q": "Parmi ces disciplines, lesquelles figuraient au programme du 2e Grand Meeting des sports traditionnels de Dédougou (26-28 novembre 2026) ?",
+      "a": "AC",
+      "e": "Le meeting comportait la lutte, le tir à l’arc et les sports équestres ; le Niger a gagné le classement par équipes.",
       "o": [
        "La lutte",
        "Le cyclisme",
        "Le tir à l’arc",
        "La natation"
       ],
-      "a": "AC",
-      "e": "Le meeting comportait la lutte, le tir à l’arc et les sports équestres ; le Niger a gagné le classement par équipes."
-     }
+      "q": "Parmi ces disciplines, lesquelles figuraient au programme du 2e Grand Meeting des sports traditionnels de Dédougou (26-28 novembre 2026) ?"
+     },
+     "t": "La 2e édition du Grand Meeting des sports traditionnels s’est tenue du 26 au 28 novembre 2026 à Dédougou (région du Bankui), avec environ 300 athlètes du Burkina, du Mali et du Niger en lutte, tir à l’arc et sports équestres. Au classement par équipes, le Niger termine 1er devant le Burkina Faso et le Mali ; le Burkinabè Kévin Mossé remporte la lutte individuelle."
     },
     {
      "h": "AES : vers une régulation commune des marchés publics",
-     "t": "Les 26 et 27 novembre 2026 à Ouagadougou, les autorités de régulation de la commande publique du Burkina Faso et du Niger (ARCOP) et du Mali (ARMDS) ont travaillé à un mécanisme commun de coopération au sein de la Confédération des États du Sahel : harmonisation des règles, procédures numériques, prévention des fraudes et traitement des recours.",
      "q": "Quels pays étaient représentés aux travaux sur la régulation commune des marchés publics de l’AES, les 26 et 27 novembre 2026 à Ouagadougou ? (Burkina Faso, Mali et Niger)",
      "qcm": {
-      "q": "Comment s’appelle l’autorité malienne de régulation des marchés publics ayant participé aux travaux de l’AES les 26 et 27 novembre 2026 à Ouagadougou ?",
+      "a": "B",
+      "e": "Le Mali était représenté par l’ARMDS (Autorité de régulation des marchés publics et des délégations de service public) ; le Burkina et le Niger, par leur ARCOP.",
       "o": [
        "L’ARCOP",
        "L’ARMDS",
        "L’ARCEP",
        "La DGCMEF"
       ],
-      "a": "B",
-      "e": "Le Mali était représenté par l’ARMDS (Autorité de régulation des marchés publics et des délégations de service public) ; le Burkina et le Niger, par leur ARCOP."
-     }
+      "q": "Comment s’appelle l’autorité malienne de régulation des marchés publics ayant participé aux travaux de l’AES les 26 et 27 novembre 2026 à Ouagadougou ?"
+     },
+     "t": "Les 26 et 27 novembre 2026 à Ouagadougou, les autorités de régulation de la commande publique du Burkina Faso et du Niger (ARCOP) et du Mali (ARMDS) ont travaillé à un mécanisme commun de coopération au sein de la Confédération des États du Sahel : harmonisation des règles, procédures numériques, prévention des fraudes et traitement des recours."
     },
     {
      "h": "Espagne : la droite remporte les législatives",
-     "t": "Aux élections générales anticipées du dimanche 29 novembre 2026, le Parti populaire (PP) d’Alberto Núñez Feijóo est arrivé en tête ; avec Vox (Santiago Abascal), il dépasse la majorité absolue de 176 sièges sur 350 au Congrès des députés. Le Premier ministre socialiste sortant Pedro Sánchez (PSOE) a reconnu sa défaite.",
      "q": "Quel parti est arrivé en tête des élections générales espagnoles du 29 novembre 2026 ? (Le Parti populaire d’Alberto Núñez Feijóo)",
      "qcm": {
-      "q": "Combien de sièges faut-il pour la majorité absolue au Congrès des députés espagnol, renouvelé le 29 novembre 2026 ?",
+      "a": "B",
+      "e": "Le Congrès compte 350 députés : la majorité absolue est de 176 sièges, dépassée ensemble par le PP et Vox.",
       "o": [
        "151",
        "176",
        "201",
        "226"
       ],
-      "a": "B",
-      "e": "Le Congrès compte 350 députés : la majorité absolue est de 176 sièges, dépassée ensemble par le PP et Vox."
-     }
+      "q": "Combien de sièges faut-il pour la majorité absolue au Congrès des députés espagnol, renouvelé le 29 novembre 2026 ?"
+     },
+     "t": "Aux élections générales anticipées du dimanche 29 novembre 2026, le Parti populaire (PP) d’Alberto Núñez Feijóo est arrivé en tête ; avec Vox (Santiago Abascal), il dépasse la majorité absolue de 176 sièges sur 350 au Congrès des députés. Le Premier ministre socialiste sortant Pedro Sánchez (PSOE) a reconnu sa défaite."
     },
     {
      "h": "Guinée : premières élections régionales",
-     "t": "Le dimanche 29 novembre 2026, la Guinée a organisé ses premières élections des conseillers régionaux, au suffrage indirect : ce sont les conseillers communaux élus le 31 mai 2026 qui votent. Les conseillers régionaux et communaux éliront à leur tour, le 20 décembre 2026, les deux tiers des membres du Sénat créé par la Constitution de septembre 2025.",
      "q": "Qui étaient les électeurs des premières élections régionales de Guinée, le 29 novembre 2026 ? (Les conseillers communaux)",
      "qcm": {
-      "q": "Le 29 novembre 2026, la Guinée a tenu ses premières élections régionales. Quelles affirmations sont exactes ?",
+      "a": "BC",
+      "e": "Scrutin indirect réservé aux conseillers communaux ; conseillers régionaux et communaux éliront les deux tiers des sénateurs le 20 décembre 2026.",
       "o": [
        "Le scrutin était au suffrage universel direct",
        "Les électeurs étaient les conseillers communaux",
        "Elles préparent l’élection des sénateurs prévue le 20 décembre 2026",
        "Elles ont été reportées à 2028"
       ],
-      "a": "BC",
-      "e": "Scrutin indirect réservé aux conseillers communaux ; conseillers régionaux et communaux éliront les deux tiers des sénateurs le 20 décembre 2026."
-     }
+      "q": "Le 29 novembre 2026, la Guinée a tenu ses premières élections régionales. Quelles affirmations sont exactes ?"
+     },
+     "t": "Le dimanche 29 novembre 2026, la Guinée a organisé ses premières élections des conseillers régionaux, au suffrage indirect : ce sont les conseillers communaux élus le 31 mai 2026 qui votent. Les conseillers régionaux et communaux éliront à leur tour, le 20 décembre 2026, les deux tiers des membres du Sénat créé par la Constitution de septembre 2025."
     },
     {
      "h": "TIDM : l’Argentine déboutée sur le projet Sea Lion",
-     "t": "Le samedi 28 novembre 2026, le Tribunal international du droit de la mer (TIDM) a rejeté la demande de l’Argentine visant à suspendre le projet pétrolier Sea Lion, au nord des îles Malouines (Falkland), estimant que l’affaire ne pouvait être dissociée du différend de souveraineté sur l’archipel.",
      "q": "Quelle juridiction a rejeté le 28 novembre 2026 la demande argentine contre le projet pétrolier Sea Lion près des Malouines ? (Le Tribunal international du droit de la mer)",
      "qcm": {
-      "q": "Le Tribunal international du droit de la mer (TIDM), qui s’est prononcé le 28 novembre 2026 sur le projet Sea Lion près des Malouines, a son siège à :",
+      "a": "D",
+      "e": "Le TIDM, créé par la Convention des Nations unies sur le droit de la mer (Montego Bay, 1982), siège à Hambourg (Allemagne).",
       "o": [
        "La Haye",
        "Genève",
        "New York",
        "Hambourg"
       ],
-      "a": "D",
-      "e": "Le TIDM, créé par la Convention des Nations unies sur le droit de la mer (Montego Bay, 1982), siège à Hambourg (Allemagne)."
-     }
+      "q": "Le Tribunal international du droit de la mer (TIDM), qui s’est prononcé le 28 novembre 2026 sur le projet Sea Lion près des Malouines, a son siège à :"
+     },
+     "t": "Le samedi 28 novembre 2026, le Tribunal international du droit de la mer (TIDM) a rejeté la demande de l’Argentine visant à suspendre le projet pétrolier Sea Lion, au nord des îles Malouines (Falkland), estimant que l’affaire ne pouvait être dissociée du différend de souveraineté sur l’archipel."
     },
     {
      "h": "Lewis Pugh traverse le détroit d’Ormuz à la nage",
-     "t": "Selon ONU Info (28 novembre 2026), le nageur britannique Lewis Pugh, Patron des océans de l’ONU, a parcouru à la nage 15 km du détroit d’Ormuz en trois jours, pour alerter sur les dégâts environnementaux du conflit au Moyen-Orient.",
      "q": "Quel détroit Lewis Pugh a-t-il traversé à la nage, selon ONU Info du 28 novembre 2026 ? (Le détroit d’Ormuz)",
      "qcm": {
-      "q": "Le détroit d’Ormuz, traversé à la nage par Lewis Pugh (ONU Info, 28 novembre 2026), relie le golfe Persique au :",
+      "a": "A",
+      "e": "Le détroit d’Ormuz sépare l’Iran de la péninsule arabique (Oman, Émirats) et relie le golfe Persique au golfe d’Oman.",
       "o": [
        "golfe d’Oman",
        "golfe d’Aden",
        "golfe de Guinée",
        "golfe du Mexique"
       ],
-      "a": "A",
-      "e": "Le détroit d’Ormuz sépare l’Iran de la péninsule arabique (Oman, Émirats) et relie le golfe Persique au golfe d’Oman."
-     }
+      "q": "Le détroit d’Ormuz, traversé à la nage par Lewis Pugh (ONU Info, 28 novembre 2026), relie le golfe Persique au :"
+     },
+     "t": "Selon ONU Info (28 novembre 2026), le nageur britannique Lewis Pugh, Patron des océans de l’ONU, a parcouru à la nage 15 km du détroit d’Ormuz en trois jours, pour alerter sur les dégâts environnementaux du conflit au Moyen-Orient."
     }
    ]
   },
@@ -2041,173 +2208,6 @@
       "q": "Le 15 novembre 2026, une fusée Vulcan a échoué en emportant 40 satellites. Quelles affirmations sont exactes ?"
      },
      "t": "Le dimanche 15 novembre 2026, le lancement d’une fusée Vulcan de United Launch Alliance (ULA) transportant 40 satellites Internet Amazon Leo (ex-projet Kuiper) a échoué ; les satellites ont été perdus. C’est le premier échec total de ce lanceur."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "label": "lundi 16 novembre 2026",
-   "title": "Sécurité routière, Cap-Vert et vote à l’OIF",
-   "items": [
-    {
-     "h": "18e Journée de la sécurité routière",
-     "q": "Quel est le thème de la 18e JNSSR célébrée le 15 novembre 2026 au Burkina ? (« Zéro tolérance pour l’incivisme routier »)",
-     "qcm": {
-      "a": "AC",
-      "e": "La 18e JNSSR, sur le thème « Zéro tolérance pour l’incivisme routier », était couplée à la journée mondiale du souvenir et présidée par le ministre de la Sécurité, Mahamadou Sana.",
-      "o": [
-       "Elle avait pour thème « Zéro tolérance pour l’incivisme routier »",
-       "Elle a été présidée par le ministre des Transports",
-       "Elle était couplée à la Journée mondiale du souvenir des victimes des accidents de la route",
-       "C’était la 10e édition"
-      ],
-      "q": "Parmi ces affirmations sur la 18e Journée nationale de sensibilisation à la sécurité routière (15 novembre 2026), lesquelles sont exactes ?"
-     },
-     "t": "Le 15 novembre 2026, le Burkina Faso a célébré la 18e Journée nationale de sensibilisation à la sécurité routière (JNSSR), couplée à la Journée mondiale du souvenir des victimes des accidents de la route, sur le thème « Zéro tolérance pour l’incivisme routier ». Le ministre de la Sécurité, Mahamadou Sana, a présidé la célébration."
-    },
-    {
-     "h": "Un Burkinabè à la tête de l’UPA",
-     "q": "Quel Burkinabè a été élu secrétaire général de l’Union parlementaire africaine en novembre 2026 ? (Bahouaba Norbert Tankoano)",
-     "qcm": {
-      "a": "C",
-      "e": "L’élection a eu lieu à Lomé, lors de la 86e session du Comité exécutif de l’UPA, les 10 et 11 novembre 2026.",
-      "o": [
-       "Abidjan",
-       "Niamey",
-       "Lomé",
-       "Cotonou"
-      ],
-      "q": "Dans quelle ville le Burkinabè Bahouaba Norbert Tankoano a-t-il été élu secrétaire général de l’Union parlementaire africaine, en novembre 2026 ?"
-     },
-     "t": "Réuni à Lomé (Togo) les 10 et 11 novembre 2026 pour sa 86e session, le Comité exécutif de l’Union parlementaire africaine (UPA) a élu le Burkinabè Bahouaba Norbert Tankoano, représentant de l’Assemblée législative du peuple (ALP), au poste de secrétaire général."
-    },
-    {
-     "h": "2e édition de la Rue des Étoiles",
-     "q": "Sur quelle avenue de Ouagadougou se trouve la « Rue des Étoiles » ? (avenue Kwamé N’Krumah)",
-     "qcm": {
-      "a": "B",
-      "e": "100 personnalités burkinabè et étrangères ont été honorées par de nouvelles stèles sur l’avenue Kwamé N’Krumah.",
-      "o": [
-       "50",
-       "100",
-       "200",
-       "14"
-      ],
-      "q": "Combien de personnalités ont été distinguées lors de la 2e édition de la Rue des Étoiles, le 13 novembre 2026 à Ouagadougou ?"
-     },
-     "t": "Le 13 novembre 2026, à Ouagadougou, 100 personnalités burkinabè et étrangères ont été distinguées lors de la 2e édition de la Rue des Étoiles, avec le dévoilement de nouvelles stèles sur l’avenue Kwamé N’Krumah. L’initiative est portée par l’Académie des Sotigui Awards."
-    },
-    {
-     "h": "Niger : exportation d’arachide interdite",
-     "q": "Quel produit agricole le Niger a-t-il interdit d’exporter par un arrêté du 11 novembre 2026 ? (l’arachide)",
-     "qcm": {
-      "a": "AC",
-      "e": "L’arrêté du ministère du Commerce et de l’Industrie vaut pour tout le territoire, vise la transformation locale et prévoit des exceptions vers l’AES.",
-      "o": [
-       "L’objectif affiché est de renforcer la transformation locale",
-       "La mesure ne concerne que la région de Maradi",
-       "Des autorisations exceptionnelles sont possibles vers les pays de l’AES",
-       "La mesure a été prise par le ministère de la Défense"
-      ],
-      "q": "Le Niger a interdit en novembre 2026 l’exportation de l’arachide. Quels énoncés sont exacts ?"
-     },
-     "t": "Par l’arrêté n° 05-18 du 11 novembre 2026, annoncé le 13 novembre par le ministre du Commerce et de l’Industrie, Abdoulaye Seydou, le Niger interdit l’exportation de l’arachide sur tout son territoire, afin de renforcer la transformation locale (notamment en huile). Des autorisations exceptionnelles restent possibles vers les pays de l’AES."
-    },
-    {
-     "h": "Diffa : l’Université Hummay Salamna",
-     "q": "Quel est le nouveau nom de l’Université de Diffa depuis le 12 novembre 2026 ? (Université Hummay Salamna)",
-     "qcm": {
-      "a": "B",
-      "e": "C’est l’Université de Diffa, dans l’est du Niger, qui porte désormais le nom de Hummay Salamna.",
-      "o": [
-       "Université de Zinder",
-       "Université de Diffa",
-       "Université Abdou Moumouni de Niamey",
-       "Université de Tahoua"
-      ],
-      "q": "Quelle université nigérienne a été rebaptisée « Université Hummay Salamna » le 12 novembre 2026 ?"
-     },
-     "t": "Le 12 novembre 2026, l’Université de Diffa (Niger) a été officiellement rebaptisée Université Hummay Salamna (UHS), lors d’une cérémonie présidée par le Pr Mamadou Saidou, ministre de l’Enseignement supérieur, de la Recherche et de l’Innovation technologique."
-    },
-    {
-     "h": "BAMEX 2026 à Bamako",
-     "q": "Quel salon international s’est tenu à Bamako du 9 au 13 novembre 2026 ? (le BAMEX, Salon international de la défense et de la sécurité)",
-     "qcm": {
-      "a": "C",
-      "e": "Le salon a été ouvert par le Premier ministre du Mali, le général Abdoulaye Maïga.",
-      "o": [
-       "Le général Assimi Goïta",
-       "Abdoulaye Diop",
-       "Le général Abdoulaye Maïga",
-       "Le général Sadio Camara"
-      ],
-      "q": "Qui a ouvert la 2e édition du BAMEX, le 9 novembre 2026 à Bamako ?"
-     },
-     "t": "Du 9 au 13 novembre 2026, Bamako a accueilli la 2e édition du Salon international de la défense et de la sécurité (BAMEX), ouverte par le Premier ministre malien, le général Abdoulaye Maïga, sur le thème « Innovation, renseignement et réactivité : l’Afrique face aux nouveaux défis de la sécurité globale »."
-    },
-    {
-     "h": "Cap-Vert : Neves réélu",
-     "q": "Qui a remporté la présidentielle du 15 novembre 2026 au Cap-Vert ? (José Maria Neves, réélu)",
-     "qcm": {
-      "a": "AD",
-      "e": "Avec environ 64 % des voix contre 31,5 % pour Joana Rosa, Neves dépasse les 50 % et est réélu au premier tour.",
-      "o": [
-       "José Maria Neves est réélu dès le premier tour",
-       "Joana Rosa arrive en tête",
-       "Un second tour est nécessaire le 29 novembre",
-       "Neves obtient environ 64 % des voix"
-      ],
-      "q": "Lors de la présidentielle du 15 novembre 2026 au Cap-Vert, quels énoncés sont exacts selon les résultats provisoires ?"
-     },
-     "t": "À la présidentielle du 15 novembre 2026 au Cap-Vert, le président sortant José Maria Neves a obtenu environ 64 % des voix selon les résultats provisoires (98 % des bulletins dépouillés), devant Joana Rosa (31,5 %), ce qui lui assure un second mandat dès le premier tour."
-    },
-    {
-     "h": "OIF : désignation du secrétaire général",
-     "q": "Qui est la secrétaire générale sortante de l’OIF, candidate à un troisième mandat en 2026 ? (Louise Mushikiwabo, Rwanda)",
-     "qcm": {
-      "a": "B",
-      "e": "Dacian Cioloș, ancien Premier ministre roumain, est candidat ; Coumba Ba est mauritanienne, Juliana Lumumba congolaise (RDC) et Louise Mushikiwabo rwandaise.",
-      "o": [
-       "Coumba Ba",
-       "Dacian Cioloș",
-       "Juliana Lumumba",
-       "Louise Mushikiwabo"
-      ],
-      "q": "Lequel de ces candidats au poste de secrétaire général de l’OIF (vote du 16 novembre 2026) est roumain ?"
-     },
-     "t": "Le 16 novembre 2026, au 20e Sommet de la Francophonie à Phnom Penh (Cambodge), les chefs d’État doivent désigner le ou la secrétaire général(e) de l’OIF. Quatre candidats : la sortante Louise Mushikiwabo (Rwanda), Juliana Lumumba (RD Congo), Coumba Ba (Mauritanie) et Dacian Cioloș (Roumanie)."
-    },
-    {
-     "h": "Sommet de l’ASEAN à Manille",
-     "q": "Dans quelle ville se tient le sommet de l’ASEAN du 15 au 17 novembre 2026 ? (Manille, Philippines)",
-     "qcm": {
-      "a": "B",
-      "e": "L’ASEAN compte 11 membres depuis l’adhésion du Timor-Leste en 2025 ; 21 est le nombre de membres de l’APEC.",
-      "o": [
-       "10",
-       "11",
-       "12",
-       "21"
-      ],
-      "q": "Combien de pays membres compte l’ASEAN, dont les dirigeants se réunissent à Manille du 15 au 17 novembre 2026 ?"
-     },
-     "t": "Du 15 au 17 novembre 2026, les dirigeants des 11 pays membres de l’ASEAN (Association des nations de l’Asie du Sud-Est) se réunissent à Manille, aux Philippines ; un sommet spécial avec le président américain Donald Trump est prévu le 17 novembre."
-    },
-    {
-     "h": "Journée internationale de la tolérance",
-     "q": "Quelle journée internationale est célébrée chaque 16 novembre ? (la Journée internationale de la tolérance)",
-     "qcm": {
-      "a": "C",
-      "e": "C’est l’UNESCO qui a adopté cette déclaration le 16 novembre 1995.",
-      "o": [
-       "L’OMS",
-       "L’UNICEF",
-       "L’UNESCO",
-       "L’Union africaine"
-      ],
-      "q": "Quelle organisation a adopté, le 16 novembre 1995, la Déclaration de principes sur la tolérance, à l’origine de la journée internationale du 16 novembre ?"
-     },
-     "t": "Le 16 novembre est la Journée internationale de la tolérance, proclamée par les Nations unies ; cette date rappelle l’adoption par l’UNESCO, le 16 novembre 1995, de la Déclaration de principes sur la tolérance."
     }
    ]
   }
