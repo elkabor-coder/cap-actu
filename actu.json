@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "days": [
+  {
+   "date": "2026-12-02",
+   "label": "2 décembre 2026",
+   "title": "Recettes de novembre, médailles de lutte et Kim Jong-un à Pékin",
+   "items": [
+    {
+     "h": "Régies financières : 290 milliards FCFA en novembre",
+     "t": "Selon le ministère de l’Économie et des Finances (communiqué relayé le 1er décembre 2026), les régies financières ont mobilisé 290 milliards FCFA en novembre 2026 pour un objectif de 280 milliards, soit un taux de 103,57 %. Les trois régies sont les Douanes, les Impôts et le Trésor et la Comptabilité publique.",
+     "q": "Quel montant les régies financières du Burkina ont-elles mobilisé en novembre 2026 ? (290 milliards FCFA)",
+     "qcm": {
+      "q": "En novembre 2026, les régies financières du Burkina Faso ont mobilisé 290 milliards FCFA. Quel était l’objectif fixé ?",
+      "o": [
+       "250 milliards FCFA",
+       "300 milliards FCFA",
+       "280 milliards FCFA",
+       "310 milliards FCFA"
+      ],
+      "a": "C",
+      "e": "L’objectif était de 280 milliards FCFA ; avec 290 milliards, le taux de recouvrement atteint 103,57 %."
+     }
+    },
+    {
+     "h": "Faso Mêbo : près de 350 millions FCFA collectés",
+     "t": "Au 20 novembre 2026, les contributions à l’initiative Faso Mêbo s’élevaient à 349 396 832 FCFA, collectées via la plateforme Faso Arzeka et la Banque des dépôts du Trésor (chiffres publiés le 1er décembre 2026). La région du Kadiogo arrive en tête avec 78 060 192 FCFA, devant Yaadga.",
+     "q": "Quelle région arrive en tête des contributions à Faso Mêbo au 20 novembre 2026 ? (Le Kadiogo)",
+     "qcm": {
+      "q": "Au 20 novembre 2026, quelle région arrivait en tête des contributions à l’initiative Faso Mêbo ?",
+      "o": [
+       "Le Kadiogo",
+       "Le Guiriko",
+       "Le Nando",
+       "Le Bankui"
+      ],
+      "a": "A",
+      "e": "Le Kadiogo a contribué 78 060 192 FCFA, devant Yaadga, sur un total de 349 396 832 FCFA."
+     }
+    },
+    {
+     "h": "Lutte : 19 médailles pour les Étalons à Ouidah",
+     "t": "Au tournoi de lutte d’Ouidah (Bénin), du 23 au 29 novembre 2026, le Burkina Faso a terminé premier par équipe avec 19 médailles (11 en or, 3 en argent, 5 en bronze), devant le Bénin et le Ghana. Les lutteurs ont présenté leurs médailles au Fonds Wassa Bondo le 1er décembre 2026 à Ouagadougou.",
+     "q": "Combien de médailles d’or le Burkina a-t-il remportées au tournoi de lutte d’Ouidah (novembre 2026) ? (11)",
+     "qcm": {
+      "q": "Au tournoi de lutte d’Ouidah (Bénin, 23-29 novembre 2026), le Burkina Faso a gagné 19 médailles. Combien étaient en or ?",
+      "o": [
+       "5",
+       "8",
+       "9",
+       "11"
+      ],
+      "a": "D",
+      "e": "Le Burkina a obtenu 11 médailles d’or, 3 d’argent et 5 de bronze, et s’est classé premier devant le Bénin et le Ghana."
+     }
+    },
+    {
+     "h": "Neuf pays de l’UE veulent renouer avec l’AES",
+     "t": "Selon un article du 1er décembre 2026, neuf États membres de l’Union européenne (dont l’Allemagne, l’Italie, l’Espagne et la Belgique) ont signé un appel à la Commission européenne pour renouer le partenariat avec les pays de l’AES ; la France n’a pas signé. En septembre 2026, l’UE avait nommé la Danoise Birgitte Markussen représentante spéciale pour le Sahel.",
+     "q": "Quel grand pays de l’UE n’a pas signé l’appel des neuf États membres pour renouer avec l’AES (décembre 2026) ? (La France)",
+     "qcm": {
+      "q": "Parmi ces pays, lesquels ont signé l’appel de neuf États de l’UE pour renouer avec les pays de l’AES (décembre 2026) ?",
+      "o": [
+       "L’Allemagne",
+       "La France",
+       "L’Italie",
+       "La Pologne"
+      ],
+      "a": "AC",
+      "e": "Les signataires sont l’Allemagne, l’Autriche, la Belgique, l’Espagne, l’Italie, l’Irlande, Malte, le Portugal et la Slovénie ; la France a refusé de signer."
+     }
+    },
+    {
+     "h": "Sénégal : 82e anniversaire de Thiaroye",
+     "t": "Le 1er décembre 2026, le Sénégal a commémoré le 82e anniversaire du massacre des tirailleurs de Thiaroye (1er décembre 1944), sous la présidence du chef de l’État Bassirou Diomaye Faye. Un programme de recherche associant 14 pays africains a permis d’identifier 2 905 tirailleurs.",
+     "q": "En quelle année a eu lieu le massacre des tirailleurs de Thiaroye, commémoré au Sénégal le 1er décembre ? (1944)",
+     "qcm": {
+      "q": "Le 1er décembre 2026, le Sénégal a commémoré le 82e anniversaire du massacre de Thiaroye. En quelle année s’est-il produit ?",
+      "o": [
+       "1940",
+       "1944",
+       "1947",
+       "1960"
+      ],
+      "a": "B",
+      "e": "Le massacre des tirailleurs africains au camp de Thiaroye, près de Dakar, a eu lieu le 1er décembre 1944."
+     }
+    },
+    {
+     "h": "Gambie : présidentielle le 5 décembre",
+     "t": "La Gambie organise son élection présidentielle le 5 décembre 2026. La commission électorale indépendante (IEC) a validé neuf candidatures ; le président sortant Adama Barrow brigue un nouveau mandat.",
+     "q": "Qui est le président sortant de la Gambie, candidat à la présidentielle du 5 décembre 2026 ? (Adama Barrow)",
+     "qcm": {
+      "q": "Qui est le président sortant de la Gambie, candidat à l’élection présidentielle du 5 décembre 2026 ?",
+      "o": [
+       "Macky Sall",
+       "Umaro Sissoco Embaló",
+       "Yahya Jammeh",
+       "Adama Barrow"
+      ],
+      "a": "D",
+      "e": "Adama Barrow dirige la Gambie depuis 2017 ; la commission électorale a validé neuf candidatures pour le scrutin du 5 décembre 2026."
+     }
+    },
+    {
+     "h": "Tanzanie : le réseau X de nouveau accessible",
+     "t": "Selon la presse africaine du 1er décembre 2026, le réseau social X (ex-Twitter) est de nouveau accessible en Tanzanie après environ un an et demi de blocage, la Haute Cour ayant jugé l’interdiction anticonstitutionnelle.",
+     "q": "Quelle juridiction tanzanienne a jugé anticonstitutionnel le blocage du réseau X ? (La Haute Cour)",
+     "qcm": {
+      "q": "Quel réseau social est redevenu accessible en Tanzanie fin 2026, après une décision de la Haute Cour ?",
+      "o": [
+       "TikTok",
+       "X (ex-Twitter)",
+       "Facebook",
+       "Telegram"
+      ],
+      "a": "B",
+      "e": "La Haute Cour de Tanzanie a jugé anticonstitutionnel le blocage de X, qui durait depuis environ un an et demi."
+     }
+    },
+    {
+     "h": "Kim Jong-un en visite d’État à Pékin",
+     "t": "Le dirigeant nord-coréen Kim Jong-un est arrivé à Pékin le mardi 1er décembre 2026 à bord de son train blindé, pour une visite d’État en Chine annoncée la veille par le ministère chinois des Affaires étrangères. Il doit s’entretenir avec le président Xi Jinping des relations bilatérales.",
+     "q": "Avec quel moyen de transport Kim Jong-un est-il arrivé à Pékin le 1er décembre 2026 ? (Un train blindé)",
+     "qcm": {
+      "q": "Le 1er décembre 2026, Kim Jong-un est arrivé à Pékin pour une visite d’État. Quel dirigeant doit-il y rencontrer ?",
+      "o": [
+       "Xi Jinping",
+       "Li Qiang",
+       "Vladimir Poutine",
+       "Lee Jae-myung"
+      ],
+      "a": "A",
+      "e": "Kim Jong-un, arrivé en train blindé, doit s’entretenir avec le président chinois Xi Jinping."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "label": "mardi 1er décembre 2026",
@@ -8,163 +143,163 @@
    "items": [
     {
      "h": "Parenté à plaisanterie : dossier AES examiné par l’UNESCO",
-     "t": "La 21e session du Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel de l’UNESCO se tient du 30 novembre au 5 décembre 2026 à Xiamen (Chine), sous la présidence du vice-ministre chinois Gao Zheng. Le mercredi 2 décembre 2026, elle examine la candidature commune du Burkina Faso, du Mali et du Niger pour les « pratiques et expressions liées à la parenté et l’alliance à plaisanterie », défendue par le ministre Pingdwendé Gilbert Ouédraogo.",
      "q": "Dans quelle ville chinoise se tient la 21e session du Comité du patrimoine culturel immatériel de l’UNESCO (30 novembre – 5 décembre 2026) ? (Xiamen)",
      "qcm": {
-      "q": "Quelle pratique le Burkina Faso, le Mali et le Niger présentent-ils ensemble à l’UNESCO lors de la 21e session du Comité du patrimoine immatériel (Xiamen, 2026) ?",
+      "a": "B",
+      "e": "La candidature commune des trois pays de l’AES porte sur les pratiques et expressions liées à la parenté et l’alliance à plaisanterie, examinée le 2 décembre 2026.",
       "o": [
        "Le Fespaco",
        "La parenté et l’alliance à plaisanterie",
        "Le Faso Danfani",
        "La Semaine nationale de la culture"
       ],
-      "a": "B",
-      "e": "La candidature commune des trois pays de l’AES porte sur les pratiques et expressions liées à la parenté et l’alliance à plaisanterie, examinée le 2 décembre 2026."
-     }
+      "q": "Quelle pratique le Burkina Faso, le Mali et le Niger présentent-ils ensemble à l’UNESCO lors de la 21e session du Comité du patrimoine immatériel (Xiamen, 2026) ?"
+     },
+     "t": "La 21e session du Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel de l’UNESCO se tient du 30 novembre au 5 décembre 2026 à Xiamen (Chine), sous la présidence du vice-ministre chinois Gao Zheng. Le mercredi 2 décembre 2026, elle examine la candidature commune du Burkina Faso, du Mali et du Niger pour les « pratiques et expressions liées à la parenté et l’alliance à plaisanterie », défendue par le ministre Pingdwendé Gilbert Ouédraogo."
     },
     {
      "h": "IFPB : 943 lauréats pour la promotion « Relance »",
-     "t": "Le samedi 28 novembre 2026 à Ouagadougou, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a présidé la sortie de la 2e promotion de l’Institut des finances publiques du Burkina (IFPB), baptisée « Relance » : 943 lauréats (391 du cycle A, 300 du cycle B, 252 du cycle C). Le directeur général de l’IFPB est Barthélemy Dabré.",
      "q": "Quel nom porte la 2e promotion de l’Institut des finances publiques du Burkina, sortie le 28 novembre 2026 ? (Relance)",
      "qcm": {
-      "q": "Combien de lauréats compte la promotion « Relance » de l’IFPB, sortie le 28 novembre 2026 ?",
+      "a": "D",
+      "e": "La 2e promotion de l’IFPB, baptisée « Relance », compte 943 lauréats répartis entre les cycles A, B et C.",
       "o": [
        "700",
        "877",
        "1 200",
        "943"
       ],
-      "a": "D",
-      "e": "La 2e promotion de l’IFPB, baptisée « Relance », compte 943 lauréats répartis entre les cycles A, B et C."
-     }
+      "q": "Combien de lauréats compte la promotion « Relance » de l’IFPB, sortie le 28 novembre 2026 ?"
+     },
+     "t": "Le samedi 28 novembre 2026 à Ouagadougou, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a présidé la sortie de la 2e promotion de l’Institut des finances publiques du Burkina (IFPB), baptisée « Relance » : 943 lauréats (391 du cycle A, 300 du cycle B, 252 du cycle C). Le directeur général de l’IFPB est Barthélemy Dabré."
     },
     {
      "h": "VIH : campagne nationale de dépistage jusqu’au 8 décembre",
-     "t": "Le ministère de la Santé a lancé le 26 novembre 2026 une campagne nationale de conseil et de dépistage volontaire du VIH, couplée au dépistage de la syphilis, jusqu’au 8 décembre 2026, avec un objectif de 150 000 personnes. Le Burkina compte environ 90 000 personnes vivant avec le VIH et une prévalence de 0,5 %.",
      "q": "Quelle est la prévalence du VIH au Burkina Faso citée lors de la campagne de dépistage de novembre-décembre 2026 ? (0,5 %)",
      "qcm": {
-      "q": "Quelles affirmations sur la campagne de dépistage lancée au Burkina le 26 novembre 2026 sont exactes ?",
+      "a": "AC",
+      "e": "La campagne, ouverte à tous, court du 26 novembre au 8 décembre 2026, vise 150 000 personnes et associe dépistage du VIH et de la syphilis.",
       "o": [
        "Elle dure jusqu’au 8 décembre 2026",
        "Elle vise 1,5 million de personnes",
        "Elle couple le dépistage du VIH et de la syphilis",
        "Elle est réservée aux femmes enceintes"
       ],
-      "a": "AC",
-      "e": "La campagne, ouverte à tous, court du 26 novembre au 8 décembre 2026, vise 150 000 personnes et associe dépistage du VIH et de la syphilis."
-     }
+      "q": "Quelles affirmations sur la campagne de dépistage lancée au Burkina le 26 novembre 2026 sont exactes ?"
+     },
+     "t": "Le ministère de la Santé a lancé le 26 novembre 2026 une campagne nationale de conseil et de dépistage volontaire du VIH, couplée au dépistage de la syphilis, jusqu’au 8 décembre 2026, avec un objectif de 150 000 personnes. Le Burkina compte environ 90 000 personnes vivant avec le VIH et une prévalence de 0,5 %."
     },
     {
      "h": "Diaspora : 1re session du conseil de la SNGD",
-     "t": "Le lundi 30 novembre 2026 à Ouagadougou, le ministère des Affaires étrangères a tenu la première session du conseil d’orientation et de supervision de la Stratégie nationale de gestion de la diaspora (SNGD) 2025-2029, adoptée en avril 2025. Plus de 15,8 milliards de F CFA sont à mobiliser sur trois ans.",
      "q": "Quelle période couvre la Stratégie nationale de gestion de la diaspora (SNGD) du Burkina ? (2025-2029)",
      "qcm": {
-      "q": "Quelle est la période couverte par la Stratégie nationale de gestion de la diaspora (SNGD), dont le conseil de supervision s’est réuni le 30 novembre 2026 ?",
+      "a": "A",
+      "e": "La SNGD, adoptée en avril 2025, couvre la période 2025-2029.",
       "o": [
        "2025-2029",
        "2023-2027",
        "2026-2030",
        "2024-2028"
       ],
-      "a": "A",
-      "e": "La SNGD, adoptée en avril 2025, couvre la période 2025-2029."
-     }
+      "q": "Quelle est la période couverte par la Stratégie nationale de gestion de la diaspora (SNGD), dont le conseil de supervision s’est réuni le 30 novembre 2026 ?"
+     },
+     "t": "Le lundi 30 novembre 2026 à Ouagadougou, le ministère des Affaires étrangères a tenu la première session du conseil d’orientation et de supervision de la Stratégie nationale de gestion de la diaspora (SNGD) 2025-2029, adoptée en avril 2025. Plus de 15,8 milliards de F CFA sont à mobiliser sur trois ans."
     },
     {
      "h": "50 ans de la mission médicale chinoise",
-     "t": "Dans une tribune publiée le 30 novembre 2026 par Sidwaya, l’ambassadeur de Chine au Burkina, Deyong Zhao, a rappelé les 50 ans de la mission médicale chinoise, arrivée pour la première fois au Burkina en 1976 : plus de 100 000 patients pris en charge et plus de 5 000 interventions chirurgicales. La Chine a aussi construit l’hôpital de l’amitié de Koudougou (1988).",
      "q": "En quelle année la première mission médicale chinoise est-elle arrivée au Burkina ? (1976)",
      "qcm": {
-      "q": "En quelle année la première mission médicale chinoise est-elle arrivée sur le territoire burkinabè ?",
+      "a": "C",
+      "e": "La première mission médicale chinoise est arrivée en 1976, d’où le cinquantenaire célébré en 2026.",
       "o": [
        "1960",
        "1983",
        "1976",
        "1994"
       ],
-      "a": "C",
-      "e": "La première mission médicale chinoise est arrivée en 1976, d’où le cinquantenaire célébré en 2026."
-     }
+      "q": "En quelle année la première mission médicale chinoise est-elle arrivée sur le territoire burkinabè ?"
+     },
+     "t": "Dans une tribune publiée le 30 novembre 2026 par Sidwaya, l’ambassadeur de Chine au Burkina, Deyong Zhao, a rappelé les 50 ans de la mission médicale chinoise, arrivée pour la première fois au Burkina en 1976 : plus de 100 000 patients pris en charge et plus de 5 000 interventions chirurgicales. La Chine a aussi construit l’hôpital de l’amitié de Koudougou (1988)."
     },
     {
      "h": "Niger : mesures contre trois sociétés pétrolières",
-     "t": "Le samedi 28 novembre 2026, les autorités du Niger ont annoncé des mesures contre trois sociétés pétrolières liées au groupe chinois CNPC — CNPC-NP, la Société de raffinage de Zinder (SORAZ) et WAPCO, exploitant de l’oléoduc Niger-Bénin — qu’elles accusent de ne pas respecter le protocole de partenariat signé le 18 mai 2026.",
      "q": "Quelle société exploite l’oléoduc d’exportation du pétrole nigérien vers le Bénin ? (WAPCO)",
      "qcm": {
-      "q": "Parmi ces sociétés, lesquelles ont été visées par les mesures annoncées par le Niger le 28 novembre 2026 ?",
+      "a": "AC",
+      "e": "Les mesures visent CNPC-NP, la SORAZ et WAPCO ; Orano (uranium) et TotalEnergies n’étaient pas concernés.",
       "o": [
        "CNPC-NP",
        "Orano",
        "SORAZ",
        "TotalEnergies"
       ],
-      "a": "AC",
-      "e": "Les mesures visent CNPC-NP, la SORAZ et WAPCO ; Orano (uranium) et TotalEnergies n’étaient pas concernés."
-     }
+      "q": "Parmi ces sociétés, lesquelles ont été visées par les mesures annoncées par le Niger le 28 novembre 2026 ?"
+     },
+     "t": "Le samedi 28 novembre 2026, les autorités du Niger ont annoncé des mesures contre trois sociétés pétrolières liées au groupe chinois CNPC — CNPC-NP, la Société de raffinage de Zinder (SORAZ) et WAPCO, exploitant de l’oléoduc Niger-Bénin — qu’elles accusent de ne pas respecter le protocole de partenariat signé le 18 mai 2026."
     },
     {
      "h": "Journée mondiale de lutte contre le sida",
-     "t": "Ce mardi 1er décembre 2026, la Journée mondiale de lutte contre le sida, célébrée depuis 1988, a pour thème « Mettre fin au sida commence par la garantie de l’accès ». Selon l’ONUSIDA, qui fête ses 30 ans, le monde a enregistré en 2025 environ 1,2 million de nouvelles infections et 570 000 décès liés au sida, et 32,1 millions de personnes étaient sous traitement.",
      "q": "Depuis quelle année la Journée mondiale de lutte contre le sida est-elle célébrée le 1er décembre ? (1988)",
      "qcm": {
-      "q": "Combien de nouvelles infections à VIH l’ONUSIDA a-t-il recensées dans le monde en 2025 ?",
+      "a": "B",
+      "e": "En 2025, on compte environ 1,2 million de nouvelles infections ; 570 000 correspond aux décès et 32,1 millions aux personnes sous traitement.",
       "o": [
        "Environ 570 000",
        "Environ 1,2 million",
        "Environ 9 millions",
        "Environ 32,1 millions"
       ],
-      "a": "B",
-      "e": "En 2025, on compte environ 1,2 million de nouvelles infections ; 570 000 correspond aux décès et 32,1 millions aux personnes sous traitement."
-     }
+      "q": "Combien de nouvelles infections à VIH l’ONUSIDA a-t-il recensées dans le monde en 2025 ?"
+     },
+     "t": "Ce mardi 1er décembre 2026, la Journée mondiale de lutte contre le sida, célébrée depuis 1988, a pour thème « Mettre fin au sida commence par la garantie de l’accès ». Selon l’ONUSIDA, qui fête ses 30 ans, le monde a enregistré en 2025 environ 1,2 million de nouvelles infections et 570 000 décès liés au sida, et 32,1 millions de personnes étaient sous traitement."
     },
     {
      "h": "CPI : ouverture du procès de Rodrigo Duterte",
-     "t": "Le lundi 30 novembre 2026, le procès de l’ancien président philippin Rodrigo Duterte s’est ouvert devant la Cour pénale internationale (CPI) à La Haye (Pays-Bas). Poursuivi pour crimes contre l’humanité liés à sa « guerre contre la drogue », il a plaidé non coupable.",
      "q": "Devant quelle juridiction le procès de l’ex-président philippin Rodrigo Duterte s’est-il ouvert le 30 novembre 2026 ? (la Cour pénale internationale, à La Haye)",
      "qcm": {
-      "q": "De quoi l’ancien président philippin Rodrigo Duterte est-il accusé devant la CPI, dont le procès s’est ouvert le 30 novembre 2026 ?",
+      "a": "B",
+      "e": "Rodrigo Duterte est poursuivi pour crimes contre l’humanité liés à sa campagne antidrogue ; il a plaidé non coupable.",
       "o": [
        "De génocide",
        "De crimes contre l’humanité",
        "De crime d’agression",
        "De corruption"
       ],
-      "a": "B",
-      "e": "Rodrigo Duterte est poursuivi pour crimes contre l’humanité liés à sa campagne antidrogue ; il a plaidé non coupable."
-     }
+      "q": "De quoi l’ancien président philippin Rodrigo Duterte est-il accusé devant la CPI, dont le procès s’est ouvert le 30 novembre 2026 ?"
+     },
+     "t": "Le lundi 30 novembre 2026, le procès de l’ancien président philippin Rodrigo Duterte s’est ouvert devant la Cour pénale internationale (CPI) à La Haye (Pays-Bas). Poursuivi pour crimes contre l’humanité liés à sa « guerre contre la drogue », il a plaidé non coupable."
     },
     {
      "h": "CEEAC : le retrait du Rwanda acté",
-     "t": "Réunis le vendredi 27 novembre 2026 à Sipopo (Guinée équatoriale) pour le 27e sommet ordinaire de la Communauté économique des États de l’Afrique centrale (CEEAC), les chefs d’État ont acté le retrait du Rwanda, que Kigali avait annoncé en juin 2025.",
      "q": "Quel pays a vu son retrait de la CEEAC acté lors du sommet de Sipopo du 27 novembre 2026 ? (le Rwanda)",
      "qcm": {
-      "q": "Quel État membre a vu son retrait de la CEEAC acté par les chefs d’État le 27 novembre 2026 ?",
+      "a": "D",
+      "e": "Le retrait du Rwanda, annoncé en juin 2025, a été acté lors du 27e sommet ordinaire de la CEEAC à Sipopo.",
       "o": [
        "Le Burundi",
        "L’Angola",
        "Le Cameroun",
        "Le Rwanda"
       ],
-      "a": "D",
-      "e": "Le retrait du Rwanda, annoncé en juin 2025, a été acté lors du 27e sommet ordinaire de la CEEAC à Sipopo."
-     }
+      "q": "Quel État membre a vu son retrait de la CEEAC acté par les chefs d’État le 27 novembre 2026 ?"
+     },
+     "t": "Réunis le vendredi 27 novembre 2026 à Sipopo (Guinée équatoriale) pour le 27e sommet ordinaire de la Communauté économique des États de l’Afrique centrale (CEEAC), les chefs d’État ont acté le retrait du Rwanda, que Kigali avait annoncé en juin 2025."
     },
     {
      "h": "F1 : Antonelli gagne au Qatar",
-     "t": "Le dimanche 29 novembre 2026, l’Italien Kimi Antonelli (Mercedes), déjà sacré le 1er novembre au Mexique plus jeune champion du monde de l’histoire de la Formule 1, a remporté le Grand Prix du Qatar à Lusail, sa 10e victoire de la saison, devant son coéquipier George Russell.",
      "q": "Qui a remporté le Grand Prix de F1 du Qatar le 29 novembre 2026 ? (Kimi Antonelli, Mercedes)",
      "qcm": {
-      "q": "Quelles affirmations sur Kimi Antonelli sont exactes ?",
+      "a": "BC",
+      "e": "L’Italien Kimi Antonelli (Mercedes), plus jeune champion du monde de l’histoire, a gagné le GP du Qatar le 29 novembre 2026.",
       "o": [
        "Il pilote pour Ferrari",
        "Il est devenu le plus jeune champion du monde de F1 en 2026",
        "Il est de nationalité italienne",
        "Il a terminé 2e du GP du Qatar 2026"
       ],
-      "a": "BC",
-      "e": "L’Italien Kimi Antonelli (Mercedes), plus jeune champion du monde de l’histoire, a gagné le GP du Qatar le 29 novembre 2026."
-     }
+      "q": "Quelles affirmations sur Kimi Antonelli sont exactes ?"
+     },
+     "t": "Le dimanche 29 novembre 2026, l’Italien Kimi Antonelli (Mercedes), déjà sacré le 1er novembre au Mexique plus jeune champion du monde de l’histoire de la Formule 1, a remporté le Grand Prix du Qatar à Lusail, sa 10e victoire de la saison, devant son coéquipier George Russell."
     }
    ]
   },
@@ -2073,141 +2208,6 @@
       "q": "Selon le Bureau national des statistiques du Nigeria, quel était le taux d’inflation annuel en octobre 2026 ?"
      },
      "t": "Selon le Bureau national des statistiques (NBS) du Nigeria, l’inflation annuelle est tombée à 14,06 % en octobre 2026, contre 14,63 % en septembre ; l’inflation alimentaire a reculé à 19,13 %."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "label": "17 novembre 2026",
-   "title": "Note S&P, Sotigui d’Or et report à l’OIF",
-   "items": [
-    {
-     "h": "S&P relève la note du Burkina",
-     "q": "Quelle est la nouvelle note souveraine à long terme du Burkina Faso attribuée par S&P en novembre 2026 ? (B-)",
-     "qcm": {
-      "a": "C",
-      "e": "La note est passée de CCC+ à B- le 6 novembre 2026, avec une perspective stable.",
-      "o": [
-       "CCC+",
-       "B+",
-       "B-",
-       "BB-"
-      ],
-      "q": "En novembre 2026, S&P Global Ratings a relevé la note souveraine à long terme du Burkina Faso. Quelle est la nouvelle note ?"
-     },
-     "t": "Le 6 novembre 2026, S&P Global Ratings a relevé la note souveraine à long terme du Burkina Faso de « CCC+ » à « B- », avec une perspective stable ; la note à court terme passe de « C » à « B ». Le ministère de l’Économie et des Finances l’a annoncé le 16 novembre 2026."
-    },
-    {
-     "h": "Sotigui d’Or 2026",
-     "q": "Qui a remporté le Sotigui d’Or 2026 à Ouagadougou ? (la Camerounaise Emy Dany Bassong)",
-     "qcm": {
-      "a": "D",
-      "e": "L’actrice camerounaise Emy Dany Bassong a reçu le Sotigui d’Or lors de la 11e édition, en novembre 2026.",
-      "o": [
-       "Sénégalaise",
-       "Ivoirienne",
-       "Burkinabè",
-       "Camerounaise"
-      ],
-      "q": "Quelle est la nationalité d’Emy Dany Bassong, lauréate du Sotigui d’Or 2026 ?"
-     },
-     "t": "La 11e édition des Sotigui Awards s’est tenue du 11 au 14 novembre 2026 à Ouagadougou. La Camerounaise Emy Dany Bassong a remporté le Sotigui d’Or (avec deux autres prix) pour le film « Le Prix du pouvoir » d’Ebenezer Kepombia ; elle succède au Sénégalais Ibrahima Mbaye."
-    },
-    {
-     "h": "Retour des Burkinabè de Guinée",
-     "q": "Quel organisme coordonne l’accueil des Burkinabè rapatriés de Guinée ? (le CONASUR, Conseil national de secours d’urgence et de réhabilitation)",
-     "qcm": {
-      "a": "A",
-      "e": "Le CONASUR est présidé par la ministre de la Famille et de la Solidarité, le lieutenant-colonel Passowendé Pélagie Kaboré.",
-      "o": [
-       "Le ministère de la Famille et de la Solidarité",
-       "Le ministère des Affaires étrangères",
-       "Le ministère de la Santé",
-       "Le ministère de l’Administration territoriale"
-      ],
-      "q": "Quel ministère préside le CONASUR, chargé de l’accueil des Burkinabè rentrés de Guinée en novembre 2026 ?"
-     },
-     "t": "Selon le CONASUR, 4 625 Burkinabè rentrés de Guinée ont été accueillis le 15 novembre 2026, portant le total à 64 349 personnes. Le dispositif interministériel de gestion de crise a été activé par le Premier ministre le 3 novembre 2026."
-    },
-    {
-     "h": "Niamey, 100 ans de capitale",
-     "q": "Quelle ville était la capitale du Niger avant Niamey ? (Zinder)",
-     "qcm": {
-      "a": "B",
-      "e": "La capitale de la colonie du Niger a été transférée de Zinder à Niamey en 1926.",
-      "o": [
-       "Agadez",
-       "Zinder",
-       "Maradi",
-       "Tahoua"
-      ],
-      "q": "En 2026, Niamey fête ses 100 ans comme capitale du Niger. Quelle ville était la capitale avant elle ?"
-     },
-     "t": "Le 15 novembre 2026, l’Agence nigérienne de presse a rapporté la célébration du centenaire de Niamey comme capitale, notamment avec une compétition de kokowa (lutte traditionnelle). Niamey a remplacé Zinder comme capitale de la colonie du Niger en 1926."
-    },
-    {
-     "h": "15e Rencontres de Bamako",
-     "q": "Quel événement culturel est connu sous le nom de « Rencontres de Bamako » ? (la Biennale africaine de la photographie)",
-     "qcm": {
-      "a": "C",
-      "e": "Les Rencontres de Bamako sont la Biennale africaine de la photographie ; la 15e édition a pour titre « Refabulation(s) ».",
-      "o": [
-       "Le cinéma",
-       "La musique",
-       "La photographie",
-       "La sculpture"
-      ],
-      "q": "Les « Rencontres de Bamako », dont la 15e édition s’ouvre le 26 novembre 2026, sont consacrées à quel art ?"
-     },
-     "t": "La 15e édition des Rencontres de Bamako, Biennale africaine de la photographie, se tiendra du 26 novembre 2026 au 26 janvier 2027 sous le titre « Refabulation(s) ». La commissaire générale est Armelle Dakouo."
-    },
-    {
-     "h": "OIF : élection reportée",
-     "q": "De quel pays est originaire Louise Mushikiwabo, secrétaire générale de l’OIF dont le mandat a été prolongé ? (Rwanda)",
-     "qcm": {
-      "a": "D",
-      "e": "Faute d’accord, l’élection a été reportée d’un an et Louise Mushikiwabo reste en poste jusqu’en 2027.",
-      "o": [
-       "L’élection de Juliana Amato Lumumba",
-       "L’élection de Dacian Cioloș",
-       "La suppression du poste de secrétaire général",
-       "Le report de l’élection et la prolongation du mandat de Louise Mushikiwabo"
-      ],
-      "q": "Qu’a décidé le 20e Sommet de la Francophonie, le 16 novembre 2026 à Phnom Penh ?"
-     },
-     "t": "Le 16 novembre 2026, au 20e Sommet de la Francophonie à Phnom Penh (Cambodge), l’élection du secrétaire général de l’OIF a été reportée de douze mois, une première. Le mandat de la Rwandaise Louise Mushikiwabo est prolongé jusqu’en 2027 ; les autres candidats étaient Juliana Amato Lumumba (RDC), Coumba Bâ (Mauritanie) et Dacian Cioloș (Roumanie)."
-    },
-    {
-     "h": "FIFA : Diallo défie Infantino",
-     "q": "Quel dirigeant l’UEFA a-t-elle proposé en novembre 2026 pour la présidence de la FIFA ? (Philippe Diallo, président de la FFF)",
-     "qcm": {
-      "a": "A",
-      "e": "Philippe Diallo est président de la FFF ; il affrontera Gianni Infantino, président de la FIFA depuis 2016.",
-      "o": [
-       "La Fédération française de football",
-       "La Fédération sénégalaise de football",
-       "La Fédération belge de football",
-       "La Confédération africaine de football"
-      ],
-      "q": "Philippe Diallo, candidat de l’UEFA à la présidence de la FIFA, préside quelle fédération ?"
-     },
-     "t": "Le 16 novembre 2026, le comité exécutif de l’UEFA a proposé Philippe Diallo, président de la Fédération française de football (FFF), comme candidat à la présidence de la FIFA face à Gianni Infantino. L’élection doit avoir lieu en mars 2027."
-    },
-    {
-     "h": "Échec de la fusée Vulcan",
-     "q": "Quelle entreprise exploite la fusée Vulcan ? (United Launch Alliance, ULA)",
-     "qcm": {
-      "a": "AC",
-      "e": "Vulcan est la fusée d’ULA et les 40 satellites perdus appartenaient à la constellation Amazon Leo d’Amazon.",
-      "o": [
-       "La fusée est exploitée par United Launch Alliance (ULA)",
-       "Les satellites appartenaient à Starlink (SpaceX)",
-       "Les satellites étaient destinés à la constellation Internet Amazon Leo",
-       "La fusée a été lancée depuis Kourou (Guyane)"
-      ],
-      "q": "Le 15 novembre 2026, une fusée Vulcan a échoué en emportant 40 satellites. Quelles affirmations sont exactes ?"
-     },
-     "t": "Le dimanche 15 novembre 2026, le lancement d’une fusée Vulcan de United Launch Alliance (ULA) transportant 40 satellites Internet Amazon Leo (ex-projet Kuiper) a échoué ; les satellites ont été perdus. C’est le premier échec total de ce lanceur."
     }
    ]
   }
