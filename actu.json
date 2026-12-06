@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "days": [
+  {
+   "date": "2026-12-06",
+   "label": "dimanche 6 décembre 2026",
+   "title": "L’ARCOD prête serment, la Gambie vote et Milei prend la tête du Mercosur",
+   "items": [
+    {
+     "h": "ARCOD et CSM : 21 membres prêtent serment",
+     "t": "Le vendredi 4 décembre 2026 à Ouagadougou, 21 membres — 10 du Conseil supérieur de la magistrature (CSM) et 11 de l’Autorité de régulation de la communication et du traitement des données à caractère personnel (ARCOD) — ont prêté serment devant le Conseil constitutionnel présidé par Barthélémy Kéré. L’ARCOD, présidée par Wendinougdi Louis Modeste Ouédraogo, est née de la fusion du Conseil supérieur de la communication (CSC) et de la Commission de l’informatique et des libertés (CIL).",
+     "q": "Devant quelle institution les membres de l’ARCOD ont-ils prêté serment le 4 décembre 2026 ? (le Conseil constitutionnel, présidé par Barthélémy Kéré)",
+     "qcm": {
+      "q": "L’ARCOD, dont les membres ont prêté serment le 4 décembre 2026, est issue de la fusion de quelles structures ?",
+      "o": [
+       "La CENI",
+       "Le Conseil supérieur de la communication (CSC)",
+       "L’ASCE-LC",
+       "La Commission de l’informatique et des libertés (CIL)"
+      ],
+      "a": "BD",
+      "e": "L’ARCOD (Autorité de régulation de la communication et du traitement des données à caractère personnel) regroupe l’ex-CSC et l’ex-CIL."
+     }
+    },
+    {
+     "h": "Cinq ambassadeurs présentent leurs lettres de créance",
+     "t": "Le vendredi 4 décembre 2026, le Président du Faso, le capitaine Ibrahim Traoré, a reçu les lettres de créance de cinq ambassadeurs, dont Moses Rugema, ambassadeur du Rwanda avec résidence à Abuja (Nigeria) ; les relations diplomatiques entre le Burkina et le Rwanda ont été établies le 7 septembre 2004. Les ambassadeurs du Liban (Magida Karaki), de la Slovaquie (Martin Podstavek) et du Congo (Gaston Gakosso) figuraient aussi parmi eux.",
+     "q": "Dans quelle ville réside le nouvel ambassadeur du Rwanda accrédité au Burkina Faso, Moses Rugema ? (Abuja, au Nigeria)",
+     "qcm": {
+      "q": "Le 4 décembre 2026, Moses Rugema a présenté ses lettres de créance au Président du Faso. Où se trouve sa résidence ?",
+      "o": [
+       "Accra (Ghana)",
+       "Dakar (Sénégal)",
+       "Abuja (Nigeria)",
+       "Abidjan (Côte d’Ivoire)"
+      ],
+      "a": "C",
+      "e": "Moses Rugema est ambassadeur extraordinaire et plénipotentiaire du Rwanda auprès du Burkina Faso, avec résidence à Abuja."
+     }
+    },
+    {
+     "h": "11-Décembre : le président du Botswana attendu",
+     "t": "Le président du Botswana, Duma Gideon Boko, est attendu à Ouagadougou le 11 décembre 2026 pour les festivités du 66e anniversaire de l’indépendance du Burkina Faso, dans le cadre d’une tournée officielle au Qatar et au Burkina du 4 au 12 décembre 2026 (annonce relayée le 5 décembre).",
+     "q": "Quel anniversaire de l’indépendance le Burkina Faso célèbre-t-il le 11 décembre 2026 ? (le 66e)",
+     "qcm": {
+      "q": "Quel chef d’État est attendu à Ouagadougou pour le 66e anniversaire de l’indépendance, le 11 décembre 2026 ?",
+      "o": [
+       "Duma Gideon Boko (Botswana)",
+       "Hakainde Hichilema (Zambie)",
+       "Bassirou Diomaye Faye (Sénégal)",
+       "Peter Mutharika (Malawi)"
+      ],
+      "a": "A",
+      "e": "Duma Gideon Boko, président du Botswana, a annoncé sa venue à Ouagadougou le 11 décembre 2026 au terme d’une tournée commencée au Qatar."
+     }
+    },
+    {
+     "h": "Journée internationale des volontaires",
+     "t": "Le samedi 5 décembre 2026, le ministère en charge de la Jeunesse et de l’Emploi a organisé à Ouagadougou une journée dédiée aux volontaires burkinabè, à l’occasion de la Journée internationale des volontaires, célébrée chaque 5 décembre depuis son institution par l’Assemblée générale des Nations unies en 1985.",
+     "q": "À quelle date célèbre-t-on la Journée internationale des volontaires ? (le 5 décembre)",
+     "qcm": {
+      "q": "À quelle date la Journée internationale des volontaires est-elle célébrée chaque année ?",
+      "o": [
+       "1er décembre",
+       "5 décembre",
+       "10 décembre",
+       "18 décembre"
+      ],
+      "a": "B",
+      "e": "Instituée par l’ONU en 1985, la Journée internationale des volontaires a lieu le 5 décembre ; le 1er décembre est la Journée mondiale du sida et le 10 décembre celle des droits de l’homme."
+     }
+    },
+    {
+     "h": "UEMOA : un mois de paiements instantanés PI-SPI",
+     "t": "Selon un communiqué de la BCEAO du 4 décembre 2026, la Plateforme interopérable du système de paiement instantané (PI-SPI) a enregistré environ 250 000 opérations pour plus de 13 milliards de FCFA au 2 décembre 2026, avec 175 participants dans les huit pays de l’UEMOA ; les transactions inférieures ou égales au seuil de gratuité de 8 000 FCFA représentent 60 % des opérations.",
+     "q": "Quelle banque centrale gère le système de paiement instantané PI-SPI de l’UEMOA ? (la BCEAO)",
+     "qcm": {
+      "q": "Quel est le seuil de gratuité des transactions sur la plateforme de paiement instantané PI-SPI de l’UEMOA ?",
+      "o": [
+       "5 000 FCFA",
+       "10 000 FCFA",
+       "2 000 FCFA",
+       "8 000 FCFA"
+      ],
+      "a": "D",
+      "e": "Les transactions d’un montant inférieur ou égal à 8 000 FCFA sont gratuites ; elles représentent 60 % des opérations du premier mois."
+     }
+    },
+    {
+     "h": "Gambie : présidentielle du 5 décembre",
+     "t": "Le samedi 5 décembre 2026, plus de 1,14 million d’électeurs gambiens étaient appelés aux urnes pour élire leur président ; le sortant Adama Barrow (NPP), au pouvoir depuis 2017, briguait un troisième mandat face notamment à Ousainou Darboe (UDP). Les Gambiens votent en déposant une bille dans le tonneau de leur candidat ; les résultats officiels de la commission électorale (IEC) étaient attendus le dimanche 6 décembre.",
+     "q": "Quel président sortant de la Gambie briguait un troisième mandat le 5 décembre 2026 ? (Adama Barrow)",
+     "qcm": {
+      "q": "Quelle est la particularité du mode de vote à l’élection présidentielle en Gambie ?",
+      "o": [
+       "Un vote par machine électronique",
+       "Un vote à main levée",
+       "Une bille déposée dans le tonneau du candidat choisi",
+       "Un vote uniquement par correspondance"
+      ],
+      "a": "C",
+      "e": "En Gambie, chaque électeur dépose une bille dans le tonneau (fût) portant la photo et la couleur du candidat de son choix."
+     }
+    },
+    {
+     "h": "Mercosur : Javier Milei prend la présidence tournante",
+     "t": "Le vendredi 4 décembre 2026, lors d’un sommet à Montevideo (Uruguay), le président argentin Javier Milei a pris pour six mois la présidence pro tempore du Mercosur, le marché commun sud-américain.",
+     "q": "Dans quelle ville s’est tenu le sommet du Mercosur du 4 décembre 2026 ? (Montevideo, en Uruguay)",
+     "qcm": {
+      "q": "Le 4 décembre 2026, Javier Milei a pris la présidence pro tempore du Mercosur. Quelles affirmations sont exactes ?",
+      "o": [
+       "Javier Milei est le président de l’Argentine",
+       "La présidence pro tempore dure un an",
+       "Le sommet s’est tenu à Brasília",
+       "Le sommet s’est tenu à Montevideo"
+      ],
+      "a": "AD",
+      "e": "Le président argentin Javier Milei a pris la présidence tournante, d’une durée de six mois, au sommet de Montevideo."
+     }
+    },
+    {
+     "h": "PNUE : les Seychelles « Champion de la Terre » 2026",
+     "t": "Le 2 décembre 2026 à Nairobi, le Programme des Nations unies pour l’environnement (PNUE) a désigné quatre « Champions de la Terre » 2026 pour la protection des océans : les Seychelles (leadership politique), la photographe mexicaine Cristina Mittermeier, la World Surf League et la biologiste marine sri-lankaise Asha de Vos. Les Seychelles ont émis en 2018 la première obligation bleue souveraine au monde (15 millions de dollars).",
+     "q": "Quel pays africain figure parmi les « Champions de la Terre » 2026 du PNUE ? (les Seychelles)",
+     "qcm": {
+      "q": "Quel pays africain a été désigné « Champion de la Terre » 2026 par le PNUE dans la catégorie leadership politique ?",
+      "o": [
+       "Maurice",
+       "Les Seychelles",
+       "Le Cap-Vert",
+       "Madagascar"
+      ],
+      "a": "B",
+      "e": "Les Seychelles sont récompensées pour la protection des océans, notamment l’échange dette-nature marin et la première obligation bleue souveraine (2018)."
+     }
+    },
+    {
+     "h": "UE : l’électrique dépasse l’essence sur un an",
+     "t": "Selon des données du groupe de réflexion Ember publiées le 2 décembre 2026, les voitures 100 % électriques ont représenté 23 % des immatriculations neuves dans l’Union européenne sur les douze mois allant jusqu’à octobre 2026, contre 22 % pour l’essence : une première. Le Danemark est en tête avec 81 % de voitures électriques.",
+     "q": "Quel pays de l’UE a la plus forte part de voitures électriques dans les ventes neuves selon Ember (décembre 2026) ? (le Danemark, 81 %)",
+     "qcm": {
+      "q": "Quelle part des immatriculations de voitures neuves dans l’UE les voitures 100 % électriques ont-elles atteinte sur les douze mois jusqu’à octobre 2026 ?",
+      "o": [
+       "15 %",
+       "30 %",
+       "18 %",
+       "23 %"
+      ],
+      "a": "D",
+      "e": "Avec 23 % contre 22 % pour l’essence, l’électrique a dépassé l’essence sur douze mois pour la première fois dans l’UE."
+     }
+    },
+    {
+     "h": "UNSAC : le Gabon prend la présidence à Libreville",
+     "t": "Le vendredi 4 décembre 2026 à Libreville, la 62e réunion ministérielle du Comité consultatif permanent des Nations unies chargé des questions de sécurité en Afrique centrale (UNSAC), qui regroupe 11 États, s’est ouverte sur le thème de la sécurité maritime et des eaux continentales partagées ; le Gabon a pris pour six mois la présidence tournante du Comité, succédant au Burundi.",
+     "q": "Quel pays a succédé au Burundi à la présidence tournante de l’UNSAC le 4 décembre 2026 ? (le Gabon)",
+     "qcm": {
+      "q": "Quel pays a pris la présidence tournante de l’UNSAC lors de sa 62e réunion ministérielle, le 4 décembre 2026 ?",
+      "o": [
+       "Le Gabon",
+       "Le Cameroun",
+       "Le Tchad",
+       "Le Congo"
+      ],
+      "a": "A",
+      "e": "Hôte de la 62e réunion à Libreville, le Gabon a succédé au Burundi à la présidence de l’UNSAC pour six mois."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "label": "samedi 5 décembre 2026",
@@ -8,163 +175,163 @@
    "items": [
     {
      "h": "Mines : création du SPTSE",
-     "t": "Le jeudi 3 décembre 2026, le Conseil des ministres présidé par le capitaine Ibrahim Traoré a adopté un rapport portant création d’un Secrétariat permanent pour la transparence dans le secteur extractif (SPTSE), rattaché à la Primature, afin d’assurer une traçabilité optimale des revenus extractifs. Le même Conseil a nommé Alain Christian Bamouni directeur général de La Poste Burkina Faso.",
      "q": "Quelle structure le Conseil des ministres du 3 décembre 2026 a-t-il créée pour la transparence des revenus miniers ? (le Secrétariat permanent pour la transparence dans le secteur extractif, SPTSE)",
      "qcm": {
-      "q": "Que signifie le sigle SPTSE, structure créée en Conseil des ministres le 3 décembre 2026 ?",
+      "a": "C",
+      "e": "Le SPTSE, rattaché à la Primature, doit assurer la traçabilité des revenus du secteur extractif.",
       "o": [
        "Société publique de transformation des substances extractives",
        "Service de protection des travailleurs du secteur énergétique",
        "Secrétariat permanent pour la transparence dans le secteur extractif",
        "Structure de promotion du tourisme et des sites écologiques"
       ],
-      "a": "C",
-      "e": "Le SPTSE, rattaché à la Primature, doit assurer la traçabilité des revenus du secteur extractif."
-     }
+      "q": "Que signifie le sigle SPTSE, structure créée en Conseil des ministres le 3 décembre 2026 ?"
+     },
+     "t": "Le jeudi 3 décembre 2026, le Conseil des ministres présidé par le capitaine Ibrahim Traoré a adopté un rapport portant création d’un Secrétariat permanent pour la transparence dans le secteur extractif (SPTSE), rattaché à la Primature, afin d’assurer une traçabilité optimale des revenus extractifs. Le même Conseil a nommé Alain Christian Bamouni directeur général de La Poste Burkina Faso."
     },
     {
      "h": "Joseph Ki-Zerbo, 20 ans après",
-     "t": "Le vendredi 4 décembre 2026, l’université Joseph Ki-Zerbo de Ouagadougou a organisé une journée scientifique commémorative sur le thème « Identités pour le développement de l’Afrique », 20 ans après la disparition de l’historien Joseph Ki-Zerbo, décédé le 4 décembre 2006 à Ouagadougou.",
      "q": "En quelle année est décédé l’historien burkinabè Joseph Ki-Zerbo ? (en 2006, le 4 décembre)",
      "qcm": {
-      "q": "Quel ouvrage de référence est l’œuvre de l’historien burkinabè Joseph Ki-Zerbo, disparu le 4 décembre 2006 ?",
+      "a": "A",
+      "e": "Histoire de l’Afrique noire (1972) est de Ki-Zerbo ; les autres titres sont de Cheikh Hamidou Kane, Ahmadou Kourouma et Cheikh Anta Diop.",
       "o": [
        "Histoire de l’Afrique noire",
        "L’Aventure ambiguë",
        "Les Soleils des indépendances",
        "Nations nègres et culture"
       ],
-      "a": "A",
-      "e": "Histoire de l’Afrique noire (1972) est de Ki-Zerbo ; les autres titres sont de Cheikh Hamidou Kane, Ahmadou Kourouma et Cheikh Anta Diop."
-     }
+      "q": "Quel ouvrage de référence est l’œuvre de l’historien burkinabè Joseph Ki-Zerbo, disparu le 4 décembre 2006 ?"
+     },
+     "t": "Le vendredi 4 décembre 2026, l’université Joseph Ki-Zerbo de Ouagadougou a organisé une journée scientifique commémorative sur le thème « Identités pour le développement de l’Afrique », 20 ans après la disparition de l’historien Joseph Ki-Zerbo, décédé le 4 décembre 2006 à Ouagadougou."
     },
     {
      "h": "Football : les Étalons U15 champions de l’UFOA B",
-     "t": "Le jeudi 3 décembre 2026, les Étalons U15 du Burkina Faso ont remporté la finale du tournoi de la zone UFOA B face à la Côte d’Ivoire.",
      "q": "Contre quelle équipe les Étalons U15 ont-ils remporté la finale du tournoi UFOA B le 3 décembre 2026 ? (la Côte d’Ivoire)",
      "qcm": {
-      "q": "Les Étalons U15 ont gagné le tournoi de la zone UFOA B le 3 décembre 2026. Lequel de ces pays n’appartient PAS à la zone UFOA B ?",
+      "a": "B",
+      "e": "Le Mali relève de la zone UFOA A ; le Ghana, la Côte d’Ivoire, le Togo et le Burkina sont dans la zone UFOA B.",
       "o": [
        "Ghana",
        "Mali",
        "Côte d’Ivoire",
        "Togo"
       ],
-      "a": "B",
-      "e": "Le Mali relève de la zone UFOA A ; le Ghana, la Côte d’Ivoire, le Togo et le Burkina sont dans la zone UFOA B."
-     }
+      "q": "Les Étalons U15 ont gagné le tournoi de la zone UFOA B le 3 décembre 2026. Lequel de ces pays n’appartient PAS à la zone UFOA B ?"
+     },
+     "t": "Le jeudi 3 décembre 2026, les Étalons U15 du Burkina Faso ont remporté la finale du tournoi de la zone UFOA B face à la Côte d’Ivoire."
     },
     {
      "h": "Niger : budget 2027 de 3 429,21 milliards FCFA",
-     "t": "Le mardi 1er décembre 2026, le Conseil des ministres présidé par le général d’armée Abdourahamane Tiani a adopté le projet d’ordonnance portant loi de finances 2027 du Niger, équilibré à 3 429,21 milliards FCFA, contre 2 980,54 milliards en 2026, soit une hausse de 15,05 %.",
      "q": "À combien s’élève le budget 2027 du Niger adopté le 1er décembre 2026 ? (3 429,21 milliards FCFA)",
      "qcm": {
-      "q": "À quel montant est équilibrée la loi de finances 2027 du Niger adoptée en Conseil des ministres le 1er décembre 2026 ?",
+      "a": "D",
+      "e": "Le budget 2027 atteint 3 429,21 milliards FCFA, en hausse de 15,05 % par rapport aux 2 980,54 milliards de 2026.",
       "o": [
        "2 980,54 milliards FCFA",
        "3 072,77 milliards FCFA",
        "4 988,5 milliards FCFA",
        "3 429,21 milliards FCFA"
       ],
-      "a": "D",
-      "e": "Le budget 2027 atteint 3 429,21 milliards FCFA, en hausse de 15,05 % par rapport aux 2 980,54 milliards de 2026."
-     }
+      "q": "À quel montant est équilibrée la loi de finances 2027 du Niger adoptée en Conseil des ministres le 1er décembre 2026 ?"
+     },
+     "t": "Le mardi 1er décembre 2026, le Conseil des ministres présidé par le général d’armée Abdourahamane Tiani a adopté le projet d’ordonnance portant loi de finances 2027 du Niger, équilibré à 3 429,21 milliards FCFA, contre 2 980,54 milliards en 2026, soit une hausse de 15,05 %."
     },
     {
      "h": "Niger : le Sabre national à Zinder, un centre du cinéma créé",
-     "t": "Lors du Conseil des ministres du 1er décembre 2026, le Niger a créé le Centre national de la cinématographie du Niger (CNCN) et annoncé que la 47e édition du Sabre national de lutte traditionnelle se tiendra du 22 au 27 décembre 2026 à Zinder.",
      "q": "Quelle ville accueille la 47e édition du Sabre national de lutte traditionnelle du Niger, du 22 au 27 décembre 2026 ? (Zinder)",
      "qcm": {
-      "q": "Où se tiendra la 47e édition du Sabre national de lutte traditionnelle du Niger (22-27 décembre 2026) ?",
+      "a": "B",
+      "e": "Le Conseil des ministres nigérien du 1er décembre 2026 a annoncé Zinder comme ville hôte de la 47e édition.",
       "o": [
        "Niamey",
        "Zinder",
        "Agadez",
        "Maradi"
       ],
-      "a": "B",
-      "e": "Le Conseil des ministres nigérien du 1er décembre 2026 a annoncé Zinder comme ville hôte de la 47e édition."
-     }
+      "q": "Où se tiendra la 47e édition du Sabre national de lutte traditionnelle du Niger (22-27 décembre 2026) ?"
+     },
+     "t": "Lors du Conseil des ministres du 1er décembre 2026, le Niger a créé le Centre national de la cinématographie du Niger (CNCN) et annoncé que la 47e édition du Sabre national de lutte traditionnelle se tiendra du 22 au 27 décembre 2026 à Zinder."
     },
     {
      "h": "Gambie : présidentielle ce 5 décembre",
-     "t": "Ce samedi 5 décembre 2026, les Gambiens élisent leur président ; le chef de l’État sortant Adama Barrow, au pouvoir depuis 2017, brigue un troisième mandat. La mission d’observation de la CEDEAO est conduite par José Ulisses Correia e Silva, ancien Premier ministre du Cap-Vert.",
      "q": "Quel président gambien sortant brigue un 3e mandat le 5 décembre 2026 ? (Adama Barrow)",
      "qcm": {
-      "q": "À propos de la Gambie, qui vote le 5 décembre 2026, quelles affirmations sont exactes ?",
+      "a": "ACD",
+      "e": "La Gambie, dont la capitale est Banjul, vote traditionnellement avec des billes ; elle est membre de la CEDEAO, pas de l’AES.",
       "o": [
        "Adama Barrow est président depuis 2017",
        "La Gambie est membre de la Confédération AES",
        "Les électeurs votent en déposant une bille dans un fût",
        "Sa capitale est Banjul"
       ],
-      "a": "ACD",
-      "e": "La Gambie, dont la capitale est Banjul, vote traditionnellement avec des billes ; elle est membre de la CEDEAO, pas de l’AES."
-     }
+      "q": "À propos de la Gambie, qui vote le 5 décembre 2026, quelles affirmations sont exactes ?"
+     },
+     "t": "Ce samedi 5 décembre 2026, les Gambiens élisent leur président ; le chef de l’État sortant Adama Barrow, au pouvoir depuis 2017, brigue un troisième mandat. La mission d’observation de la CEDEAO est conduite par José Ulisses Correia e Silva, ancien Premier ministre du Cap-Vert."
     },
     {
      "h": "BCEAO : taux directeurs inchangés",
-     "t": "Le Comité de politique monétaire de la Banque centrale des États de l’Afrique de l’Ouest (BCEAO), réuni à Dakar, a décidé de maintenir inchangés ses taux directeurs, a-t-on appris le mercredi 2 décembre 2026, dans un contexte de remontée de l’inflation dans l’UEMOA.",
      "q": "Dans quelle ville se trouve le siège de la BCEAO ? (Dakar)",
      "qcm": {
-      "q": "La BCEAO a maintenu ses taux directeurs début décembre 2026. Lesquels de ces pays utilisent le franc CFA émis par la BCEAO ?",
+      "a": "AC",
+      "e": "Le Burkina Faso et le Niger sont membres de l’UEMOA ; le Ghana (cedi) et la Guinée (franc guinéen) ont leur propre monnaie.",
       "o": [
        "Burkina Faso",
        "Ghana",
        "Niger",
        "Guinée"
       ],
-      "a": "AC",
-      "e": "Le Burkina Faso et le Niger sont membres de l’UEMOA ; le Ghana (cedi) et la Guinée (franc guinéen) ont leur propre monnaie."
-     }
+      "q": "La BCEAO a maintenu ses taux directeurs début décembre 2026. Lesquels de ces pays utilisent le franc CFA émis par la BCEAO ?"
+     },
+     "t": "Le Comité de politique monétaire de la Banque centrale des États de l’Afrique de l’Ouest (BCEAO), réuni à Dakar, a décidé de maintenir inchangés ses taux directeurs, a-t-on appris le mercredi 2 décembre 2026, dans un contexte de remontée de l’inflation dans l’UEMOA."
     },
     {
      "h": "FAO : 3 milliards de dollars demandés pour 2027",
-     "t": "Le vendredi 4 décembre 2026, la FAO a lancé un appel de près de 3 milliards de dollars pour venir en aide à 80 millions de personnes dans 54 pays et territoires en 2027 ; elle estime la production céréalière mondiale 2026 à environ 3 milliards de tonnes, en baisse de 1,7 %.",
      "q": "Combien de personnes l’appel de la FAO du 4 décembre 2026 vise-t-il à aider en 2027 ? (80 millions)",
      "qcm": {
-      "q": "Selon l’appel lancé par la FAO le 4 décembre 2026, combien de personnes doivent être aidées en 2027 ?",
+      "a": "C",
+      "e": "La FAO, dont le siège est à Rome, demande près de 3 milliards de dollars pour 80 millions de personnes dans 54 pays et territoires.",
       "o": [
        "8 millions",
        "49 millions",
        "80 millions",
        "800 millions"
       ],
-      "a": "C",
-      "e": "La FAO, dont le siège est à Rome, demande près de 3 milliards de dollars pour 80 millions de personnes dans 54 pays et territoires."
-     }
+      "q": "Selon l’appel lancé par la FAO le 4 décembre 2026, combien de personnes doivent être aidées en 2027 ?"
+     },
+     "t": "Le vendredi 4 décembre 2026, la FAO a lancé un appel de près de 3 milliards de dollars pour venir en aide à 80 millions de personnes dans 54 pays et territoires en 2027 ; elle estime la production céréalière mondiale 2026 à environ 3 milliards de tonnes, en baisse de 1,7 %."
     },
     {
      "h": "Eau : conférence de l’ONU à Abou Dhabi",
-     "t": "La Conférence des Nations Unies sur l’eau 2026 se tiendra du 8 au 10 décembre 2026 à Abou Dhabi, coorganisée par les Émirats arabes unis et le Sénégal ; la suivante est prévue en 2028 au Tadjikistan (ONU Info, 4 décembre 2026).",
      "q": "Quels pays coorganisent la Conférence des Nations Unies sur l’eau du 8 au 10 décembre 2026 ? (les Émirats arabes unis et le Sénégal)",
      "qcm": {
-      "q": "Quels pays coorganisent la Conférence des Nations Unies sur l’eau 2026, à Abou Dhabi du 8 au 10 décembre ?",
+      "a": "D",
+      "e": "Les Émirats arabes unis et le Sénégal coorganisent l’édition 2026 ; le Tadjikistan et les Pays-Bas avaient coorganisé celle de 2023.",
       "o": [
        "Le Tadjikistan et les Pays-Bas",
        "L’Égypte et le Maroc",
        "Le Qatar et le Kenya",
        "Les Émirats arabes unis et le Sénégal"
       ],
-      "a": "D",
-      "e": "Les Émirats arabes unis et le Sénégal coorganisent l’édition 2026 ; le Tadjikistan et les Pays-Bas avaient coorganisé celle de 2023."
-     }
+      "q": "Quels pays coorganisent la Conférence des Nations Unies sur l’eau 2026, à Abou Dhabi du 8 au 10 décembre ?"
+     },
+     "t": "La Conférence des Nations Unies sur l’eau 2026 se tiendra du 8 au 10 décembre 2026 à Abou Dhabi, coorganisée par les Émirats arabes unis et le Sénégal ; la suivante est prévue en 2028 au Tadjikistan (ONU Info, 4 décembre 2026)."
     },
     {
      "h": "Prix Nobel de la paix : nouveau président du comité en 2027",
-     "t": "Le 3 décembre 2026, le Parti travailliste norvégien a choisi de ne pas reconduire Jørgen Watne Frydnes à la présidence du Comité Nobel norvégien, qui décerne le prix Nobel de la paix ; Sturla Stålsett doit le présider à partir de 2027.",
      "q": "Qui doit présider le Comité Nobel norvégien à partir de 2027 ? (Sturla Stålsett)",
      "qcm": {
-      "q": "Qui doit prendre la présidence du Comité Nobel norvégien, qui attribue le prix Nobel de la paix, à partir de 2027 ?",
+      "a": "B",
+      "e": "Sturla Stålsett succédera en 2027 à Jørgen Watne Frydnes, président sortant non reconduit.",
       "o": [
        "Jørgen Watne Frydnes",
        "Sturla Stålsett",
        "Jens Stoltenberg",
        "Berit Reiss-Andersen"
       ],
-      "a": "B",
-      "e": "Sturla Stålsett succédera en 2027 à Jørgen Watne Frydnes, président sortant non reconduit."
-     }
+      "q": "Qui doit prendre la présidence du Comité Nobel norvégien, qui attribue le prix Nobel de la paix, à partir de 2027 ?"
+     },
+     "t": "Le 3 décembre 2026, le Parti travailliste norvégien a choisi de ne pas reconduire Jørgen Watne Frydnes à la présidence du Comité Nobel norvégien, qui décerne le prix Nobel de la paix ; Sturla Stålsett doit le présider à partir de 2027."
     }
    ]
   },
@@ -2025,157 +2192,6 @@
       "q": "Quel pays membre du G20 n’est pas invité au sommet de Miami de décembre 2026 ?"
      },
      "t": "Le 21e sommet du G20 est prévu les 14 et 15 décembre 2026 à Doral, près de Miami (États-Unis), sous la présidence de Donald Trump ; l’Afrique du Sud, qui a présidé le G20 en 2025, n’y est pas invitée."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "label": "dimanche 22 novembre 2026",
-   "title": "Ligue de la souveraineté, monnaie ECO et COP31 en prolongation",
-   "items": [
-    {
-     "h": "Ligue de la souveraineté : les logos des 20 équipes dévoilés",
-     "q": "Combien d’équipes compte la Ligue de la souveraineté, dont les logos ont été dévoilés le 20 novembre 2026 ? (20 équipes)",
-     "qcm": {
-      "a": "C",
-      "e": "Les 20 équipes sont réparties en deux poules de dix ; leurs logos ont été dévoilés le 20 novembre 2026 à Ouagadougou.",
-      "o": [
-       "12 équipes",
-       "16 équipes",
-       "20 équipes",
-       "24 équipes"
-      ],
-      "q": "Combien d’équipes compte la Ligue de la souveraineté, championnat national de football des régions du Burkina Faso ?"
-     },
-     "t": "Le 20 novembre 2026 à Ouagadougou, les identités visuelles des 20 équipes de la Ligue de la souveraineté, réparties en deux poules de dix, ont été présentées sous la présidence de la ministre des Sports. Ce championnat national de football des régions a été créé par le Conseil des ministres du 8 octobre 2026, dans le cadre de l’Initiative présidentielle pour la relève et la promotion de l’élite sportive (IPRE)."
-    },
-    {
-     "h": "La Guinée interdit la diffusion de la RTB",
-     "q": "Quelle institution guinéenne a interdit la diffusion de la RTB le 19 novembre 2026 ? (la Haute Autorité de la communication, HAC)",
-     "qcm": {
-      "a": "B",
-      "e": "C’est la HAC, régulateur guinéen des médias, qui a prononcé l’interdiction le 19 novembre 2026.",
-      "o": [
-       "Le Conseil national de la transition",
-       "La Haute Autorité de la communication (HAC)",
-       "La Cour suprême",
-       "Le ministère des Affaires étrangères"
-      ],
-      "q": "Quelle institution guinéenne a interdit, le 19 novembre 2026, la diffusion de la télévision publique burkinabè (RTB) en Guinée ?"
-     },
-     "t": "Le 19 novembre 2026, la Haute Autorité de la communication (HAC) de Guinée a interdit la diffusion de la Radiodiffusion Télévision du Burkina (RTB) sur tout le territoire guinéen, pour atteinte à l’image du président Mamadi Doumbouya, dans un contexte de tensions liées à l’expulsion d’orpailleurs burkinabè."
-    },
-    {
-     "h": "8e Rentrée du droit d’auteur",
-     "q": "Quelle édition de la Rentrée du droit d’auteur se tient du 23 au 27 novembre 2026 ? (la 8e)",
-     "qcm": {
-      "a": "A",
-      "e": "Le BBDA gère le droit d’auteur ; la 8e Rentrée du droit d’auteur a lieu du 23 au 27 novembre 2026.",
-      "o": [
-       "Le BBDA (Bureau burkinabè du droit d’auteur)",
-       "Le CSC (Conseil supérieur de la communication)",
-       "L’ARCEP",
-       "Le FESPACO"
-      ],
-      "q": "Au Burkina Faso, quel organisme est chargé de la gestion collective du droit d’auteur ?"
-     },
-     "t": "La 8e édition de la Rentrée du droit d’auteur se tient du 23 au 27 novembre 2026 au Burkina Faso. Au Burkina, la gestion collective du droit d’auteur est assurée par le Bureau burkinabè du droit d’auteur (BBDA)."
-    },
-    {
-     "h": "Mali : l’or a rapporté 2 750 milliards de F CFA en 2025",
-     "q": "Combien les exportations d’or ont-elles rapporté au Mali en 2025 ? (2 750 milliards de F CFA)",
-     "qcm": {
-      "a": "D",
-      "e": "Elles ont rapporté 2 750 milliards de F CFA en 2025 ; 1 610 milliards est le chiffre de 2024.",
-      "o": [
-       "950 milliards de F CFA",
-       "1 610 milliards de F CFA",
-       "4 200 milliards de F CFA",
-       "2 750 milliards de F CFA"
-      ],
-      "q": "Selon le ministre des Mines, combien les exportations d’or ont-elles rapporté au Mali en 2025 ?"
-     },
-     "t": "Selon le ministre malien des Mines, les exportations d’or du Mali ont rapporté 2 750 milliards de F CFA en 2025, contre 1 610 milliards en 2024, malgré une production en recul ; ces chiffres ont été rapportés par la presse les 19 et 20 novembre 2026."
-    },
-    {
-     "h": "Niger : la retraite à 62 ans au Conseil national du travail",
-     "q": "À quel âge le Niger envisage-t-il de porter la retraite des travailleurs du privé et du parapublic ? (62 ans)",
-     "qcm": {
-      "a": "A",
-      "e": "Le relèvement à 62 ans fait partie des quatre points à l’ordre du jour de la session ouverte le 18 novembre 2026.",
-      "o": [
-       "62 ans",
-       "60 ans",
-       "65 ans",
-       "58 ans"
-      ],
-      "q": "Ouvert le 18 novembre 2026 à Niamey, le Conseil national du travail du Niger examine le relèvement de l’âge de la retraite du privé et du parapublic à :"
-     },
-     "t": "Le mercredi 18 novembre 2026, le Conseil national du travail du Niger a ouvert à Niamey sa première session ordinaire de l’année ; parmi les quatre points à l’ordre du jour figure le relèvement à 62 ans de l’âge de départ à la retraite des travailleurs des secteurs privé et parapublic."
-    },
-    {
-     "h": "COP31 : deuxième jour de prolongation",
-     "q": "Qui préside la COP31 d’Antalya ? (le ministre turc de l’Environnement Murat Kurum)",
-     "qcm": {
-      "a": "AB",
-      "e": "La COP31 se tient à Antalya sous la présidence de Murat Kurum ; elle devait finir le 20 novembre, et la COP30 a eu lieu à Belém (Brésil).",
-      "o": [
-       "Elle se tient à Antalya, en Turquie",
-       "Elle est présidée par Murat Kurum",
-       "Elle devait s’achever le 30 novembre 2026",
-       "La COP30 s’était tenue à Dubaï"
-      ],
-      "q": "Parmi ces affirmations sur la COP31, lesquelles sont exactes ?"
-     },
-     "t": "Ouverte le 9 novembre 2026 à Antalya (Turquie) et prévue jusqu’au 20 novembre, la COP31 est entrée le 22 novembre dans sa deuxième journée de prolongation. Présidée par le Turc Murat Kurum, avec l’Australien Chris Bowen comme président des négociations, elle bute sur la sortie des énergies fossiles et le financement de l’adaptation."
-    },
-    {
-     "h": "Monnaie ECO : la CEDEAO se réunit à Abidjan",
-     "q": "Dans quelle ville s’est tenue la 6e réunion de la Task Force présidentielle sur l’ECO en novembre 2026 ? (Abidjan)",
-     "qcm": {
-      "a": "C",
-      "e": "La Task Force présidentielle de la CEDEAO s’est réunie à Abidjan les 20 et 21 novembre 2026 pour préparer l’ECO.",
-      "o": [
-       "L’Afro",
-       "Le Sahel",
-       "L’ECO",
-       "Le dinar ouest-africain"
-      ],
-      "q": "La future monnaie unique de la CEDEAO, dont le lancement progressif est prévu à partir de 2027, s’appelle :"
-     },
-     "t": "Les 20 et 21 novembre 2026, Abidjan (Côte d’Ivoire) a accueilli une réunion ministérielle puis la 6e réunion de la Task Force présidentielle de la CEDEAO sur la monnaie unique ECO. Les travaux, ouverts le 20 novembre par le ministre ivoirien de l’Économie Adama Coulibaly, préparent un lancement progressif de l’ECO à partir de 2027."
-    },
-    {
-     "h": "23e Festival international du film de Marrakech",
-     "q": "Qui préside le jury du 23e Festival international du film de Marrakech ? (Marion Cotillard)",
-     "qcm": {
-      "a": "D",
-      "e": "Marrakech décerne l’Étoile d’or ; l’Étalon de Yennenga est au FESPACO, le Lion d’or à Venise et la Palme d’or à Cannes.",
-      "o": [
-       "L’Étalon d’or de Yennenga",
-       "Le Lion d’or",
-       "La Palme d’or",
-       "L’Étoile d’or"
-      ],
-      "q": "Quel est le trophée principal du Festival international du film de Marrakech ?"
-     },
-     "t": "La 23e édition du Festival international du film de Marrakech (Maroc) se tient du 20 au 28 novembre 2026 ; son jury, présidé par l’actrice française Marion Cotillard, remettra l’Étoile d’or lors de la clôture, le 28 novembre."
-    },
-    {
-     "h": "Corée du Sud : le ministre de l’Éducation démissionne",
-     "q": "Dans quel pays le ministre de l’Éducation a-t-il démissionné le 22 novembre 2026 après un scandale de triche par IA ? (la Corée du Sud)",
-     "qcm": {
-      "a": "B",
-      "e": "Il s’agit de Choi Kyo-jin, ministre sud-coréen de l’Éducation, après l’examen CSAT (Suneung) du 19 novembre 2026.",
-      "o": [
-       "Le Japon",
-       "La Corée du Sud",
-       "La Chine",
-       "L’Inde"
-      ],
-      "q": "Dans quel pays le ministre de l’Éducation a-t-il démissionné le 22 novembre 2026 sur fond de triche par intelligence artificielle à l’examen d’entrée à l’université ?"
-     },
-     "t": "Le 22 novembre 2026, le ministre sud-coréen de l’Éducation, Choi Kyo-jin, a démissionné sur fond de scandale de triche à l’aide de l’intelligence artificielle autour de l’examen national d’entrée à l’université (CSAT, ou Suneung), passé le 19 novembre par quelque 550 000 candidats."
     }
    ]
   }
