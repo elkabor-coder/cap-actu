@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "days": [
+  {
+   "date": "2026-12-07",
+   "label": "lundi 7 décembre 2026",
+   "title": "Thème du 11-Décembre, 1 214 cadres de l’ENAM et Barrow réélu",
+   "items": [
+    {
+     "h": "11-Décembre 2026 : le thème officiel",
+     "t": "Le 66e anniversaire de l’indépendance, célébré le 11 décembre 2026, a pour thème « Révolution progressiste populaire du Burkina Faso : une consécration des résistances à la domination coloniale et à l’impérialisme » ; les conférences publiques sur ce thème, lancées le 2 décembre, se sont achevées le 7 décembre 2026. Le 11 décembre rappelle la proclamation de la République de Haute-Volta en 1958, l’indépendance datant du 5 août 1960.",
+     "q": "Quel événement historique la fête du 11-Décembre commémore-t-elle ? (la proclamation de la République de Haute-Volta, le 11 décembre 1958)",
+     "qcm": {
+      "q": "Quelles affirmations sur le 11-Décembre 2026 sont exactes ?",
+      "o": [
+       "Il commémore la proclamation de la République en 1958",
+       "Il marque la date de l’indépendance, le 11 décembre 1960",
+       "Son thème évoque une « consécration des résistances à la domination coloniale et à l’impérialisme »",
+       "Il est célébré cette année comme le 60e anniversaire de l’indépendance"
+      ],
+      "a": "AC",
+      "e": "La République de Haute-Volta a été proclamée le 11 décembre 1958 ; l’indépendance date du 5 août 1960 et 2026 marque le 66e anniversaire."
+     }
+    },
+    {
+     "h": "ENAM : 1 214 nouveaux cadres sortis",
+     "t": "Le vendredi 4 décembre 2026 à Ouagadougou, l’École nationale d’administration et de magistrature (ENAM) a fait sortir 1 214 diplômés de la promotion 2024-2026 baptisée « Les flambeaux de l’innovation », sous la haute présidence du Premier ministre Rimtalba Jean Emmanuel Ouédraogo ; le parrain est Roland Achille Sow, président de la délégation spéciale consulaire de la CCI-BF.",
+     "q": "Quel nom porte la promotion 2024-2026 de l’ENAM sortie le 4 décembre 2026 ? (« Les flambeaux de l’innovation »)",
+     "qcm": {
+      "q": "Quel est le nom de la promotion 2024-2026 de l’ENAM, sortie le 4 décembre 2026 avec 1 214 diplômés ?",
+      "o": [
+       "Souveraineté",
+       "Relance",
+       "Les flambeaux de l’innovation",
+       "Les bâtisseurs de la refondation"
+      ],
+      "a": "C",
+      "e": "La promotion 2024-2026 s’appelle « Les flambeaux de l’innovation » ; la précédente (2025, 1 290 sortants) s’appelait « Souveraineté »."
+     }
+    },
+    {
+     "h": "Armée : un règlement unique de cérémonial militaire",
+     "t": "Le Conseil des ministres du jeudi 3 décembre 2026 a adopté un décret portant règlement unique de cérémonial militaire, applicable aux Forces armées nationales et aux forces paramilitaires, qui fait du ministre chargé des armées le dépositaire du cérémonial, ainsi qu’un second décret réglementant le port et l’usage du sabre.",
+     "q": "Qui est désigné dépositaire du cérémonial militaire par le décret adopté le 3 décembre 2026 ? (le ministre chargé des armées)",
+     "qcm": {
+      "q": "Selon le décret adopté en Conseil des ministres le 3 décembre 2026, qui est le dépositaire du cérémonial militaire au Burkina Faso ?",
+      "o": [
+       "Le chef d’état-major général des armées",
+       "Le ministre chargé des armées",
+       "Le Premier ministre",
+       "Le grand chancelier des ordres burkinabè"
+      ],
+      "a": "B",
+      "e": "Le règlement unique de cérémonial militaire consacre le ministre chargé des armées comme dépositaire du cérémonial."
+     }
+    },
+    {
+     "h": "Nominations : RTB, La Poste et aéronautique",
+     "t": "Le Conseil des ministres du 3 décembre 2026 a nommé Harouna Sana président du conseil d’administration de la Radiodiffusion-Télévision du Burkina (RTB) pour trois ans, Alain Christian Bamouni directeur général de La Poste Burkina Faso et l’officier Ali Porgo directeur général de l’Institut supérieur d’aéronautique de Bobo-Dioulasso.",
+     "q": "Qui a été nommé directeur général de La Poste Burkina Faso le 3 décembre 2026 ? (Alain Christian Bamouni)",
+     "qcm": {
+      "q": "Quelles nominations ont été décidées en Conseil des ministres le 3 décembre 2026 ?",
+      "o": [
+       "Harouna Sana, président du conseil d’administration de la RTB",
+       "Ali Porgo, directeur général de la SONABEL",
+       "Alain Christian Bamouni, directeur général de La Poste Burkina Faso",
+       "Gislain William Toé, directeur général de la Grande imprimerie du Faso"
+      ],
+      "a": "ACD",
+      "e": "Ali Porgo a été nommé à la tête de l’Institut supérieur d’aéronautique de Bobo-Dioulasso, pas de la SONABEL."
+     }
+    },
+    {
+     "h": "Niger : 34 894 agents de santé nécessaires",
+     "t": "Le vendredi 4 décembre 2026, devant le Conseil consultatif de la refondation (CCR) à Niamey, le ministère nigérien de la Santé et de l’Hygiène publique a chiffré son besoin global à 34 894 agents, dont 20 376 cadres de santé et 14 518 personnels auxiliaires et de soutien.",
+     "q": "Quel est le besoin global en agents de santé présenté par le Niger le 4 décembre 2026 ? (34 894 agents)",
+     "qcm": {
+      "q": "Devant quelle institution le ministère nigérien de la Santé a-t-il présenté, le 4 décembre 2026, un besoin de 34 894 agents ?",
+      "o": [
+       "L’Assemblée nationale",
+       "Le Haut Conseil des collectivités territoriales",
+       "Le Conseil économique, social et culturel",
+       "Le Conseil consultatif de la refondation (CCR)"
+      ],
+      "a": "D",
+      "e": "Le Niger n’a plus d’Assemblée nationale depuis 2023 ; c’est le Conseil consultatif de la refondation (CCR) qui interroge les ministères."
+     }
+    },
+    {
+     "h": "Mali : thème de la Journée des migrants 2026",
+     "t": "Le Conseil des ministres malien du mercredi 2 décembre 2026, présidé par le général d’armée Assimi Goïta, a annoncé que la Journée internationale des migrants sera célébrée les 21, 22 et 25 décembre 2026 sur le thème « Protéger les droits des migrants et valoriser leurs contributions pour bâtir un Mali émergent ».",
+     "q": "À quelle date l’ONU célèbre-t-elle chaque année la Journée internationale des migrants ? (le 18 décembre)",
+     "qcm": {
+      "q": "La Journée internationale des migrants, que le Mali célébrera fin décembre 2026, est fixée par l’ONU à quelle date ?",
+      "o": [
+       "Le 18 décembre",
+       "Le 20 juin",
+       "Le 10 décembre",
+       "Le 1er mai"
+      ],
+      "a": "A",
+      "e": "Le 18 décembre est la Journée internationale des migrants ; le 20 juin est la Journée mondiale des réfugiés et le 10 décembre celle des droits de l’homme."
+     }
+    },
+    {
+     "h": "Gambie : Adama Barrow réélu",
+     "t": "Selon les résultats officiels de la Commission électorale indépendante (CEI), présidée par Joseph Colley, le président sortant Adama Barrow (NPP) a remporté la présidentielle du 5 décembre 2026 avec 309 774 voix (environ 39,3 %), devant Ousainou Darboe (UDP, 272 222 voix) ; il obtient un troisième mandat.",
+     "q": "Qui a remporté l’élection présidentielle gambienne du 5 décembre 2026 ? (Adama Barrow, réélu pour un troisième mandat)",
+     "qcm": {
+      "q": "Quelles affirmations sur la présidentielle gambienne du 5 décembre 2026 sont exactes ?",
+      "o": [
+       "Adama Barrow a été réélu",
+       "Ousainou Darboe est arrivé en tête",
+       "Le vainqueur a obtenu environ 39 % des voix",
+       "Un second tour est prévu en janvier 2027"
+      ],
+      "a": "AC",
+      "e": "En Gambie, la présidentielle se joue à un seul tour : Adama Barrow l’a emporté avec 309 774 voix (environ 39,3 %), devant Ousainou Darboe."
+     }
+    },
+    {
+     "h": "Beach soccer : le Sénégal 9 fois champion d’Afrique",
+     "t": "Le dimanche 6 décembre 2026 à Saly (Sénégal), le Sénégal a battu le Maroc 7-5 en finale de la CAN de beach soccer, remportant son 9e titre continental, le 6e d’affilée ; les deux finalistes représenteront l’Afrique à la Coupe du monde de beach soccer 2027.",
+     "q": "Quel pays a remporté la CAN de beach soccer le 6 décembre 2026 ? (le Sénégal, 7-5 contre le Maroc)",
+     "qcm": {
+      "q": "Quel pays le Sénégal a-t-il battu en finale de la CAN de beach soccer 2026, le 6 décembre à Saly ?",
+      "o": [
+       "L’Égypte",
+       "Le Maroc",
+       "L’Angola",
+       "Le Mozambique"
+      ],
+      "a": "B",
+      "e": "Le Sénégal a battu le Maroc 7-5 ; l’Angola, battu en demi-finale par le Sénégal, a perdu la petite finale contre le Mozambique."
+     }
+    },
+    {
+     "h": "F1 : Verstappen gagne la finale à Abou Dhabi",
+     "t": "Le dimanche 6 décembre 2026, le Néerlandais Max Verstappen (Red Bull) a remporté le Grand Prix d’Abou Dhabi sur le circuit de Yas Marina, dernière course de la saison, devant Oscar Piastri (McLaren) et le champion du monde 2026 Kimi Antonelli (Mercedes).",
+     "q": "Qui a remporté le Grand Prix d’Abou Dhabi, dernière course de F1 de 2026, le 6 décembre ? (Max Verstappen, Red Bull)",
+     "qcm": {
+      "q": "Sur quel circuit s’est disputé le Grand Prix d’Abou Dhabi remporté par Max Verstappen le 6 décembre 2026 ?",
+      "o": [
+       "Lusail",
+       "Jeddah Corniche",
+       "Sakhir",
+       "Yas Marina"
+      ],
+      "a": "D",
+      "e": "Le GP d’Abou Dhabi se court sur le circuit de Yas Marina ; Lusail accueille le GP du Qatar, Sakhir celui de Bahreïn."
+     }
+    },
+    {
+     "h": "7 décembre : Journée de l’aviation civile internationale",
+     "t": "Ce lundi 7 décembre 2026 est la Journée de l’aviation civile internationale, qui rappelle la signature de la Convention de Chicago le 7 décembre 1944, texte fondateur de l’Organisation de l’aviation civile internationale (OACI), dont le siège est à Montréal.",
+     "q": "Quelle convention, signée le 7 décembre 1944, est à l’origine de l’OACI ? (la Convention de Chicago)",
+     "qcm": {
+      "q": "Quelles affirmations sur l’Organisation de l’aviation civile internationale (OACI) sont exactes ?",
+      "o": [
+       "Son siège est à Montréal",
+       "Elle est née de la Convention de Chicago de 1944",
+       "Son siège est à Genève",
+       "Elle a été créée par le traité de Rome de 1957"
+      ],
+      "a": "AB",
+      "e": "L’OACI, institution spécialisée de l’ONU siégeant à Montréal, découle de la Convention de Chicago signée le 7 décembre 1944."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "label": "dimanche 6 décembre 2026",
@@ -8,163 +175,163 @@
    "items": [
     {
      "h": "ARCOD et CSM : 21 membres prêtent serment",
-     "t": "Le vendredi 4 décembre 2026 à Ouagadougou, 21 membres — 10 du Conseil supérieur de la magistrature (CSM) et 11 de l’Autorité de régulation de la communication et du traitement des données à caractère personnel (ARCOD) — ont prêté serment devant le Conseil constitutionnel présidé par Barthélémy Kéré. L’ARCOD, présidée par Wendinougdi Louis Modeste Ouédraogo, est née de la fusion du Conseil supérieur de la communication (CSC) et de la Commission de l’informatique et des libertés (CIL).",
      "q": "Devant quelle institution les membres de l’ARCOD ont-ils prêté serment le 4 décembre 2026 ? (le Conseil constitutionnel, présidé par Barthélémy Kéré)",
      "qcm": {
-      "q": "L’ARCOD, dont les membres ont prêté serment le 4 décembre 2026, est issue de la fusion de quelles structures ?",
+      "a": "BD",
+      "e": "L’ARCOD (Autorité de régulation de la communication et du traitement des données à caractère personnel) regroupe l’ex-CSC et l’ex-CIL.",
       "o": [
        "La CENI",
        "Le Conseil supérieur de la communication (CSC)",
        "L’ASCE-LC",
        "La Commission de l’informatique et des libertés (CIL)"
       ],
-      "a": "BD",
-      "e": "L’ARCOD (Autorité de régulation de la communication et du traitement des données à caractère personnel) regroupe l’ex-CSC et l’ex-CIL."
-     }
+      "q": "L’ARCOD, dont les membres ont prêté serment le 4 décembre 2026, est issue de la fusion de quelles structures ?"
+     },
+     "t": "Le vendredi 4 décembre 2026 à Ouagadougou, 21 membres — 10 du Conseil supérieur de la magistrature (CSM) et 11 de l’Autorité de régulation de la communication et du traitement des données à caractère personnel (ARCOD) — ont prêté serment devant le Conseil constitutionnel présidé par Barthélémy Kéré. L’ARCOD, présidée par Wendinougdi Louis Modeste Ouédraogo, est née de la fusion du Conseil supérieur de la communication (CSC) et de la Commission de l’informatique et des libertés (CIL)."
     },
     {
      "h": "Cinq ambassadeurs présentent leurs lettres de créance",
-     "t": "Le vendredi 4 décembre 2026, le Président du Faso, le capitaine Ibrahim Traoré, a reçu les lettres de créance de cinq ambassadeurs, dont Moses Rugema, ambassadeur du Rwanda avec résidence à Abuja (Nigeria) ; les relations diplomatiques entre le Burkina et le Rwanda ont été établies le 7 septembre 2004. Les ambassadeurs du Liban (Magida Karaki), de la Slovaquie (Martin Podstavek) et du Congo (Gaston Gakosso) figuraient aussi parmi eux.",
      "q": "Dans quelle ville réside le nouvel ambassadeur du Rwanda accrédité au Burkina Faso, Moses Rugema ? (Abuja, au Nigeria)",
      "qcm": {
-      "q": "Le 4 décembre 2026, Moses Rugema a présenté ses lettres de créance au Président du Faso. Où se trouve sa résidence ?",
+      "a": "C",
+      "e": "Moses Rugema est ambassadeur extraordinaire et plénipotentiaire du Rwanda auprès du Burkina Faso, avec résidence à Abuja.",
       "o": [
        "Accra (Ghana)",
        "Dakar (Sénégal)",
        "Abuja (Nigeria)",
        "Abidjan (Côte d’Ivoire)"
       ],
-      "a": "C",
-      "e": "Moses Rugema est ambassadeur extraordinaire et plénipotentiaire du Rwanda auprès du Burkina Faso, avec résidence à Abuja."
-     }
+      "q": "Le 4 décembre 2026, Moses Rugema a présenté ses lettres de créance au Président du Faso. Où se trouve sa résidence ?"
+     },
+     "t": "Le vendredi 4 décembre 2026, le Président du Faso, le capitaine Ibrahim Traoré, a reçu les lettres de créance de cinq ambassadeurs, dont Moses Rugema, ambassadeur du Rwanda avec résidence à Abuja (Nigeria) ; les relations diplomatiques entre le Burkina et le Rwanda ont été établies le 7 septembre 2004. Les ambassadeurs du Liban (Magida Karaki), de la Slovaquie (Martin Podstavek) et du Congo (Gaston Gakosso) figuraient aussi parmi eux."
     },
     {
      "h": "11-Décembre : le président du Botswana attendu",
-     "t": "Le président du Botswana, Duma Gideon Boko, est attendu à Ouagadougou le 11 décembre 2026 pour les festivités du 66e anniversaire de l’indépendance du Burkina Faso, dans le cadre d’une tournée officielle au Qatar et au Burkina du 4 au 12 décembre 2026 (annonce relayée le 5 décembre).",
      "q": "Quel anniversaire de l’indépendance le Burkina Faso célèbre-t-il le 11 décembre 2026 ? (le 66e)",
      "qcm": {
-      "q": "Quel chef d’État est attendu à Ouagadougou pour le 66e anniversaire de l’indépendance, le 11 décembre 2026 ?",
+      "a": "A",
+      "e": "Duma Gideon Boko, président du Botswana, a annoncé sa venue à Ouagadougou le 11 décembre 2026 au terme d’une tournée commencée au Qatar.",
       "o": [
        "Duma Gideon Boko (Botswana)",
        "Hakainde Hichilema (Zambie)",
        "Bassirou Diomaye Faye (Sénégal)",
        "Peter Mutharika (Malawi)"
       ],
-      "a": "A",
-      "e": "Duma Gideon Boko, président du Botswana, a annoncé sa venue à Ouagadougou le 11 décembre 2026 au terme d’une tournée commencée au Qatar."
-     }
+      "q": "Quel chef d’État est attendu à Ouagadougou pour le 66e anniversaire de l’indépendance, le 11 décembre 2026 ?"
+     },
+     "t": "Le président du Botswana, Duma Gideon Boko, est attendu à Ouagadougou le 11 décembre 2026 pour les festivités du 66e anniversaire de l’indépendance du Burkina Faso, dans le cadre d’une tournée officielle au Qatar et au Burkina du 4 au 12 décembre 2026 (annonce relayée le 5 décembre)."
     },
     {
      "h": "Journée internationale des volontaires",
-     "t": "Le samedi 5 décembre 2026, le ministère en charge de la Jeunesse et de l’Emploi a organisé à Ouagadougou une journée dédiée aux volontaires burkinabè, à l’occasion de la Journée internationale des volontaires, célébrée chaque 5 décembre depuis son institution par l’Assemblée générale des Nations unies en 1985.",
      "q": "À quelle date célèbre-t-on la Journée internationale des volontaires ? (le 5 décembre)",
      "qcm": {
-      "q": "À quelle date la Journée internationale des volontaires est-elle célébrée chaque année ?",
+      "a": "B",
+      "e": "Instituée par l’ONU en 1985, la Journée internationale des volontaires a lieu le 5 décembre ; le 1er décembre est la Journée mondiale du sida et le 10 décembre celle des droits de l’homme.",
       "o": [
        "1er décembre",
        "5 décembre",
        "10 décembre",
        "18 décembre"
       ],
-      "a": "B",
-      "e": "Instituée par l’ONU en 1985, la Journée internationale des volontaires a lieu le 5 décembre ; le 1er décembre est la Journée mondiale du sida et le 10 décembre celle des droits de l’homme."
-     }
+      "q": "À quelle date la Journée internationale des volontaires est-elle célébrée chaque année ?"
+     },
+     "t": "Le samedi 5 décembre 2026, le ministère en charge de la Jeunesse et de l’Emploi a organisé à Ouagadougou une journée dédiée aux volontaires burkinabè, à l’occasion de la Journée internationale des volontaires, célébrée chaque 5 décembre depuis son institution par l’Assemblée générale des Nations unies en 1985."
     },
     {
      "h": "UEMOA : un mois de paiements instantanés PI-SPI",
-     "t": "Selon un communiqué de la BCEAO du 4 décembre 2026, la Plateforme interopérable du système de paiement instantané (PI-SPI) a enregistré environ 250 000 opérations pour plus de 13 milliards de FCFA au 2 décembre 2026, avec 175 participants dans les huit pays de l’UEMOA ; les transactions inférieures ou égales au seuil de gratuité de 8 000 FCFA représentent 60 % des opérations.",
      "q": "Quelle banque centrale gère le système de paiement instantané PI-SPI de l’UEMOA ? (la BCEAO)",
      "qcm": {
-      "q": "Quel est le seuil de gratuité des transactions sur la plateforme de paiement instantané PI-SPI de l’UEMOA ?",
+      "a": "D",
+      "e": "Les transactions d’un montant inférieur ou égal à 8 000 FCFA sont gratuites ; elles représentent 60 % des opérations du premier mois.",
       "o": [
        "5 000 FCFA",
        "10 000 FCFA",
        "2 000 FCFA",
        "8 000 FCFA"
       ],
-      "a": "D",
-      "e": "Les transactions d’un montant inférieur ou égal à 8 000 FCFA sont gratuites ; elles représentent 60 % des opérations du premier mois."
-     }
+      "q": "Quel est le seuil de gratuité des transactions sur la plateforme de paiement instantané PI-SPI de l’UEMOA ?"
+     },
+     "t": "Selon un communiqué de la BCEAO du 4 décembre 2026, la Plateforme interopérable du système de paiement instantané (PI-SPI) a enregistré environ 250 000 opérations pour plus de 13 milliards de FCFA au 2 décembre 2026, avec 175 participants dans les huit pays de l’UEMOA ; les transactions inférieures ou égales au seuil de gratuité de 8 000 FCFA représentent 60 % des opérations."
     },
     {
      "h": "Gambie : présidentielle du 5 décembre",
-     "t": "Le samedi 5 décembre 2026, plus de 1,14 million d’électeurs gambiens étaient appelés aux urnes pour élire leur président ; le sortant Adama Barrow (NPP), au pouvoir depuis 2017, briguait un troisième mandat face notamment à Ousainou Darboe (UDP). Les Gambiens votent en déposant une bille dans le tonneau de leur candidat ; les résultats officiels de la commission électorale (IEC) étaient attendus le dimanche 6 décembre.",
      "q": "Quel président sortant de la Gambie briguait un troisième mandat le 5 décembre 2026 ? (Adama Barrow)",
      "qcm": {
-      "q": "Quelle est la particularité du mode de vote à l’élection présidentielle en Gambie ?",
+      "a": "C",
+      "e": "En Gambie, chaque électeur dépose une bille dans le tonneau (fût) portant la photo et la couleur du candidat de son choix.",
       "o": [
        "Un vote par machine électronique",
        "Un vote à main levée",
        "Une bille déposée dans le tonneau du candidat choisi",
        "Un vote uniquement par correspondance"
       ],
-      "a": "C",
-      "e": "En Gambie, chaque électeur dépose une bille dans le tonneau (fût) portant la photo et la couleur du candidat de son choix."
-     }
+      "q": "Quelle est la particularité du mode de vote à l’élection présidentielle en Gambie ?"
+     },
+     "t": "Le samedi 5 décembre 2026, plus de 1,14 million d’électeurs gambiens étaient appelés aux urnes pour élire leur président ; le sortant Adama Barrow (NPP), au pouvoir depuis 2017, briguait un troisième mandat face notamment à Ousainou Darboe (UDP). Les Gambiens votent en déposant une bille dans le tonneau de leur candidat ; les résultats officiels de la commission électorale (IEC) étaient attendus le dimanche 6 décembre."
     },
     {
      "h": "Mercosur : Javier Milei prend la présidence tournante",
-     "t": "Le vendredi 4 décembre 2026, lors d’un sommet à Montevideo (Uruguay), le président argentin Javier Milei a pris pour six mois la présidence pro tempore du Mercosur, le marché commun sud-américain.",
      "q": "Dans quelle ville s’est tenu le sommet du Mercosur du 4 décembre 2026 ? (Montevideo, en Uruguay)",
      "qcm": {
-      "q": "Le 4 décembre 2026, Javier Milei a pris la présidence pro tempore du Mercosur. Quelles affirmations sont exactes ?",
+      "a": "AD",
+      "e": "Le président argentin Javier Milei a pris la présidence tournante, d’une durée de six mois, au sommet de Montevideo.",
       "o": [
        "Javier Milei est le président de l’Argentine",
        "La présidence pro tempore dure un an",
        "Le sommet s’est tenu à Brasília",
        "Le sommet s’est tenu à Montevideo"
       ],
-      "a": "AD",
-      "e": "Le président argentin Javier Milei a pris la présidence tournante, d’une durée de six mois, au sommet de Montevideo."
-     }
+      "q": "Le 4 décembre 2026, Javier Milei a pris la présidence pro tempore du Mercosur. Quelles affirmations sont exactes ?"
+     },
+     "t": "Le vendredi 4 décembre 2026, lors d’un sommet à Montevideo (Uruguay), le président argentin Javier Milei a pris pour six mois la présidence pro tempore du Mercosur, le marché commun sud-américain."
     },
     {
      "h": "PNUE : les Seychelles « Champion de la Terre » 2026",
-     "t": "Le 2 décembre 2026 à Nairobi, le Programme des Nations unies pour l’environnement (PNUE) a désigné quatre « Champions de la Terre » 2026 pour la protection des océans : les Seychelles (leadership politique), la photographe mexicaine Cristina Mittermeier, la World Surf League et la biologiste marine sri-lankaise Asha de Vos. Les Seychelles ont émis en 2018 la première obligation bleue souveraine au monde (15 millions de dollars).",
      "q": "Quel pays africain figure parmi les « Champions de la Terre » 2026 du PNUE ? (les Seychelles)",
      "qcm": {
-      "q": "Quel pays africain a été désigné « Champion de la Terre » 2026 par le PNUE dans la catégorie leadership politique ?",
+      "a": "B",
+      "e": "Les Seychelles sont récompensées pour la protection des océans, notamment l’échange dette-nature marin et la première obligation bleue souveraine (2018).",
       "o": [
        "Maurice",
        "Les Seychelles",
        "Le Cap-Vert",
        "Madagascar"
       ],
-      "a": "B",
-      "e": "Les Seychelles sont récompensées pour la protection des océans, notamment l’échange dette-nature marin et la première obligation bleue souveraine (2018)."
-     }
+      "q": "Quel pays africain a été désigné « Champion de la Terre » 2026 par le PNUE dans la catégorie leadership politique ?"
+     },
+     "t": "Le 2 décembre 2026 à Nairobi, le Programme des Nations unies pour l’environnement (PNUE) a désigné quatre « Champions de la Terre » 2026 pour la protection des océans : les Seychelles (leadership politique), la photographe mexicaine Cristina Mittermeier, la World Surf League et la biologiste marine sri-lankaise Asha de Vos. Les Seychelles ont émis en 2018 la première obligation bleue souveraine au monde (15 millions de dollars)."
     },
     {
      "h": "UE : l’électrique dépasse l’essence sur un an",
-     "t": "Selon des données du groupe de réflexion Ember publiées le 2 décembre 2026, les voitures 100 % électriques ont représenté 23 % des immatriculations neuves dans l’Union européenne sur les douze mois allant jusqu’à octobre 2026, contre 22 % pour l’essence : une première. Le Danemark est en tête avec 81 % de voitures électriques.",
      "q": "Quel pays de l’UE a la plus forte part de voitures électriques dans les ventes neuves selon Ember (décembre 2026) ? (le Danemark, 81 %)",
      "qcm": {
-      "q": "Quelle part des immatriculations de voitures neuves dans l’UE les voitures 100 % électriques ont-elles atteinte sur les douze mois jusqu’à octobre 2026 ?",
+      "a": "D",
+      "e": "Avec 23 % contre 22 % pour l’essence, l’électrique a dépassé l’essence sur douze mois pour la première fois dans l’UE.",
       "o": [
        "15 %",
        "30 %",
        "18 %",
        "23 %"
       ],
-      "a": "D",
-      "e": "Avec 23 % contre 22 % pour l’essence, l’électrique a dépassé l’essence sur douze mois pour la première fois dans l’UE."
-     }
+      "q": "Quelle part des immatriculations de voitures neuves dans l’UE les voitures 100 % électriques ont-elles atteinte sur les douze mois jusqu’à octobre 2026 ?"
+     },
+     "t": "Selon des données du groupe de réflexion Ember publiées le 2 décembre 2026, les voitures 100 % électriques ont représenté 23 % des immatriculations neuves dans l’Union européenne sur les douze mois allant jusqu’à octobre 2026, contre 22 % pour l’essence : une première. Le Danemark est en tête avec 81 % de voitures électriques."
     },
     {
      "h": "UNSAC : le Gabon prend la présidence à Libreville",
-     "t": "Le vendredi 4 décembre 2026 à Libreville, la 62e réunion ministérielle du Comité consultatif permanent des Nations unies chargé des questions de sécurité en Afrique centrale (UNSAC), qui regroupe 11 États, s’est ouverte sur le thème de la sécurité maritime et des eaux continentales partagées ; le Gabon a pris pour six mois la présidence tournante du Comité, succédant au Burundi.",
      "q": "Quel pays a succédé au Burundi à la présidence tournante de l’UNSAC le 4 décembre 2026 ? (le Gabon)",
      "qcm": {
-      "q": "Quel pays a pris la présidence tournante de l’UNSAC lors de sa 62e réunion ministérielle, le 4 décembre 2026 ?",
+      "a": "A",
+      "e": "Hôte de la 62e réunion à Libreville, le Gabon a succédé au Burundi à la présidence de l’UNSAC pour six mois.",
       "o": [
        "Le Gabon",
        "Le Cameroun",
        "Le Tchad",
        "Le Congo"
       ],
-      "a": "A",
-      "e": "Hôte de la 62e réunion à Libreville, le Gabon a succédé au Burundi à la présidence de l’UNSAC pour six mois."
-     }
+      "q": "Quel pays a pris la présidence tournante de l’UNSAC lors de sa 62e réunion ministérielle, le 4 décembre 2026 ?"
+     },
+     "t": "Le vendredi 4 décembre 2026 à Libreville, la 62e réunion ministérielle du Comité consultatif permanent des Nations unies chargé des questions de sécurité en Afrique centrale (UNSAC), qui regroupe 11 États, s’est ouverte sur le thème de la sécurité maritime et des eaux continentales partagées ; le Gabon a pris pour six mois la présidence tournante du Comité, succédant au Burundi."
     }
    ]
   },
@@ -2041,157 +2208,6 @@
       "q": "À quelle date l’ONU célèbre-t-elle chaque année la Journée internationale de solidarité avec le peuple palestinien ?"
      },
      "t": "Le 23 novembre 2026, lors d’une réunion spéciale à New York pour la Journée internationale de solidarité avec le peuple palestinien (célébrée chaque 29 novembre), le Secrétaire général António Guterres, dans un discours lu par sa vice-secrétaire générale Amina Mohammed, a dénoncé un « prétendu cessez-le-feu » à Gaza et réclamé l’application de la résolution 2803 du Conseil de sécurité."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "label": "23 novembre 2026",
-   "title": "Faso Wa-Fulu, fin du rapatriement et COP31 sans accord",
-   "items": [
-    {
-     "h": "Rapatriement de Guinée : opération terminée",
-     "q": "Combien de Burkinabè ont été rapatriés de Guinée à la fin de l’opération annoncée le 20 novembre 2026 ? (76 169)",
-     "qcm": {
-      "a": "C",
-      "e": "76 169 Burkinabè ont été enregistrés, dont 15 968 enfants ; 1 994 étrangers ont aussi été accueillis.",
-      "o": [
-       "15 968",
-       "1 994",
-       "76 169",
-       "64 349"
-      ],
-      "q": "Selon le communiqué du gouvernement du 20 novembre 2026, combien de Burkinabè ont été rapatriés de Guinée ?"
-     },
-     "t": "Par communiqué du 20 novembre 2026, le gouvernement a annoncé la fin de l’opération de rapatriement des orpailleurs refoulés de Guinée : 76 169 Burkinabè (dont 15 968 enfants) et 1 994 étrangers ont été enregistrés ; le dernier convoi est arrivé dans la nuit du 18 au 19 novembre."
-    },
-    {
-     "h": "Faso Wa-Fulu : le coordonnateur installé",
-     "q": "Quel est le nom de l’Initiative présidentielle « Énergie pour tous » ? (Faso Wa-Fulu)",
-     "qcm": {
-      "a": "AC",
-      "e": "L’initiative vise 6 700 localités, un taux d’accès de 90 % et 1 965 MW de puissance additionnelle.",
-      "o": [
-       "Électrifier 6 700 localités",
-       "Atteindre 100 % d’accès dès 2027",
-       "Porter le taux d’accès à l’électricité à 90 %",
-       "Installer 196 MW supplémentaires"
-      ],
-      "q": "Quels objectifs sont fixés à l’Initiative présidentielle « Énergie pour tous » (Faso Wa-Fulu) ?"
-     },
-     "t": "Le 20 novembre 2026 à Ouagadougou, le Dr Ardjouma Sombié a été installé coordonnateur national de l’Initiative présidentielle « Énergie pour tous » (Faso Wa-Fulu) par le Pr Hamidou Sawadogo, directeur exécutif du BN-GPB. L’initiative vise 6 700 localités électrifiées, un taux d’accès de 90 % et 1 965 MW supplémentaires, pour plus de 2 871 milliards F CFA sur dix ans."
-    },
-    {
-     "h": "Diabète : une marche à Ouagadougou",
-     "q": "À quelle date est célébrée la Journée mondiale du diabète ? (Le 14 novembre)",
-     "qcm": {
-      "a": "B",
-      "e": "La Journée mondiale du diabète a lieu le 14 novembre ; le 1er décembre est la Journée mondiale de lutte contre le sida et le 7 avril la Journée mondiale de la santé.",
-      "o": [
-       "1er décembre",
-       "14 novembre",
-       "7 avril",
-       "18 novembre"
-      ],
-      "q": "À quelle date est célébrée chaque année la Journée mondiale du diabète ?"
-     },
-     "t": "Le samedi 21 novembre 2026, une marche de 5 km suivie d’un dépistage gratuit a été organisée à Ouagadougou pour commémorer en différé la Journée mondiale du diabète, célébrée chaque 14 novembre. Selon la Fédération internationale du diabète (FID), 589 millions de personnes vivent avec le diabète dans le monde."
-    },
-    {
-     "h": "Niger : 52e Coupe nationale de football",
-     "q": "Combien de clubs participent à la 52e Coupe nationale de football du Niger ? (36)",
-     "qcm": {
-      "a": "D",
-      "e": "La FENIFOOT a dévoilé le 20 novembre 2026 le tableau des 36 clubs retenus pour cette 52e édition.",
-      "o": [
-       "20",
-       "24",
-       "52",
-       "36"
-      ],
-      "q": "Combien de clubs sont retenus pour la 52e Coupe nationale de football du Niger ?"
-     },
-     "t": "Le 20 novembre 2026, la Fédération nigérienne de football (FENIFOOT) a dévoilé le tableau des confrontations de la 52e Coupe nationale de football du Niger, qui réunit 36 clubs."
-    },
-    {
-     "h": "La COP31 s’achève sans accord",
-     "q": "Dans quelle ville se tiendra la COP32 en 2027 ? (Addis-Abeba, Éthiopie)",
-     "qcm": {
-      "a": "A",
-      "e": "Après Belém (COP30, 2025) et Antalya (COP31, 2026), la COP32 aura lieu à Addis-Abeba en 2027.",
-      "o": [
-       "Addis-Abeba (Éthiopie)",
-       "Lagos (Nigeria)",
-       "Belém (Brésil)",
-       "Antalya (Turquie)"
-      ],
-      "q": "Où se tiendra la COP32 sur le climat en 2027 ?"
-     },
-     "t": "Le 22 novembre 2026, après plus de 40 heures de prolongation, la COP31 d’Antalya (Turquie) s’est achevée sans déclaration finale : son président, le ministre turc Murat Kurum, a constaté que le texte n’était pas adopté face à l’opposition notamment de l’Union européenne et du Panama. La COP32 se tiendra en 2027 à Addis-Abeba (Éthiopie)."
-    },
-    {
-     "h": "CIJ : le Myanmar condamné pour génocide",
-     "q": "Quel pays africain a saisi la CIJ contre le Myanmar pour le génocide des Rohingyas ? (La Gambie)",
-     "qcm": {
-      "a": "C",
-      "e": "La Gambie a saisi la CIJ le 11 novembre 2019, avec le soutien de l’Organisation de la coopération islamique.",
-      "o": [
-       "Le Bangladesh",
-       "Le Sénégal",
-       "La Gambie",
-       "L’Afrique du Sud"
-      ],
-      "q": "Quel pays a porté devant la CIJ l’affaire du génocide des Rohingyas, tranchée le 19 novembre 2026 ?"
-     },
-     "t": "Le 19 novembre 2026, la Cour internationale de justice (CIJ) a reconnu que le Myanmar avait commis un génocide contre les Rohingyas lors des opérations militaires de 2017. L’affaire avait été portée par la Gambie, qui a déposé sa requête le 11 novembre 2019."
-    },
-    {
-     "h": "CAF : soutien unanime à Infantino",
-     "q": "Dans quelle ville s’est tenue la 48e Assemblée générale de la CAF le 21 novembre 2026 ? (Abuja)",
-     "qcm": {
-      "a": "A",
-      "e": "Le congrès électif de la FIFA (77e Congrès) est prévu le 18 mars 2027 à Rabat, au Maroc.",
-      "o": [
-       "Le 18 mars 2027 à Rabat",
-       "Le 21 novembre 2026 à Abuja",
-       "Le 18 mars 2027 à Zurich",
-       "Le 11 juin 2027 à Rabat"
-      ],
-      "q": "Où et quand doit avoir lieu l’élection du président de la FIFA ?"
-     },
-     "t": "Le 21 novembre 2026 à Abuja (Nigeria), la 48e Assemblée générale ordinaire de la CAF a apporté le soutien unanime des 54 fédérations africaines à Gianni Infantino pour un nouveau mandat à la tête de la FIFA, face au Français Philippe Diallo. L’élection est prévue le 18 mars 2027 à Rabat (Maroc), lors du 77e Congrès de la FIFA."
-    },
-    {
-     "h": "Voyager 1 à un jour-lumière",
-     "q": "Quel engin est devenu le 18 novembre 2026 le premier objet humain à un jour-lumière de la Terre ? (Voyager 1)",
-     "qcm": {
-      "a": "BC",
-      "e": "Voyager 1, sonde de la NASA lancée le 5 septembre 1977, a atteint un jour-lumière (environ 25,9 milliards de km) le 18 novembre 2026.",
-      "o": [
-       "Elle a été lancée par l’ESA",
-       "Elle a été lancée en 1977",
-       "Elle est à environ 25,9 milliards de km de la Terre",
-       "Elle a atteint une année-lumière de la Terre"
-      ],
-      "q": "Quelles affirmations sur la sonde Voyager 1 sont exactes ?"
-     },
-     "t": "Le 18 novembre 2026, la sonde Voyager 1 de la NASA, lancée le 5 septembre 1977, est devenue le premier objet humain situé à un jour-lumière de la Terre, soit environ 25,9 milliards de km."
-    },
-    {
-     "h": "G20 : sommet de Miami en décembre",
-     "q": "Quel pays accueille le 21e sommet du G20 en décembre 2026 ? (Les États-Unis, à Miami)",
-     "qcm": {
-      "a": "D",
-      "e": "L’Afrique du Sud, seul pays africain membre du G20 à part entière, a été exclue par le président Trump ; l’Union africaine est aussi membre du G20.",
-      "o": [
-       "Le Nigeria",
-       "L’Égypte",
-       "Le Maroc",
-       "L’Afrique du Sud"
-      ],
-      "q": "Quel pays membre du G20 n’est pas invité au sommet de Miami de décembre 2026 ?"
-     },
-     "t": "Le 21e sommet du G20 est prévu les 14 et 15 décembre 2026 à Doral, près de Miami (États-Unis), sous la présidence de Donald Trump ; l’Afrique du Sud, qui a présidé le G20 en 2025, n’y est pas invitée."
     }
    ]
   }
