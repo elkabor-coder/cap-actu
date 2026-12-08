@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "days": [
+  {
+   "date": "2026-12-08",
+   "label": "mardi 8 décembre 2026",
+   "title": "Justice confédérale de l’AES, Nigeria sans Ebola et appel humanitaire 2027",
+   "items": [
+    {
+     "h": "AES : les ministres de la Justice réunis à Ouagadougou",
+     "t": "Le lundi 7 décembre 2026 à Ouagadougou, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a ouvert la rencontre des ministres en charge de la Justice et des Droits humains de la Confédération des États du Sahel (AES), qui examinent des avant-projets de textes sur les statuts des instances juridictionnelles confédérales et la coopération judiciaire. Cette étape fait suite aux rencontres de Bamako puis de Niamey ; le ministre burkinabè de la Justice est Me Edasso Rodrigue Bayala.",
+     "q": "Qui est le ministre burkinabè de la Justice qui a pris part à la rencontre des ministres de la Justice de l’AES le 7 décembre 2026 ? (Me Edasso Rodrigue Bayala)",
+     "qcm": {
+      "q": "Quelles affirmations sur la rencontre des ministres de la Justice de l’AES du 7 décembre 2026 sont exactes ?",
+      "o": [
+       "Elle s’est tenue à Niamey, siège de la Confédération",
+       "Elle a été ouverte par le Premier ministre Rimtalba Jean Emmanuel Ouédraogo",
+       "Elle porte sur des avant-projets de textes relatifs aux juridictions confédérales et à la coopération judiciaire",
+       "Elle visait l’adhésion des trois pays à la Cour pénale internationale"
+      ],
+      "a": "BC",
+      "e": "La rencontre s’est tenue à Ouagadougou, ouverte par le Premier ministre ; elle prépare les juridictions confédérales, les trois pays ayant quitté la CPI."
+     }
+    },
+    {
+     "h": "Cérémonie nationale de décoration 2026",
+     "t": "Le lundi 7 décembre 2026 après-midi, à la Grande Chancellerie des Ordres burkinabè à Ouagadougou, le capitaine Ibrahim Traoré, Président du Faso et Grand Maître des Ordres burkinabè, a présidé la cérémonie nationale de décoration 2026, organisée dans le cadre du 66e anniversaire de l’accession du Burkina Faso à la souveraineté nationale et internationale.",
+     "q": "Quel titre porte le Président du Faso vis-à-vis des distinctions honorifiques nationales ? (Grand Maître des Ordres burkinabè)",
+     "qcm": {
+      "q": "Où s’est tenue la cérémonie nationale de décoration du 7 décembre 2026 ?",
+      "o": [
+       "Au Palais de Koulouba",
+       "Au stade du 4-Août",
+       "À la Place de la Nation",
+       "À la Grande Chancellerie des Ordres burkinabè"
+      ],
+      "a": "D",
+      "e": "La cérémonie, présidée par le capitaine Ibrahim Traoré, Grand Maître des Ordres burkinabè, s’est tenue à la Grande Chancellerie des Ordres burkinabè à Ouagadougou."
+     }
+    },
+    {
+     "h": "11-Décembre : appel à soutenir la parade militaire",
+     "t": "Le lundi 7 décembre 2026, lors d’une cérémonie de montée des couleurs à Ouagadougou, le ministre de la Communication, de la Culture, des Arts et du Tourisme, porte-parole du gouvernement, Pingdwendé Gilbert Ouédraogo, a invité les Burkinabè à se mobiliser pour la grande parade militaire et paramilitaire du 11 décembre 2026. Le Comité national d’organisation du 11-Décembre est présidé par le général de brigade Théophile Nikièma.",
+     "q": "Qui est le porte-parole du gouvernement burkinabè en décembre 2026 ? (Pingdwendé Gilbert Ouédraogo, ministre de la Communication, de la Culture, des Arts et du Tourisme)",
+     "qcm": {
+      "q": "Qui préside le Comité national d’organisation des festivités du 11-Décembre 2026 ?",
+      "o": [
+       "Le général de brigade Théophile Nikièma",
+       "Pingdwendé Gilbert Ouédraogo",
+       "Me Edasso Rodrigue Bayala",
+       "Rimtalba Jean Emmanuel Ouédraogo"
+      ],
+      "a": "A",
+      "e": "Le général de brigade Théophile Nikièma préside le Comité national d’organisation ; Gilbert Ouédraogo est le porte-parole du gouvernement."
+     }
+    },
+    {
+     "h": "Or artisanal : le Djôrô en tête en 2025",
+     "t": "Selon des chiffres publiés le 7 décembre 2026 par Burkina24, la production d’or de l’exploitation artisanale au Burkina Faso a représenté 1 876,9 milliards FCFA en 2025, et la région du Djôrô a dominé cette production avec 13,58 tonnes.",
+     "q": "Quelle région a dominé la production artisanale d’or au Burkina Faso en 2025 ? (le Djôrô, avec 13,58 tonnes)",
+     "qcm": {
+      "q": "Quelle région a été la première productrice d’or artisanal au Burkina Faso en 2025, avec 13,58 tonnes ?",
+      "o": [
+       "Le Kadiogo",
+       "Le Djôrô",
+       "Le Guiriko",
+       "Le Nakambé"
+      ],
+      "a": "B",
+      "e": "Le Djôrô a dominé la production artisanale d’or en 2025 avec 13,58 tonnes, pour une production artisanale totale évaluée à 1 876,9 milliards FCFA."
+     }
+    },
+    {
+     "h": "Mali : 2e Journée nationale des exportations",
+     "t": "Le lundi 7 décembre 2026, Bamako a accueilli la 2e Journée nationale des exportations du Mali, destinée à dynamiser le « Made in Mali » et à aider les entreprises à conquérir des marchés extérieurs ; plus de 2 000 participants étaient attendus.",
+     "q": "Quelle édition de la Journée nationale des exportations le Mali a-t-il organisée le 7 décembre 2026 à Bamako ? (la 2e)",
+     "qcm": {
+      "q": "Quel slogan la Journée nationale des exportations du 7 décembre 2026 à Bamako cherche-t-elle à promouvoir ?",
+      "o": [
+       "« Consommons local »",
+       "« Sahel first »",
+       "« Made in Mali »",
+       "« Mali Kura »"
+      ],
+      "a": "C",
+      "e": "La 2e Journée nationale des exportations, tenue à Bamako le 7 décembre 2026, vise à dynamiser le « Made in Mali » sur les marchés extérieurs."
+     }
+    },
+    {
+     "h": "Nigeria : fin de l’épidémie d’Ebola",
+     "t": "Le lundi 7 décembre 2026 à Abuja, le ministre nigérian de la Santé, Muhammad Ali Pate, a déclaré le Nigeria exempt d’Ebola, 42 jours après le départ de l’unique cas confirmé, un cas importé de la souche Bundibugyo (une Suissesse contaminée en Ouganda, évacuée vers la Suisse où elle a guéri).",
+     "q": "Combien de jours sans nouveau cas faut-il, selon le protocole de l’OMS, pour déclarer la fin d’une épidémie d’Ebola ? (42 jours)",
+     "qcm": {
+      "q": "Quelles affirmations sur la fin de l’épidémie d’Ebola au Nigeria, déclarée le 7 décembre 2026, sont exactes ?",
+      "o": [
+       "Elle a été annoncée par le ministre de la Santé Muhammad Ali Pate",
+       "Elle intervient après 21 jours sans nouveau cas",
+       "Le Nigeria n’a enregistré qu’un seul cas confirmé, importé",
+       "La souche en cause était la souche Zaïre"
+      ],
+      "a": "AC",
+      "e": "Muhammad Ali Pate a déclaré la fin de l’épidémie après 42 jours ; l’unique cas, importé d’Ouganda, relevait de la souche Bundibugyo."
+     }
+    },
+    {
+     "h": "Sommet Turquie-Afrique de Tripoli reporté",
+     "t": "Le 4e sommet du partenariat Turquie-Afrique, prévu les 8 et 9 décembre 2026 à Tripoli (Libye), a été reporté « jusqu’à nouvel ordre », a annoncé le lundi 7 décembre 2026 la Commission de l’Union africaine, sans en préciser la raison.",
+     "q": "Dans quelle ville devait se tenir le 4e sommet Turquie-Afrique les 8 et 9 décembre 2026 ? (Tripoli, en Libye)",
+     "qcm": {
+      "q": "Dans quelle ville devait se tenir le 4e sommet du partenariat Turquie-Afrique, reporté le 7 décembre 2026 ?",
+      "o": [
+       "Istanbul",
+       "Addis-Abeba",
+       "Le Caire",
+       "Tripoli"
+      ],
+      "a": "D",
+      "e": "Le sommet devait se tenir les 8 et 9 décembre 2026 à Tripoli (Libye) ; l’Union africaine a annoncé son report sans nouvelle date."
+     }
+    },
+    {
+     "h": "ONU : appel humanitaire de 37 milliards de dollars pour 2027",
+     "t": "Le lundi 7 décembre 2026, l’ONU et ses partenaires ont lancé l’Aperçu de la situation humanitaire mondiale 2027 : un appel de 37 milliards de dollars pour venir en aide à 148 millions de personnes dans 41 pays, soit 4 milliards de plus que l’année précédente. Le coordonnateur des secours d’urgence de l’ONU est Tom Fletcher.",
+     "q": "Quel est le montant de l’appel humanitaire mondial de l’ONU pour 2027, lancé le 7 décembre 2026 ? (37 milliards de dollars)",
+     "qcm": {
+      "q": "Combien de personnes l’appel humanitaire mondial 2027 de l’ONU vise-t-il à aider ?",
+      "o": [
+       "87 millions",
+       "148 millions",
+       "234 millions",
+       "41 millions"
+      ],
+      "a": "B",
+      "e": "L’appel de 37 milliards de dollars, lancé le 7 décembre 2026, cible 148 millions de personnes dans 41 pays."
+     }
+    },
+    {
+     "h": "Euro 2028 : tirage des qualifications à Belfast",
+     "t": "Le dimanche 6 décembre 2026, l’International Convention Centre de Belfast (Irlande du Nord) a accueilli le tirage au sort des qualifications de l’Euro 2028 : 54 sélections réparties en 12 groupes. La phase finale aura lieu du 9 juin au 9 juillet 2028 au Royaume-Uni et en Irlande.",
+     "q": "Quels pays accueilleront l’Euro 2028 de football ? (l’Angleterre, l’Écosse, le pays de Galles et l’Irlande)",
+     "qcm": {
+      "q": "Quelles affirmations sur l’Euro 2028 de football sont exactes ?",
+      "o": [
+       "Le tirage des qualifications a eu lieu à Belfast le 6 décembre 2026",
+       "54 sélections sont réparties en 12 groupes de qualification",
+       "La phase finale se jouera au Royaume-Uni et en Irlande",
+       "La phase finale se jouera en Allemagne"
+      ],
+      "a": "ABC",
+      "e": "Le tirage s’est tenu à Belfast le 6 décembre 2026 (54 équipes, 12 groupes) ; la phase finale aura lieu du 9 juin au 9 juillet 2028 au Royaume-Uni et en Irlande (l’Allemagne a accueilli l’Euro 2024)."
+     }
+    },
+    {
+     "h": "Notre-Dame de Paris : six nouveaux vitraux",
+     "t": "Le lundi 7 décembre 2026, six nouveaux vitraux contemporains de Notre-Dame de Paris, conçus par l’artiste française Claire Tabouret et réalisés par l’Atelier Simon-Marq de Reims, ont été dévoilés en présence du président Emmanuel Macron, six ans et demi après l’incendie d’avril 2019.",
+     "q": "Quelle artiste a conçu les nouveaux vitraux de Notre-Dame de Paris dévoilés le 7 décembre 2026 ? (Claire Tabouret)",
+     "qcm": {
+      "q": "Quelle artiste a conçu les six vitraux contemporains de Notre-Dame de Paris dévoilés le 7 décembre 2026 ?",
+      "o": [
+       "Claire Tabouret",
+       "Sophie Calle",
+       "Annette Messager",
+       "Niki de Saint Phalle"
+      ],
+      "a": "A",
+      "e": "Les six vitraux, dévoilés le 7 décembre 2026 en présence d’Emmanuel Macron, ont été conçus par Claire Tabouret et réalisés par l’Atelier Simon-Marq."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "label": "lundi 7 décembre 2026",
@@ -8,163 +175,163 @@
    "items": [
     {
      "h": "11-Décembre 2026 : le thème officiel",
-     "t": "Le 66e anniversaire de l’indépendance, célébré le 11 décembre 2026, a pour thème « Révolution progressiste populaire du Burkina Faso : une consécration des résistances à la domination coloniale et à l’impérialisme » ; les conférences publiques sur ce thème, lancées le 2 décembre, se sont achevées le 7 décembre 2026. Le 11 décembre rappelle la proclamation de la République de Haute-Volta en 1958, l’indépendance datant du 5 août 1960.",
      "q": "Quel événement historique la fête du 11-Décembre commémore-t-elle ? (la proclamation de la République de Haute-Volta, le 11 décembre 1958)",
      "qcm": {
-      "q": "Quelles affirmations sur le 11-Décembre 2026 sont exactes ?",
+      "a": "AC",
+      "e": "La République de Haute-Volta a été proclamée le 11 décembre 1958 ; l’indépendance date du 5 août 1960 et 2026 marque le 66e anniversaire.",
       "o": [
        "Il commémore la proclamation de la République en 1958",
        "Il marque la date de l’indépendance, le 11 décembre 1960",
        "Son thème évoque une « consécration des résistances à la domination coloniale et à l’impérialisme »",
        "Il est célébré cette année comme le 60e anniversaire de l’indépendance"
       ],
-      "a": "AC",
-      "e": "La République de Haute-Volta a été proclamée le 11 décembre 1958 ; l’indépendance date du 5 août 1960 et 2026 marque le 66e anniversaire."
-     }
+      "q": "Quelles affirmations sur le 11-Décembre 2026 sont exactes ?"
+     },
+     "t": "Le 66e anniversaire de l’indépendance, célébré le 11 décembre 2026, a pour thème « Révolution progressiste populaire du Burkina Faso : une consécration des résistances à la domination coloniale et à l’impérialisme » ; les conférences publiques sur ce thème, lancées le 2 décembre, se sont achevées le 7 décembre 2026. Le 11 décembre rappelle la proclamation de la République de Haute-Volta en 1958, l’indépendance datant du 5 août 1960."
     },
     {
      "h": "ENAM : 1 214 nouveaux cadres sortis",
-     "t": "Le vendredi 4 décembre 2026 à Ouagadougou, l’École nationale d’administration et de magistrature (ENAM) a fait sortir 1 214 diplômés de la promotion 2024-2026 baptisée « Les flambeaux de l’innovation », sous la haute présidence du Premier ministre Rimtalba Jean Emmanuel Ouédraogo ; le parrain est Roland Achille Sow, président de la délégation spéciale consulaire de la CCI-BF.",
      "q": "Quel nom porte la promotion 2024-2026 de l’ENAM sortie le 4 décembre 2026 ? (« Les flambeaux de l’innovation »)",
      "qcm": {
-      "q": "Quel est le nom de la promotion 2024-2026 de l’ENAM, sortie le 4 décembre 2026 avec 1 214 diplômés ?",
+      "a": "C",
+      "e": "La promotion 2024-2026 s’appelle « Les flambeaux de l’innovation » ; la précédente (2025, 1 290 sortants) s’appelait « Souveraineté ».",
       "o": [
        "Souveraineté",
        "Relance",
        "Les flambeaux de l’innovation",
        "Les bâtisseurs de la refondation"
       ],
-      "a": "C",
-      "e": "La promotion 2024-2026 s’appelle « Les flambeaux de l’innovation » ; la précédente (2025, 1 290 sortants) s’appelait « Souveraineté »."
-     }
+      "q": "Quel est le nom de la promotion 2024-2026 de l’ENAM, sortie le 4 décembre 2026 avec 1 214 diplômés ?"
+     },
+     "t": "Le vendredi 4 décembre 2026 à Ouagadougou, l’École nationale d’administration et de magistrature (ENAM) a fait sortir 1 214 diplômés de la promotion 2024-2026 baptisée « Les flambeaux de l’innovation », sous la haute présidence du Premier ministre Rimtalba Jean Emmanuel Ouédraogo ; le parrain est Roland Achille Sow, président de la délégation spéciale consulaire de la CCI-BF."
     },
     {
      "h": "Armée : un règlement unique de cérémonial militaire",
-     "t": "Le Conseil des ministres du jeudi 3 décembre 2026 a adopté un décret portant règlement unique de cérémonial militaire, applicable aux Forces armées nationales et aux forces paramilitaires, qui fait du ministre chargé des armées le dépositaire du cérémonial, ainsi qu’un second décret réglementant le port et l’usage du sabre.",
      "q": "Qui est désigné dépositaire du cérémonial militaire par le décret adopté le 3 décembre 2026 ? (le ministre chargé des armées)",
      "qcm": {
-      "q": "Selon le décret adopté en Conseil des ministres le 3 décembre 2026, qui est le dépositaire du cérémonial militaire au Burkina Faso ?",
+      "a": "B",
+      "e": "Le règlement unique de cérémonial militaire consacre le ministre chargé des armées comme dépositaire du cérémonial.",
       "o": [
        "Le chef d’état-major général des armées",
        "Le ministre chargé des armées",
        "Le Premier ministre",
        "Le grand chancelier des ordres burkinabè"
       ],
-      "a": "B",
-      "e": "Le règlement unique de cérémonial militaire consacre le ministre chargé des armées comme dépositaire du cérémonial."
-     }
+      "q": "Selon le décret adopté en Conseil des ministres le 3 décembre 2026, qui est le dépositaire du cérémonial militaire au Burkina Faso ?"
+     },
+     "t": "Le Conseil des ministres du jeudi 3 décembre 2026 a adopté un décret portant règlement unique de cérémonial militaire, applicable aux Forces armées nationales et aux forces paramilitaires, qui fait du ministre chargé des armées le dépositaire du cérémonial, ainsi qu’un second décret réglementant le port et l’usage du sabre."
     },
     {
      "h": "Nominations : RTB, La Poste et aéronautique",
-     "t": "Le Conseil des ministres du 3 décembre 2026 a nommé Harouna Sana président du conseil d’administration de la Radiodiffusion-Télévision du Burkina (RTB) pour trois ans, Alain Christian Bamouni directeur général de La Poste Burkina Faso et l’officier Ali Porgo directeur général de l’Institut supérieur d’aéronautique de Bobo-Dioulasso.",
      "q": "Qui a été nommé directeur général de La Poste Burkina Faso le 3 décembre 2026 ? (Alain Christian Bamouni)",
      "qcm": {
-      "q": "Quelles nominations ont été décidées en Conseil des ministres le 3 décembre 2026 ?",
+      "a": "ACD",
+      "e": "Ali Porgo a été nommé à la tête de l’Institut supérieur d’aéronautique de Bobo-Dioulasso, pas de la SONABEL.",
       "o": [
        "Harouna Sana, président du conseil d’administration de la RTB",
        "Ali Porgo, directeur général de la SONABEL",
        "Alain Christian Bamouni, directeur général de La Poste Burkina Faso",
        "Gislain William Toé, directeur général de la Grande imprimerie du Faso"
       ],
-      "a": "ACD",
-      "e": "Ali Porgo a été nommé à la tête de l’Institut supérieur d’aéronautique de Bobo-Dioulasso, pas de la SONABEL."
-     }
+      "q": "Quelles nominations ont été décidées en Conseil des ministres le 3 décembre 2026 ?"
+     },
+     "t": "Le Conseil des ministres du 3 décembre 2026 a nommé Harouna Sana président du conseil d’administration de la Radiodiffusion-Télévision du Burkina (RTB) pour trois ans, Alain Christian Bamouni directeur général de La Poste Burkina Faso et l’officier Ali Porgo directeur général de l’Institut supérieur d’aéronautique de Bobo-Dioulasso."
     },
     {
      "h": "Niger : 34 894 agents de santé nécessaires",
-     "t": "Le vendredi 4 décembre 2026, devant le Conseil consultatif de la refondation (CCR) à Niamey, le ministère nigérien de la Santé et de l’Hygiène publique a chiffré son besoin global à 34 894 agents, dont 20 376 cadres de santé et 14 518 personnels auxiliaires et de soutien.",
      "q": "Quel est le besoin global en agents de santé présenté par le Niger le 4 décembre 2026 ? (34 894 agents)",
      "qcm": {
-      "q": "Devant quelle institution le ministère nigérien de la Santé a-t-il présenté, le 4 décembre 2026, un besoin de 34 894 agents ?",
+      "a": "D",
+      "e": "Le Niger n’a plus d’Assemblée nationale depuis 2023 ; c’est le Conseil consultatif de la refondation (CCR) qui interroge les ministères.",
       "o": [
        "L’Assemblée nationale",
        "Le Haut Conseil des collectivités territoriales",
        "Le Conseil économique, social et culturel",
        "Le Conseil consultatif de la refondation (CCR)"
       ],
-      "a": "D",
-      "e": "Le Niger n’a plus d’Assemblée nationale depuis 2023 ; c’est le Conseil consultatif de la refondation (CCR) qui interroge les ministères."
-     }
+      "q": "Devant quelle institution le ministère nigérien de la Santé a-t-il présenté, le 4 décembre 2026, un besoin de 34 894 agents ?"
+     },
+     "t": "Le vendredi 4 décembre 2026, devant le Conseil consultatif de la refondation (CCR) à Niamey, le ministère nigérien de la Santé et de l’Hygiène publique a chiffré son besoin global à 34 894 agents, dont 20 376 cadres de santé et 14 518 personnels auxiliaires et de soutien."
     },
     {
      "h": "Mali : thème de la Journée des migrants 2026",
-     "t": "Le Conseil des ministres malien du mercredi 2 décembre 2026, présidé par le général d’armée Assimi Goïta, a annoncé que la Journée internationale des migrants sera célébrée les 21, 22 et 25 décembre 2026 sur le thème « Protéger les droits des migrants et valoriser leurs contributions pour bâtir un Mali émergent ».",
      "q": "À quelle date l’ONU célèbre-t-elle chaque année la Journée internationale des migrants ? (le 18 décembre)",
      "qcm": {
-      "q": "La Journée internationale des migrants, que le Mali célébrera fin décembre 2026, est fixée par l’ONU à quelle date ?",
+      "a": "A",
+      "e": "Le 18 décembre est la Journée internationale des migrants ; le 20 juin est la Journée mondiale des réfugiés et le 10 décembre celle des droits de l’homme.",
       "o": [
        "Le 18 décembre",
        "Le 20 juin",
        "Le 10 décembre",
        "Le 1er mai"
       ],
-      "a": "A",
-      "e": "Le 18 décembre est la Journée internationale des migrants ; le 20 juin est la Journée mondiale des réfugiés et le 10 décembre celle des droits de l’homme."
-     }
+      "q": "La Journée internationale des migrants, que le Mali célébrera fin décembre 2026, est fixée par l’ONU à quelle date ?"
+     },
+     "t": "Le Conseil des ministres malien du mercredi 2 décembre 2026, présidé par le général d’armée Assimi Goïta, a annoncé que la Journée internationale des migrants sera célébrée les 21, 22 et 25 décembre 2026 sur le thème « Protéger les droits des migrants et valoriser leurs contributions pour bâtir un Mali émergent »."
     },
     {
      "h": "Gambie : Adama Barrow réélu",
-     "t": "Selon les résultats officiels de la Commission électorale indépendante (CEI), présidée par Joseph Colley, le président sortant Adama Barrow (NPP) a remporté la présidentielle du 5 décembre 2026 avec 309 774 voix (environ 39,3 %), devant Ousainou Darboe (UDP, 272 222 voix) ; il obtient un troisième mandat.",
      "q": "Qui a remporté l’élection présidentielle gambienne du 5 décembre 2026 ? (Adama Barrow, réélu pour un troisième mandat)",
      "qcm": {
-      "q": "Quelles affirmations sur la présidentielle gambienne du 5 décembre 2026 sont exactes ?",
+      "a": "AC",
+      "e": "En Gambie, la présidentielle se joue à un seul tour : Adama Barrow l’a emporté avec 309 774 voix (environ 39,3 %), devant Ousainou Darboe.",
       "o": [
        "Adama Barrow a été réélu",
        "Ousainou Darboe est arrivé en tête",
        "Le vainqueur a obtenu environ 39 % des voix",
        "Un second tour est prévu en janvier 2027"
       ],
-      "a": "AC",
-      "e": "En Gambie, la présidentielle se joue à un seul tour : Adama Barrow l’a emporté avec 309 774 voix (environ 39,3 %), devant Ousainou Darboe."
-     }
+      "q": "Quelles affirmations sur la présidentielle gambienne du 5 décembre 2026 sont exactes ?"
+     },
+     "t": "Selon les résultats officiels de la Commission électorale indépendante (CEI), présidée par Joseph Colley, le président sortant Adama Barrow (NPP) a remporté la présidentielle du 5 décembre 2026 avec 309 774 voix (environ 39,3 %), devant Ousainou Darboe (UDP, 272 222 voix) ; il obtient un troisième mandat."
     },
     {
      "h": "Beach soccer : le Sénégal 9 fois champion d’Afrique",
-     "t": "Le dimanche 6 décembre 2026 à Saly (Sénégal), le Sénégal a battu le Maroc 7-5 en finale de la CAN de beach soccer, remportant son 9e titre continental, le 6e d’affilée ; les deux finalistes représenteront l’Afrique à la Coupe du monde de beach soccer 2027.",
      "q": "Quel pays a remporté la CAN de beach soccer le 6 décembre 2026 ? (le Sénégal, 7-5 contre le Maroc)",
      "qcm": {
-      "q": "Quel pays le Sénégal a-t-il battu en finale de la CAN de beach soccer 2026, le 6 décembre à Saly ?",
+      "a": "B",
+      "e": "Le Sénégal a battu le Maroc 7-5 ; l’Angola, battu en demi-finale par le Sénégal, a perdu la petite finale contre le Mozambique.",
       "o": [
        "L’Égypte",
        "Le Maroc",
        "L’Angola",
        "Le Mozambique"
       ],
-      "a": "B",
-      "e": "Le Sénégal a battu le Maroc 7-5 ; l’Angola, battu en demi-finale par le Sénégal, a perdu la petite finale contre le Mozambique."
-     }
+      "q": "Quel pays le Sénégal a-t-il battu en finale de la CAN de beach soccer 2026, le 6 décembre à Saly ?"
+     },
+     "t": "Le dimanche 6 décembre 2026 à Saly (Sénégal), le Sénégal a battu le Maroc 7-5 en finale de la CAN de beach soccer, remportant son 9e titre continental, le 6e d’affilée ; les deux finalistes représenteront l’Afrique à la Coupe du monde de beach soccer 2027."
     },
     {
      "h": "F1 : Verstappen gagne la finale à Abou Dhabi",
-     "t": "Le dimanche 6 décembre 2026, le Néerlandais Max Verstappen (Red Bull) a remporté le Grand Prix d’Abou Dhabi sur le circuit de Yas Marina, dernière course de la saison, devant Oscar Piastri (McLaren) et le champion du monde 2026 Kimi Antonelli (Mercedes).",
      "q": "Qui a remporté le Grand Prix d’Abou Dhabi, dernière course de F1 de 2026, le 6 décembre ? (Max Verstappen, Red Bull)",
      "qcm": {
-      "q": "Sur quel circuit s’est disputé le Grand Prix d’Abou Dhabi remporté par Max Verstappen le 6 décembre 2026 ?",
+      "a": "D",
+      "e": "Le GP d’Abou Dhabi se court sur le circuit de Yas Marina ; Lusail accueille le GP du Qatar, Sakhir celui de Bahreïn.",
       "o": [
        "Lusail",
        "Jeddah Corniche",
        "Sakhir",
        "Yas Marina"
       ],
-      "a": "D",
-      "e": "Le GP d’Abou Dhabi se court sur le circuit de Yas Marina ; Lusail accueille le GP du Qatar, Sakhir celui de Bahreïn."
-     }
+      "q": "Sur quel circuit s’est disputé le Grand Prix d’Abou Dhabi remporté par Max Verstappen le 6 décembre 2026 ?"
+     },
+     "t": "Le dimanche 6 décembre 2026, le Néerlandais Max Verstappen (Red Bull) a remporté le Grand Prix d’Abou Dhabi sur le circuit de Yas Marina, dernière course de la saison, devant Oscar Piastri (McLaren) et le champion du monde 2026 Kimi Antonelli (Mercedes)."
     },
     {
      "h": "7 décembre : Journée de l’aviation civile internationale",
-     "t": "Ce lundi 7 décembre 2026 est la Journée de l’aviation civile internationale, qui rappelle la signature de la Convention de Chicago le 7 décembre 1944, texte fondateur de l’Organisation de l’aviation civile internationale (OACI), dont le siège est à Montréal.",
      "q": "Quelle convention, signée le 7 décembre 1944, est à l’origine de l’OACI ? (la Convention de Chicago)",
      "qcm": {
-      "q": "Quelles affirmations sur l’Organisation de l’aviation civile internationale (OACI) sont exactes ?",
+      "a": "AB",
+      "e": "L’OACI, institution spécialisée de l’ONU siégeant à Montréal, découle de la Convention de Chicago signée le 7 décembre 1944.",
       "o": [
        "Son siège est à Montréal",
        "Elle est née de la Convention de Chicago de 1944",
        "Son siège est à Genève",
        "Elle a été créée par le traité de Rome de 1957"
       ],
-      "a": "AB",
-      "e": "L’OACI, institution spécialisée de l’ONU siégeant à Montréal, découle de la Convention de Chicago signée le 7 décembre 1944."
-     }
+      "q": "Quelles affirmations sur l’Organisation de l’aviation civile internationale (OACI) sont exactes ?"
+     },
+     "t": "Ce lundi 7 décembre 2026 est la Journée de l’aviation civile internationale, qui rappelle la signature de la Convention de Chicago le 7 décembre 1944, texte fondateur de l’Organisation de l’aviation civile internationale (OACI), dont le siège est à Montréal."
     }
    ]
   },
@@ -2057,157 +2224,6 @@
       "q": "À propos du projet aurifère de Ghabou inauguré le 23 novembre 2026, quelles affirmations sont exactes ?"
      },
      "t": "Le lundi 23 novembre 2026, le président mauritanien Mohamed Ould Cheikh El Ghazouani a inauguré le projet aurifère de Ghabou, développé par la société chinoise Shunda Mining pour un investissement initial de 230 millions de dollars."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "label": "24 novembre 2026",
-   "title": "Académie technologique du Faso, rebond du PIB et retour de Jensen Huang",
-   "items": [
-    {
-     "h": "Inauguration de l’Académie technologique du Faso",
-     "q": "Quelle est la devise de l’Académie technologique du Faso inaugurée le 23 novembre 2026 ? (Génie – Audace – Discipline)",
-     "qcm": {
-      "a": "C",
-      "e": "La devise de l’ATF est « Génie – Audace – Discipline » ; « Unité – Progrès – Justice » est la devise du Burkina Faso.",
-      "o": [
-       "Unité – Progrès – Justice",
-       "Savoir – Rigueur – Patrie",
-       "Génie – Audace – Discipline",
-       "La Patrie ou la mort, nous vaincrons"
-      ],
-      "q": "Quelle est la devise de l’Académie technologique du Faso (ATF), inaugurée à Pabré le 23 novembre 2026 ?"
-     },
-     "t": "Le lundi 23 novembre 2026, le président du Faso, le capitaine Ibrahim Traoré, a inauguré à Pabré l’Académie technologique du Faso (ATF), destinée à former des ingénieurs et chercheurs (numérique, énergies, mines, nucléaire, aéronautique…). Bâtie sur fonds propres par le BN-GPB pour plus de 37 milliards de FCFA, elle a pour devise « Génie – Audace – Discipline »."
-    },
-    {
-     "h": "PIB : rebond de 1,6 % au 2e trimestre",
-     "q": "De combien le PIB réel du Burkina a-t-il progressé au 2e trimestre 2026 par rapport au trimestre précédent, selon l’INSD ? (1,6 %)",
-     "qcm": {
-      "a": "A",
-      "e": "Le PIB a progressé de 1,6 % au 2e trimestre 2026 après un recul de 1,4 % au 1er ; 7,7 % est la hausse sur un an.",
-      "o": [
-       "1,6 %",
-       "7,7 %",
-       "1,4 %",
-       "8,6 %"
-      ],
-      "q": "Selon l’INSD, de combien le PIB réel du Burkina Faso a-t-il progressé au 2e trimestre 2026 par rapport au 1er trimestre ?"
-     },
-     "t": "Selon les comptes nationaux trimestriels de l’INSD, rapportés le 23 novembre 2026, le PIB réel du Burkina a progressé de 1,6 % au deuxième trimestre 2026, après une contraction de 1,4 % au premier trimestre ; sur un an (par rapport au 2e trimestre 2025), la hausse atteint 7,7 %."
-    },
-    {
-     "h": "23e RGSP à Bobo-Dioulasso",
-     "q": "Dans quelle ville se tient la 23e Rencontre Gouvernement/Secteur privé les 30 novembre et 1er décembre 2026 ? (Bobo-Dioulasso)",
-     "qcm": {
-      "a": "D",
-      "e": "Il s’agit de la 23e RGSP ; la 7e édition est celle de la Semaine de l’industrie burkinabè, couplée à la rencontre.",
-      "o": [
-       "La 7e",
-       "La 18e",
-       "La 20e",
-       "La 23e"
-      ],
-      "q": "Quelle est l’édition de la Rencontre Gouvernement/Secteur privé (RGSP) prévue les 30 novembre et 1er décembre 2026 à Bobo-Dioulasso ?"
-     },
-     "t": "Annoncées le 23 novembre 2026 à Ouagadougou, la 23e Rencontre nationale Gouvernement/Secteur privé (RGSP) et la 7e Semaine de l’industrie burkinabè (SIB) se tiendront les 30 novembre et 1er décembre 2026 à Bobo-Dioulasso. Thème de la RGSP : « Civisme économique et engagement patriotique : rôle du secteur privé dans le processus de refondation de l’État »."
-    },
-    {
-     "h": "1er Forum des ambassadeurs à la retraite de l’AES",
-     "q": "Quel ministre a clôturé le 1er Forum des ambassadeurs à la retraite de l’AES le 20 novembre 2026 ? (Karamoko Jean Marie Traoré, ministre des Affaires étrangères)",
-     "qcm": {
-      "a": "B",
-      "e": "Le ministre Karamoko Jean Marie Traoré a indiqué que les recommandations seront transmises au Collège des chefs d’État de la Confédération AES.",
-      "o": [
-       "À la Commission de la CEDEAO",
-       "Au Collège des chefs d’État de l’AES",
-       "À l’Assemblée générale de l’ONU",
-       "Au Conseil de paix et de sécurité de l’UA"
-      ],
-      "q": "À quelle instance seront transmises les recommandations du 1er Forum des ambassadeurs à la retraite de l’AES, clos le 20 novembre 2026 à Ouagadougou ?"
-     },
-     "t": "Le 1er Forum des ambassadeurs à la retraite de la Confédération des États du Sahel s’est achevé le vendredi 20 novembre 2026 à Ouagadougou, sous la présidence du ministre des Affaires étrangères Karamoko Jean Marie Traoré. Ses recommandations (libre circulation, marché confédéral, harmonisation des curricula des instituts de diplomatie) seront transmises au Collège des chefs d’État de l’AES."
-    },
-    {
-     "h": "Tour motard du Burkina 2026",
-     "q": "Combien de kilomètres ont parcouru les motards de la 2e édition du Tour motard du Burkina, achevée le 21 novembre 2026 ? (plus de 1 800 km)",
-     "qcm": {
-      "a": "AC",
-      "e": "La 2e édition a réuni plus de 300 motards sur plus de 1 800 km à travers huit régions, avec arrivée à Ouagadougou le 21 novembre 2026.",
-      "o": [
-       "Il en était à sa 2e édition",
-       "Il a traversé 13 régions",
-       "Il a réuni plus de 300 motards",
-       "Il s’est achevé à Bobo-Dioulasso"
-      ],
-      "q": "Parmi ces affirmations sur le Tour motard du Burkina 2026, lesquelles sont exactes ?"
-     },
-     "t": "La 2e édition du Tour motard du Burkina (TMB) s’est achevée le samedi 21 novembre 2026 à Ouagadougou : plus de 300 motards de 11 délégations ont parcouru plus de 1 800 km à travers huit régions en huit jours."
-    },
-    {
-     "h": "Gaz : accord Côte d’Ivoire – Bénin – Togo",
-     "q": "Quels pays ont signé un protocole de coopération gazière en marge du SIREXE 2026 avec l’appui de la Banque mondiale ? (Côte d’Ivoire, Bénin et Togo)",
-     "qcm": {
-      "a": "B",
-      "e": "Le protocole lie la Côte d’Ivoire, le Bénin et le Togo, avec un premier programme de 150 millions de dollars de la Banque mondiale.",
-      "o": [
-       "Ghana, Togo et Bénin",
-       "Côte d’Ivoire, Bénin et Togo",
-       "Sénégal, Mauritanie et Côte d’Ivoire",
-       "Nigeria, Bénin et Togo"
-      ],
-      "q": "Quels pays ont signé en novembre 2026 un protocole d’accord de coopération gazière soutenu par la Banque mondiale ?"
-     },
-     "t": "En marge du SIREXE 2026 à Abidjan, la Côte d’Ivoire, le Bénin et le Togo ont signé un protocole d’accord de coopération gazière (rapporté le 19 novembre 2026) pour étudier un approvisionnement commun en gaz naturel liquéfié (GNL) et des échanges transfrontaliers ; la Banque mondiale y a consacré un premier programme de 150 millions de dollars."
-    },
-    {
-     "h": "Nvidia : Jensen Huang réintégré",
-     "q": "Qui a été réintégré à la tête de Nvidia le 23 novembre 2026 ? (Jensen Huang)",
-     "qcm": {
-      "a": "D",
-      "e": "Jensen Huang, cofondateur de Nvidia en 1993, a été réintégré ; Colette Kress était PDG par intérim et Harvey C. Jones préside le conseil.",
-      "o": [
-       "Colette Kress",
-       "Harvey C. Jones",
-       "Lisa Su",
-       "Jensen Huang"
-      ],
-      "q": "Qui le conseil d’administration de Nvidia a-t-il réintégré comme PDG le 23 novembre 2026 ?"
-     },
-     "t": "Le 23 novembre 2026, le conseil d’administration de Nvidia a réintégré à l’unanimité, avec effet immédiat, son cofondateur Jensen Huang comme président-directeur général, onze jours après sa démission ; Colette Kress, qui assurait l’intérim, reste directrice financière."
-    },
-    {
-     "h": "F1 : Verstappen gagne à Las Vegas",
-     "q": "Quel pilote a remporté le Grand Prix de F1 de Las Vegas le 21 novembre 2026 ? (Max Verstappen)",
-     "qcm": {
-      "a": "A",
-      "e": "Verstappen pilote pour Red Bull Racing ; Norris et Piastri, 2e et 3e, courent pour McLaren.",
-      "o": [
-       "Red Bull Racing",
-       "McLaren",
-       "Mercedes",
-       "Ferrari"
-      ],
-      "q": "Pour quelle écurie court Max Verstappen, vainqueur du Grand Prix de Las Vegas le 21 novembre 2026 ?"
-     },
-     "t": "Le samedi 21 novembre 2026, le Néerlandais Max Verstappen (Red Bull Racing) a remporté le Grand Prix de Las Vegas de Formule 1, devant les pilotes McLaren Lando Norris et Oscar Piastri ; c’est sa troisième victoire à Las Vegas en quatre ans."
-    },
-    {
-     "h": "ONU : solidarité avec le peuple palestinien",
-     "q": "À quelle date est célébrée chaque année la Journée internationale de solidarité avec le peuple palestinien ? (29 novembre)",
-     "qcm": {
-      "a": "C",
-      "e": "Elle a lieu le 29 novembre ; le 16 novembre est la Journée de la tolérance, le 20 celle de l’enfance et le 10 décembre celle des droits de l’homme.",
-      "o": [
-       "16 novembre",
-       "20 novembre",
-       "29 novembre",
-       "10 décembre"
-      ],
-      "q": "À quelle date l’ONU célèbre-t-elle chaque année la Journée internationale de solidarité avec le peuple palestinien ?"
-     },
-     "t": "Le 23 novembre 2026, lors d’une réunion spéciale à New York pour la Journée internationale de solidarité avec le peuple palestinien (célébrée chaque 29 novembre), le Secrétaire général António Guterres, dans un discours lu par sa vice-secrétaire générale Amina Mohammed, a dénoncé un « prétendu cessez-le-feu » à Gaza et réclamé l’application de la résolution 2803 du Conseil de sécurité."
     }
    ]
   }
