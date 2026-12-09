@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "days": [
+  {
+   "date": "2026-12-09",
+   "label": "mercredi 9 décembre 2026",
+   "title": "Eau pour Ouahigouya, FESPACO 2027 et conférence de l’ONU sur l’eau",
+   "items": [
+    {
+     "h": "Eau potable : le réseau Gourcy-Ouahigouya mis en service",
+     "t": "Le mardi 8 décembre 2026 à Gourcy, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a mis en service le réseau d’adduction d’eau potable Gourcy-Ouahigouya, d’un coût global de 7,54 milliards FCFA (Programme d’approvisionnement en eau et d’assainissement, avec la Banque mondiale). Sa conduite principale de 45 km doit desservir près de 100 000 personnes et réduire de 95 % le déficit d’approvisionnement de Ouahigouya.",
+     "q": "Quelle est la longueur de la conduite principale du réseau d’eau potable Gourcy-Ouahigouya mis en service le 8 décembre 2026 ? (45 km)",
+     "qcm": {
+      "q": "Quelles affirmations sur le réseau d’eau potable Gourcy-Ouahigouya, mis en service le 8 décembre 2026, sont exactes ?",
+      "o": [
+       "Il a été mis en service par le Président du Faso à Ouahigouya",
+       "Son coût global annoncé est de 7,54 milliards FCFA",
+       "Sa conduite principale mesure environ 450 km",
+       "Il doit bénéficier à près de 100 000 personnes"
+      ],
+      "a": "BD",
+      "e": "C’est le Premier ministre qui l’a mis en service à Gourcy ; le réseau de 7,54 milliards FCFA compte une conduite principale de 45 km pour près de 100 000 bénéficiaires."
+     }
+    },
+    {
+     "h": "FESPACO 2027 : le Togo pays invité d’honneur",
+     "t": "Le 8 décembre 2026 à Ouagadougou, la délégation générale du FESPACO a dévoilé le visuel officiel de la 30e édition, prévue du 20 au 27 mars 2027 : le Togo en est le pays invité d’honneur et 1 405 films ont été inscrits, dont 116 burkinabè. Le colloque portera sur « Cinéma d’Afrique et développement endogène ».",
+     "q": "Quel pays est l’invité d’honneur de la 30e édition du FESPACO, prévue du 20 au 27 mars 2027 ? (Le Togo)",
+     "qcm": {
+      "q": "Quel pays a été désigné invité d’honneur de la 30e édition du FESPACO (20-27 mars 2027) ?",
+      "o": [
+       "Le Sénégal",
+       "Le Ghana",
+       "Le Togo",
+       "Le Mali"
+      ],
+      "a": "C",
+      "e": "Le Togo est le pays invité d’honneur de la 30e édition du FESPACO, dont le visuel officiel a été dévoilé le 8 décembre 2026."
+     }
+    },
+    {
+     "h": "11-Décembre : coup d’envoi sportif au Stade du 4-Août",
+     "t": "Le mardi 8 décembre 2026, des milliers de Ouagalais ont pris part à un cross populaire suivi d’une séance d’aérobic au Stade du 4-Août, en présence de la ministre des Sports, de la Jeunesse et de l’Emploi, Annick Lydie Djouma Pikbougoum/Zingué. Le point d’orgue du 66e anniversaire de l’indépendance est prévu le 11 décembre 2026 sur l’avenue Pascal Zagré, à Ouaga 2000.",
+     "q": "Sur quelle avenue de Ouagadougou est prévu le point d’orgue des festivités du 11 décembre 2026 ? (Avenue Pascal Zagré, à Ouaga 2000)",
+     "qcm": {
+      "q": "Le 11 décembre 2026, le Burkina Faso célèbre le 66e anniversaire de son indépendance. En quelle année le pays (alors Haute-Volta) a-t-il accédé à l’indépendance ?",
+      "o": [
+       "1958",
+       "1960",
+       "1966",
+       "1984"
+      ],
+      "a": "B",
+      "e": "La Haute-Volta est devenue indépendante en 1960 (le 5 août) ; le 11 décembre rappelle la proclamation de la République, le 11 décembre 1958, et 2026 – 1960 = 66 ans."
+     }
+    },
+    {
+     "h": "Nutrition : 3es Journées scientifiques sur la petite enfance",
+     "t": "Du 8 au 10 décembre 2026 à Ouagadougou, le Secrétariat technique chargé de la multisectorialité pour la nutrition (ST-Nut) et le réseau RECANUT organisent la 3e édition des Journées scientifiques de nutrition, sur le thème « Nutrition et développement de la petite enfance au Burkina Faso : vers une plus grande synergie des interventions et intervenants ». La petite enfance y est définie comme la période allant de la naissance à 8 ans.",
+     "q": "Quelle tranche d’âge correspond à la petite enfance retenue par les Journées scientifiques de nutrition de décembre 2026 ? (De la naissance à 8 ans)",
+     "qcm": {
+      "q": "Quel est le thème central de la 3e édition des Journées scientifiques de nutrition (8-10 décembre 2026, Ouagadougou) ?",
+      "o": [
+       "La nutrition et le développement de la petite enfance",
+       "La malnutrition des personnes âgées",
+       "La sécurité sanitaire des aliments importés",
+       "La lutte contre l’obésité en milieu scolaire"
+      ],
+      "a": "A",
+      "e": "Le thème porte sur « Nutrition et développement de la petite enfance au Burkina Faso : vers une plus grande synergie des interventions et intervenants »."
+     }
+    },
+    {
+     "h": "Niger : inauguration du Centre de médecine aéronautique",
+     "t": "Le lundi 7 décembre 2026, à la base aérienne 101 de Niamey, le Premier ministre nigérien Ali Mahaman Lamine Zeine a présidé l’inauguration du Centre de médecine aéronautique du Niger (CEMEDAN), réalisé dans le cadre de la coopération entre le Niger et l’Italie.",
+     "q": "Avec quel pays le Niger a-t-il réalisé le Centre de médecine aéronautique (CEMEDAN) inauguré le 7 décembre 2026 à Niamey ? (L’Italie)",
+     "qcm": {
+      "q": "Qui a présidé, le 7 décembre 2026 à Niamey, l’inauguration du Centre de médecine aéronautique du Niger (CEMEDAN) ?",
+      "o": [
+       "Le général Assimi Goïta",
+       "Le Premier ministre Ali Mahaman Lamine Zeine",
+       "Le capitaine Ibrahim Traoré",
+       "Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo"
+      ],
+      "a": "B",
+      "e": "La cérémonie, à la base aérienne 101 de Niamey, a été présidée par le Premier ministre du Niger, Ali Mahaman Lamine Zeine ; le centre est issu de la coopération nigéro-italienne."
+     }
+    },
+    {
+     "h": "Mali-Niger : relance de la commission tripartite sur les réfugiés",
+     "t": "Le mercredi 2 décembre 2026 à Niamey, le Niger, le Mali et le Haut-Commissariat des Nations unies pour les réfugiés (HCR) ont réuni leur commission tripartite, inactive depuis sept ans, pour adapter l’accord de rapatriement signé en 2014. Au 31 octobre 2026, le Niger accueillait 129 681 réfugiés et demandeurs d’asile maliens.",
+     "q": "Combien de réfugiés et demandeurs d’asile maliens le Niger accueillait-il au 31 octobre 2026 selon le HCR ? (129 681)",
+     "qcm": {
+      "q": "Quelles affirmations sur la réunion tripartite Niger-Mali-HCR du 2 décembre 2026 sont exactes ?",
+      "o": [
+       "Elle s’est tenue à Niamey",
+       "La commission ne s’était pas réunie depuis sept ans",
+       "Elle visait à adapter un accord de rapatriement signé en 2014",
+       "Elle portait sur le retour de réfugiés nigériens installés au Burkina Faso"
+      ],
+      "a": "ABC",
+      "e": "Réunie à Niamey après sept ans d’inactivité, la commission tripartite porte sur le retour volontaire des réfugiés maliens vivant au Niger, dans le cadre de l’accord de 2014."
+     }
+    },
+    {
+     "h": "ONU : la Conférence sur l’eau s’ouvre à Abou Dhabi",
+     "t": "La Conférence des Nations unies sur l’eau 2026, coorganisée par les Émirats arabes unis et le Sénégal, s’est ouverte le mardi 8 décembre 2026 à Abou Dhabi et se poursuit jusqu’au 10 décembre. Elle se tient alors que 2,1 milliards de personnes n’avaient pas accès à une eau potable gérée en toute sécurité en 2024.",
+     "q": "Quels pays coorganisent la Conférence des Nations unies sur l’eau ouverte le 8 décembre 2026 à Abou Dhabi ? (Les Émirats arabes unis et le Sénégal)",
+     "qcm": {
+      "q": "Quel pays africain coorganise avec les Émirats arabes unis la Conférence des Nations unies sur l’eau 2026 (Abou Dhabi, 8-10 décembre) ?",
+      "o": [
+       "Le Maroc",
+       "L’Égypte",
+       "Le Kenya",
+       "Le Sénégal"
+      ],
+      "a": "D",
+      "e": "La conférence est coorganisée par les Émirats arabes unis et le Sénégal ; elle s’est ouverte le 8 décembre 2026 à Abou Dhabi."
+     }
+    },
+    {
+     "h": "Vincent Bolloré jugé à Paris pour corruption au Togo",
+     "t": "Le lundi 7 décembre 2026, le procès de l’homme d’affaires français Vincent Bolloré s’est ouvert devant le tribunal de Paris : il est soupçonné d’avoir corrompu le président togolais Faure Gnassingbé, par des prestations de communication sous-facturées lors de la présidentielle de 2010, en échange d’avantages sur le port de Lomé. Il comparaît avec Gilles Alix et Jean-Philippe Dorent.",
+     "q": "Quel port africain est au cœur du procès pour corruption de Vincent Bolloré ouvert le 7 décembre 2026 à Paris ? (Le port de Lomé, au Togo)",
+     "qcm": {
+      "q": "Le procès de Vincent Bolloré ouvert le 7 décembre 2026 à Paris porte sur des soupçons de corruption liés au port de quelle capitale ?",
+      "o": [
+       "Dakar",
+       "Lomé",
+       "Abidjan",
+       "Cotonou"
+      ],
+      "a": "B",
+      "e": "Il est soupçonné d’avoir obtenu des avantages pour le port de Lomé en échange de prestations de communication sous-facturées pour la présidentielle togolaise de 2010."
+     }
+    },
+    {
+     "h": "Air France-KLM devient « Aravel Group »",
+     "t": "Le jeudi 3 décembre 2026 à Paris, le groupe Air France-KLM a annoncé qu’il prend le nom d’Aravel Group, en hommage à la Caravelle, premier avion de ligne à réaction court-courrier conçu par Sud Aviation. Les marques Air France, KLM et Transavia sont conservées ; le changement de raison sociale doit être approuvé en assemblée générale le 14 avril 2027.",
+     "q": "Quel nouveau nom le groupe Air France-KLM a-t-il annoncé le 3 décembre 2026 ? (Aravel Group)",
+     "qcm": {
+      "q": "Le nouveau nom d’Air France-KLM, « Aravel Group », annoncé le 3 décembre 2026, rend hommage à quel avion ?",
+      "o": [
+       "Le Concorde",
+       "L’Airbus A380",
+       "La Caravelle",
+       "Le Boeing 747"
+      ],
+      "a": "C",
+      "e": "Le nom Aravel fait référence à la Caravelle, premier avion de ligne à réaction court-courrier, conçu par Sud Aviation et mis en service en 1959."
+     }
+    },
+    {
+     "h": "9 décembre : Journée internationale de lutte contre la corruption",
+     "t": "Ce mercredi 9 décembre 2026 est la Journée internationale de lutte contre la corruption, instituée par l’Assemblée générale de l’ONU en 2003 lors de l’adoption de la Convention des Nations unies contre la corruption, ouverte à la signature à Mérida (Mexique) en décembre 2003.",
+     "q": "Dans quelle ville a été ouverte à la signature, en décembre 2003, la Convention des Nations unies contre la corruption ? (Mérida, au Mexique)",
+     "qcm": {
+      "q": "Quelles affirmations sur la Journée internationale de lutte contre la corruption sont exactes ?",
+      "o": [
+       "Elle est célébrée chaque année le 9 décembre",
+       "Elle a été instituée par l’Assemblée générale de l’ONU en 2003",
+       "Elle est liée à la Convention des Nations unies contre la corruption, dite « Convention de Mérida »",
+       "Elle a été créée par l’Union africaine en 1990"
+      ],
+      "a": "ABC",
+      "e": "Instituée par l’Assemblée générale de l’ONU en 2003, en même temps que l’adoption de la Convention de Mérida, la journée est célébrée chaque 9 décembre."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "label": "mardi 8 décembre 2026",
@@ -8,163 +175,163 @@
    "items": [
     {
      "h": "AES : les ministres de la Justice réunis à Ouagadougou",
-     "t": "Le lundi 7 décembre 2026 à Ouagadougou, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a ouvert la rencontre des ministres en charge de la Justice et des Droits humains de la Confédération des États du Sahel (AES), qui examinent des avant-projets de textes sur les statuts des instances juridictionnelles confédérales et la coopération judiciaire. Cette étape fait suite aux rencontres de Bamako puis de Niamey ; le ministre burkinabè de la Justice est Me Edasso Rodrigue Bayala.",
      "q": "Qui est le ministre burkinabè de la Justice qui a pris part à la rencontre des ministres de la Justice de l’AES le 7 décembre 2026 ? (Me Edasso Rodrigue Bayala)",
      "qcm": {
-      "q": "Quelles affirmations sur la rencontre des ministres de la Justice de l’AES du 7 décembre 2026 sont exactes ?",
+      "a": "BC",
+      "e": "La rencontre s’est tenue à Ouagadougou, ouverte par le Premier ministre ; elle prépare les juridictions confédérales, les trois pays ayant quitté la CPI.",
       "o": [
        "Elle s’est tenue à Niamey, siège de la Confédération",
        "Elle a été ouverte par le Premier ministre Rimtalba Jean Emmanuel Ouédraogo",
        "Elle porte sur des avant-projets de textes relatifs aux juridictions confédérales et à la coopération judiciaire",
        "Elle visait l’adhésion des trois pays à la Cour pénale internationale"
       ],
-      "a": "BC",
-      "e": "La rencontre s’est tenue à Ouagadougou, ouverte par le Premier ministre ; elle prépare les juridictions confédérales, les trois pays ayant quitté la CPI."
-     }
+      "q": "Quelles affirmations sur la rencontre des ministres de la Justice de l’AES du 7 décembre 2026 sont exactes ?"
+     },
+     "t": "Le lundi 7 décembre 2026 à Ouagadougou, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a ouvert la rencontre des ministres en charge de la Justice et des Droits humains de la Confédération des États du Sahel (AES), qui examinent des avant-projets de textes sur les statuts des instances juridictionnelles confédérales et la coopération judiciaire. Cette étape fait suite aux rencontres de Bamako puis de Niamey ; le ministre burkinabè de la Justice est Me Edasso Rodrigue Bayala."
     },
     {
      "h": "Cérémonie nationale de décoration 2026",
-     "t": "Le lundi 7 décembre 2026 après-midi, à la Grande Chancellerie des Ordres burkinabè à Ouagadougou, le capitaine Ibrahim Traoré, Président du Faso et Grand Maître des Ordres burkinabè, a présidé la cérémonie nationale de décoration 2026, organisée dans le cadre du 66e anniversaire de l’accession du Burkina Faso à la souveraineté nationale et internationale.",
      "q": "Quel titre porte le Président du Faso vis-à-vis des distinctions honorifiques nationales ? (Grand Maître des Ordres burkinabè)",
      "qcm": {
-      "q": "Où s’est tenue la cérémonie nationale de décoration du 7 décembre 2026 ?",
+      "a": "D",
+      "e": "La cérémonie, présidée par le capitaine Ibrahim Traoré, Grand Maître des Ordres burkinabè, s’est tenue à la Grande Chancellerie des Ordres burkinabè à Ouagadougou.",
       "o": [
        "Au Palais de Koulouba",
        "Au stade du 4-Août",
        "À la Place de la Nation",
        "À la Grande Chancellerie des Ordres burkinabè"
       ],
-      "a": "D",
-      "e": "La cérémonie, présidée par le capitaine Ibrahim Traoré, Grand Maître des Ordres burkinabè, s’est tenue à la Grande Chancellerie des Ordres burkinabè à Ouagadougou."
-     }
+      "q": "Où s’est tenue la cérémonie nationale de décoration du 7 décembre 2026 ?"
+     },
+     "t": "Le lundi 7 décembre 2026 après-midi, à la Grande Chancellerie des Ordres burkinabè à Ouagadougou, le capitaine Ibrahim Traoré, Président du Faso et Grand Maître des Ordres burkinabè, a présidé la cérémonie nationale de décoration 2026, organisée dans le cadre du 66e anniversaire de l’accession du Burkina Faso à la souveraineté nationale et internationale."
     },
     {
      "h": "11-Décembre : appel à soutenir la parade militaire",
-     "t": "Le lundi 7 décembre 2026, lors d’une cérémonie de montée des couleurs à Ouagadougou, le ministre de la Communication, de la Culture, des Arts et du Tourisme, porte-parole du gouvernement, Pingdwendé Gilbert Ouédraogo, a invité les Burkinabè à se mobiliser pour la grande parade militaire et paramilitaire du 11 décembre 2026. Le Comité national d’organisation du 11-Décembre est présidé par le général de brigade Théophile Nikièma.",
      "q": "Qui est le porte-parole du gouvernement burkinabè en décembre 2026 ? (Pingdwendé Gilbert Ouédraogo, ministre de la Communication, de la Culture, des Arts et du Tourisme)",
      "qcm": {
-      "q": "Qui préside le Comité national d’organisation des festivités du 11-Décembre 2026 ?",
+      "a": "A",
+      "e": "Le général de brigade Théophile Nikièma préside le Comité national d’organisation ; Gilbert Ouédraogo est le porte-parole du gouvernement.",
       "o": [
        "Le général de brigade Théophile Nikièma",
        "Pingdwendé Gilbert Ouédraogo",
        "Me Edasso Rodrigue Bayala",
        "Rimtalba Jean Emmanuel Ouédraogo"
       ],
-      "a": "A",
-      "e": "Le général de brigade Théophile Nikièma préside le Comité national d’organisation ; Gilbert Ouédraogo est le porte-parole du gouvernement."
-     }
+      "q": "Qui préside le Comité national d’organisation des festivités du 11-Décembre 2026 ?"
+     },
+     "t": "Le lundi 7 décembre 2026, lors d’une cérémonie de montée des couleurs à Ouagadougou, le ministre de la Communication, de la Culture, des Arts et du Tourisme, porte-parole du gouvernement, Pingdwendé Gilbert Ouédraogo, a invité les Burkinabè à se mobiliser pour la grande parade militaire et paramilitaire du 11 décembre 2026. Le Comité national d’organisation du 11-Décembre est présidé par le général de brigade Théophile Nikièma."
     },
     {
      "h": "Or artisanal : le Djôrô en tête en 2025",
-     "t": "Selon des chiffres publiés le 7 décembre 2026 par Burkina24, la production d’or de l’exploitation artisanale au Burkina Faso a représenté 1 876,9 milliards FCFA en 2025, et la région du Djôrô a dominé cette production avec 13,58 tonnes.",
      "q": "Quelle région a dominé la production artisanale d’or au Burkina Faso en 2025 ? (le Djôrô, avec 13,58 tonnes)",
      "qcm": {
-      "q": "Quelle région a été la première productrice d’or artisanal au Burkina Faso en 2025, avec 13,58 tonnes ?",
+      "a": "B",
+      "e": "Le Djôrô a dominé la production artisanale d’or en 2025 avec 13,58 tonnes, pour une production artisanale totale évaluée à 1 876,9 milliards FCFA.",
       "o": [
        "Le Kadiogo",
        "Le Djôrô",
        "Le Guiriko",
        "Le Nakambé"
       ],
-      "a": "B",
-      "e": "Le Djôrô a dominé la production artisanale d’or en 2025 avec 13,58 tonnes, pour une production artisanale totale évaluée à 1 876,9 milliards FCFA."
-     }
+      "q": "Quelle région a été la première productrice d’or artisanal au Burkina Faso en 2025, avec 13,58 tonnes ?"
+     },
+     "t": "Selon des chiffres publiés le 7 décembre 2026 par Burkina24, la production d’or de l’exploitation artisanale au Burkina Faso a représenté 1 876,9 milliards FCFA en 2025, et la région du Djôrô a dominé cette production avec 13,58 tonnes."
     },
     {
      "h": "Mali : 2e Journée nationale des exportations",
-     "t": "Le lundi 7 décembre 2026, Bamako a accueilli la 2e Journée nationale des exportations du Mali, destinée à dynamiser le « Made in Mali » et à aider les entreprises à conquérir des marchés extérieurs ; plus de 2 000 participants étaient attendus.",
      "q": "Quelle édition de la Journée nationale des exportations le Mali a-t-il organisée le 7 décembre 2026 à Bamako ? (la 2e)",
      "qcm": {
-      "q": "Quel slogan la Journée nationale des exportations du 7 décembre 2026 à Bamako cherche-t-elle à promouvoir ?",
+      "a": "C",
+      "e": "La 2e Journée nationale des exportations, tenue à Bamako le 7 décembre 2026, vise à dynamiser le « Made in Mali » sur les marchés extérieurs.",
       "o": [
        "« Consommons local »",
        "« Sahel first »",
        "« Made in Mali »",
        "« Mali Kura »"
       ],
-      "a": "C",
-      "e": "La 2e Journée nationale des exportations, tenue à Bamako le 7 décembre 2026, vise à dynamiser le « Made in Mali » sur les marchés extérieurs."
-     }
+      "q": "Quel slogan la Journée nationale des exportations du 7 décembre 2026 à Bamako cherche-t-elle à promouvoir ?"
+     },
+     "t": "Le lundi 7 décembre 2026, Bamako a accueilli la 2e Journée nationale des exportations du Mali, destinée à dynamiser le « Made in Mali » et à aider les entreprises à conquérir des marchés extérieurs ; plus de 2 000 participants étaient attendus."
     },
     {
      "h": "Nigeria : fin de l’épidémie d’Ebola",
-     "t": "Le lundi 7 décembre 2026 à Abuja, le ministre nigérian de la Santé, Muhammad Ali Pate, a déclaré le Nigeria exempt d’Ebola, 42 jours après le départ de l’unique cas confirmé, un cas importé de la souche Bundibugyo (une Suissesse contaminée en Ouganda, évacuée vers la Suisse où elle a guéri).",
      "q": "Combien de jours sans nouveau cas faut-il, selon le protocole de l’OMS, pour déclarer la fin d’une épidémie d’Ebola ? (42 jours)",
      "qcm": {
-      "q": "Quelles affirmations sur la fin de l’épidémie d’Ebola au Nigeria, déclarée le 7 décembre 2026, sont exactes ?",
+      "a": "AC",
+      "e": "Muhammad Ali Pate a déclaré la fin de l’épidémie après 42 jours ; l’unique cas, importé d’Ouganda, relevait de la souche Bundibugyo.",
       "o": [
        "Elle a été annoncée par le ministre de la Santé Muhammad Ali Pate",
        "Elle intervient après 21 jours sans nouveau cas",
        "Le Nigeria n’a enregistré qu’un seul cas confirmé, importé",
        "La souche en cause était la souche Zaïre"
       ],
-      "a": "AC",
-      "e": "Muhammad Ali Pate a déclaré la fin de l’épidémie après 42 jours ; l’unique cas, importé d’Ouganda, relevait de la souche Bundibugyo."
-     }
+      "q": "Quelles affirmations sur la fin de l’épidémie d’Ebola au Nigeria, déclarée le 7 décembre 2026, sont exactes ?"
+     },
+     "t": "Le lundi 7 décembre 2026 à Abuja, le ministre nigérian de la Santé, Muhammad Ali Pate, a déclaré le Nigeria exempt d’Ebola, 42 jours après le départ de l’unique cas confirmé, un cas importé de la souche Bundibugyo (une Suissesse contaminée en Ouganda, évacuée vers la Suisse où elle a guéri)."
     },
     {
      "h": "Sommet Turquie-Afrique de Tripoli reporté",
-     "t": "Le 4e sommet du partenariat Turquie-Afrique, prévu les 8 et 9 décembre 2026 à Tripoli (Libye), a été reporté « jusqu’à nouvel ordre », a annoncé le lundi 7 décembre 2026 la Commission de l’Union africaine, sans en préciser la raison.",
      "q": "Dans quelle ville devait se tenir le 4e sommet Turquie-Afrique les 8 et 9 décembre 2026 ? (Tripoli, en Libye)",
      "qcm": {
-      "q": "Dans quelle ville devait se tenir le 4e sommet du partenariat Turquie-Afrique, reporté le 7 décembre 2026 ?",
+      "a": "D",
+      "e": "Le sommet devait se tenir les 8 et 9 décembre 2026 à Tripoli (Libye) ; l’Union africaine a annoncé son report sans nouvelle date.",
       "o": [
        "Istanbul",
        "Addis-Abeba",
        "Le Caire",
        "Tripoli"
       ],
-      "a": "D",
-      "e": "Le sommet devait se tenir les 8 et 9 décembre 2026 à Tripoli (Libye) ; l’Union africaine a annoncé son report sans nouvelle date."
-     }
+      "q": "Dans quelle ville devait se tenir le 4e sommet du partenariat Turquie-Afrique, reporté le 7 décembre 2026 ?"
+     },
+     "t": "Le 4e sommet du partenariat Turquie-Afrique, prévu les 8 et 9 décembre 2026 à Tripoli (Libye), a été reporté « jusqu’à nouvel ordre », a annoncé le lundi 7 décembre 2026 la Commission de l’Union africaine, sans en préciser la raison."
     },
     {
      "h": "ONU : appel humanitaire de 37 milliards de dollars pour 2027",
-     "t": "Le lundi 7 décembre 2026, l’ONU et ses partenaires ont lancé l’Aperçu de la situation humanitaire mondiale 2027 : un appel de 37 milliards de dollars pour venir en aide à 148 millions de personnes dans 41 pays, soit 4 milliards de plus que l’année précédente. Le coordonnateur des secours d’urgence de l’ONU est Tom Fletcher.",
      "q": "Quel est le montant de l’appel humanitaire mondial de l’ONU pour 2027, lancé le 7 décembre 2026 ? (37 milliards de dollars)",
      "qcm": {
-      "q": "Combien de personnes l’appel humanitaire mondial 2027 de l’ONU vise-t-il à aider ?",
+      "a": "B",
+      "e": "L’appel de 37 milliards de dollars, lancé le 7 décembre 2026, cible 148 millions de personnes dans 41 pays.",
       "o": [
        "87 millions",
        "148 millions",
        "234 millions",
        "41 millions"
       ],
-      "a": "B",
-      "e": "L’appel de 37 milliards de dollars, lancé le 7 décembre 2026, cible 148 millions de personnes dans 41 pays."
-     }
+      "q": "Combien de personnes l’appel humanitaire mondial 2027 de l’ONU vise-t-il à aider ?"
+     },
+     "t": "Le lundi 7 décembre 2026, l’ONU et ses partenaires ont lancé l’Aperçu de la situation humanitaire mondiale 2027 : un appel de 37 milliards de dollars pour venir en aide à 148 millions de personnes dans 41 pays, soit 4 milliards de plus que l’année précédente. Le coordonnateur des secours d’urgence de l’ONU est Tom Fletcher."
     },
     {
      "h": "Euro 2028 : tirage des qualifications à Belfast",
-     "t": "Le dimanche 6 décembre 2026, l’International Convention Centre de Belfast (Irlande du Nord) a accueilli le tirage au sort des qualifications de l’Euro 2028 : 54 sélections réparties en 12 groupes. La phase finale aura lieu du 9 juin au 9 juillet 2028 au Royaume-Uni et en Irlande.",
      "q": "Quels pays accueilleront l’Euro 2028 de football ? (l’Angleterre, l’Écosse, le pays de Galles et l’Irlande)",
      "qcm": {
-      "q": "Quelles affirmations sur l’Euro 2028 de football sont exactes ?",
+      "a": "ABC",
+      "e": "Le tirage s’est tenu à Belfast le 6 décembre 2026 (54 équipes, 12 groupes) ; la phase finale aura lieu du 9 juin au 9 juillet 2028 au Royaume-Uni et en Irlande (l’Allemagne a accueilli l’Euro 2024).",
       "o": [
        "Le tirage des qualifications a eu lieu à Belfast le 6 décembre 2026",
        "54 sélections sont réparties en 12 groupes de qualification",
        "La phase finale se jouera au Royaume-Uni et en Irlande",
        "La phase finale se jouera en Allemagne"
       ],
-      "a": "ABC",
-      "e": "Le tirage s’est tenu à Belfast le 6 décembre 2026 (54 équipes, 12 groupes) ; la phase finale aura lieu du 9 juin au 9 juillet 2028 au Royaume-Uni et en Irlande (l’Allemagne a accueilli l’Euro 2024)."
-     }
+      "q": "Quelles affirmations sur l’Euro 2028 de football sont exactes ?"
+     },
+     "t": "Le dimanche 6 décembre 2026, l’International Convention Centre de Belfast (Irlande du Nord) a accueilli le tirage au sort des qualifications de l’Euro 2028 : 54 sélections réparties en 12 groupes. La phase finale aura lieu du 9 juin au 9 juillet 2028 au Royaume-Uni et en Irlande."
     },
     {
      "h": "Notre-Dame de Paris : six nouveaux vitraux",
-     "t": "Le lundi 7 décembre 2026, six nouveaux vitraux contemporains de Notre-Dame de Paris, conçus par l’artiste française Claire Tabouret et réalisés par l’Atelier Simon-Marq de Reims, ont été dévoilés en présence du président Emmanuel Macron, six ans et demi après l’incendie d’avril 2019.",
      "q": "Quelle artiste a conçu les nouveaux vitraux de Notre-Dame de Paris dévoilés le 7 décembre 2026 ? (Claire Tabouret)",
      "qcm": {
-      "q": "Quelle artiste a conçu les six vitraux contemporains de Notre-Dame de Paris dévoilés le 7 décembre 2026 ?",
+      "a": "A",
+      "e": "Les six vitraux, dévoilés le 7 décembre 2026 en présence d’Emmanuel Macron, ont été conçus par Claire Tabouret et réalisés par l’Atelier Simon-Marq.",
       "o": [
        "Claire Tabouret",
        "Sophie Calle",
        "Annette Messager",
        "Niki de Saint Phalle"
       ],
-      "a": "A",
-      "e": "Les six vitraux, dévoilés le 7 décembre 2026 en présence d’Emmanuel Macron, ont été conçus par Claire Tabouret et réalisés par l’Atelier Simon-Marq."
-     }
+      "q": "Quelle artiste a conçu les six vitraux contemporains de Notre-Dame de Paris dévoilés le 7 décembre 2026 ?"
+     },
+     "t": "Le lundi 7 décembre 2026, six nouveaux vitraux contemporains de Notre-Dame de Paris, conçus par l’artiste française Claire Tabouret et réalisés par l’Atelier Simon-Marq de Reims, ont été dévoilés en présence du président Emmanuel Macron, six ans et demi après l’incendie d’avril 2019."
     }
    ]
   },
@@ -2057,173 +2224,6 @@
       "q": "Dans quelle ville le traité de sécurité entre l’Australie et les Îles Salomon a-t-il été signé le 25 novembre 2026 ?"
      },
      "t": "Le mercredi 25 novembre 2026 à Canberra, le Premier ministre australien Anthony Albanese et le Premier ministre des Îles Salomon Matthew Wale ont signé le traité Australie – Îles Salomon, qui fait de l’Australie le principal partenaire de sécurité de l’archipel et exclut toute base militaire ou de sécurité étrangère sur son territoire. Les Salomon avaient signé un accord de sécurité avec la Chine en 2022."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "label": "25 novembre 2026",
-   "title": "Semaine du numérique, parade du 11-Décembre et CAN rendue au Sénégal",
-   "items": [
-    {
-     "h": "21e Semaine du numérique",
-     "q": "Quel est le thème de la 21e Semaine du numérique (24-27 novembre 2026) ? (« Souveraineté technologique : accélérer la transformation digitale sécurisée et inclusive »)",
-     "qcm": {
-      "a": "B",
-      "e": "La cérémonie d’ouverture a été présidée par le Premier ministre Rimtalba Jean Emmanuel Ouédraogo ; le ministre malien y parlait au nom de l’AES et Moov Africa est sponsor officiel.",
-      "o": [
-       "Le président du Faso, le capitaine Ibrahim Traoré",
-       "Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo",
-       "Le ministre malien Alhamdou Ag Ilyène",
-       "Le directeur général de Moov Africa, Mohamed Karim"
-      ],
-      "q": "Qui a présidé, le 24 novembre 2026 au SIAO, l’ouverture de la 21e Semaine du numérique au Burkina Faso ?"
-     },
-     "t": "Le mardi 24 novembre 2026, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a ouvert au SIAO, à Ouagadougou, la 21e Semaine du numérique, qui se tient du 24 au 27 novembre 2026 sur le thème « Souveraineté technologique : accélérer la transformation digitale sécurisée et inclusive ». Le ministre malien de l’Économie numérique, Alhamdou Ag Ilyène, y a pris la parole au nom des pays de l’AES."
-    },
-    {
-     "h": "11-Décembre : une giga-parade à Ouaga 2000",
-     "q": "Sur quelle avenue de Ouagadougou se tiendra la parade du 11 décembre 2026 ? (avenue Pascal-Zagré, à Ouaga 2000)",
-     "qcm": {
-      "a": "D",
-      "e": "Le CNO est présidé par le général de brigade Théophile Nikiéma ; le colonel Daba Naon en est le vice-président.",
-      "o": [
-       "Le colonel Daba Naon",
-       "Le capitaine Ibrahim Traoré",
-       "Le Premier ministre Rimtalba Jean Emmanuel Ouédraogo",
-       "Le général de brigade Théophile Nikiéma"
-      ],
-      "q": "Qui préside le Comité national d’organisation (CNO) du 11-Décembre 2026 ?"
-     },
-     "t": "Le lundi 23 novembre 2026, le Comité national d’organisation (CNO), présidé par le général de brigade Théophile Nikiéma, a présenté le programme du 11-Décembre 2026, de retour après cinq ans de suspension : une grande parade militaire et paramilitaire aura lieu le 11 décembre sur l’avenue Pascal-Zagré, à Ouaga 2000, avec des défilés dans les chefs-lieux de région et un nouveau logotype."
-    },
-    {
-     "h": "Identifiant unique : l’enrôlement lancé à l’Éducation de base",
-     "q": "Jusqu’où l’identifiant unique doit-il suivre l’élève à partir du CP1 ? (jusqu’à l’université)",
-     "qcm": {
-      "a": "AC",
-      "e": "L’identifiant accompagne l’élève du CP1 à l’université et alimente le fichier national des élèves ; son lancement au MEBAPLN a eu lieu le 23 novembre 2026.",
-      "o": [
-       "Il suit l’élève du CP1 jusqu’à l’université",
-       "Il est réservé aux élèves du secondaire",
-       "Il doit alimenter le fichier national des élèves",
-       "Il a été lancé au MEBAPLN le 11 décembre 2026"
-      ],
-      "q": "Concernant l’identifiant unique électronique de l’élève au Burkina, quelles affirmations sont exactes ?"
-     },
-     "t": "Le lundi 23 novembre 2026 à Ouagadougou, le ministre de l’Enseignement de base, de l’Alphabétisation et de la Promotion des langues nationales, Jacques Sosthène Dingara, a lancé dans son département l’enrôlement à l’identifiant unique électronique, lancé officiellement douze jours plus tôt par le chef de l’État. Cet identifiant doit suivre l’élève du CP1 jusqu’à l’université et alimenter le fichier national des élèves."
-    },
-    {
-     "h": "Clôture du 15e Symposium de Laongo",
-     "q": "Sur quel matériau travaillent les artistes du Symposium international de Laongo ? (le granite)",
-     "qcm": {
-      "a": "A",
-      "e": "Laongo accueille le Symposium international de sculpture sur granite ; le bronze est plutôt associé aux bronziers de Ouagadougou.",
-      "o": [
-       "granite",
-       "bronze",
-       "bois",
-       "terre cuite"
-      ],
-      "q": "Le Symposium international de Laongo, dont la 15e édition s’est achevée le 23 novembre 2026, est consacré à la sculpture sur…"
-     },
-     "t": "Le lundi 23 novembre 2026, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a présidé à Laongo (région de l’Oubri) la clôture du 15e Symposium international de sculpture sur granite, après trois semaines de création ayant produit une vingtaine d’œuvres par des artistes de plusieurs nationalités."
-    },
-    {
-     "h": "Tranche commune Entente 2026 à Niamey",
-     "q": "Quelle ville accueille la 31e Tranche commune Entente en novembre 2026 ? (Niamey)",
-     "qcm": {
-      "a": "C",
-      "e": "Le Conseil de l’Entente regroupe le Bénin, le Burkina Faso, la Côte d’Ivoire, le Niger et le Togo ; le Mali n’en est pas membre.",
-      "o": [
-       "Bénin",
-       "Togo",
-       "Mali",
-       "Côte d’Ivoire"
-      ],
-      "q": "Lequel de ces pays ne participe PAS à la Tranche commune Entente 2026, qui réunit les loteries du Conseil de l’Entente ?"
-     },
-     "t": "La 31e édition de la Tranche commune Entente, grand tirage régional des loteries nationales du Bénin, du Burkina Faso, de la Côte d’Ivoire, du Niger et du Togo, se déroule du 23 au 27 novembre 2026 à Niamey (Niger), avec un grand tirage prévu le 27 novembre 2026."
-    },
-    {
-     "h": "Mondial U17 : le Mali bat la Belgique",
-     "q": "Quel pays africain a été le premier qualifié pour les seizièmes de finale du Mondial U17 Qatar 2026 ? (le Mali)",
-     "qcm": {
-      "a": "D",
-      "e": "Les U17 du Mali sont les Aiglonnets ; les Étalons sont burkinabè, les Mena nigériens et les Lionceaux de l’Atlas marocains.",
-      "o": [
-       "Les Étalons cadets",
-       "Les Lionceaux de l’Atlas",
-       "Les Mena cadets",
-       "Les Aiglonnets"
-      ],
-      "q": "Quel est le surnom de l’équipe nationale U17 du Mali, victorieuse de la Belgique (2-1) le 23 novembre 2026 ?"
-     },
-     "t": "Le lundi 23 novembre 2026 à Doha (Qatar), les Aiglonnets du Mali ont battu la Belgique 2-1 (buts de Djigui Koita et Yaya Niang) lors de la 2e journée de la Coupe du monde U17 ; après leur victoire 3-0 contre la Nouvelle-Zélande, ils sont le premier pays africain qualifié pour les seizièmes de finale."
-    },
-    {
-     "h": "CAN 2025 : le TAS rend le titre au Sénégal",
-     "q": "Quelle juridiction a rendu au Sénégal le titre de la CAN 2025 le 24 novembre 2026 ? (le Tribunal arbitral du sport, TAS)",
-     "qcm": {
-      "a": "B",
-      "e": "Le TAS a annulé la décision de la CAF et rendu le titre au Sénégal, vainqueur 1-0 a.p. du Maroc en finale à Rabat.",
-      "o": [
-       "Maroc",
-       "Sénégal",
-       "Côte d’Ivoire",
-       "Nigeria"
-      ],
-      "q": "Le 24 novembre 2026, le Tribunal arbitral du sport a restitué le titre de la CAN 2025 à quel pays ?"
-     },
-     "t": "Le mardi 24 novembre 2026, le Tribunal arbitral du sport (TAS) a annulé la décision de la CAF qui, en mars 2026, avait déclaré le Sénégal forfait et attribué au Maroc le titre de la CAN 2025 ; le Sénégal, vainqueur de la finale 1-0 après prolongation le 18 janvier 2026 à Rabat, redevient champion d’Afrique."
-    },
-    {
-     "h": "Le Ghana champion du monde de football pour amputés",
-     "q": "Quel pays a remporté la Coupe du monde de football pour amputés 2026 ? (le Ghana, 1-0 contre le Maroc)",
-     "qcm": {
-      "a": "A",
-      "e": "La Coupe du monde WAFF 2026 s’est jouée au Mexique ; le Ghana y a battu le Maroc 1-0 en finale.",
-      "o": [
-       "Mexique",
-       "Maroc",
-       "Ghana",
-       "Turquie"
-      ],
-      "q": "Dans quel pays s’est disputée la Coupe du monde de football pour amputés 2026, remportée par le Ghana le 22 novembre ?"
-     },
-     "t": "Le dimanche 22 novembre 2026 au Mexique, les Black Challenge du Ghana ont remporté la Coupe du monde de football pour amputés de la WAFF en battant le Maroc 1-0 en finale, décrochant leur premier titre mondial."
-    },
-    {
-     "h": "RDC : nouvelle suspension des exportations de cobalt",
-     "q": "À partir de quelle date la RDC suspend-elle ses exportations de cobalt ? (le 30 novembre 2026)",
-     "qcm": {
-      "a": "C",
-      "e": "L’ARECOMS a suspendu les exportations de cobalt pour soutenir les cours, en baisse depuis l’été 2026.",
-      "o": [
-       "Le coltan",
-       "L’or",
-       "Le cobalt",
-       "Le diamant"
-      ],
-      "q": "Quel minerai la RDC a-t-elle décidé, le 23 novembre 2026, de ne plus exporter à partir du 30 novembre ?"
-     },
-     "t": "Le lundi 23 novembre 2026, l’Autorité de régulation et de contrôle des marchés des substances minérales stratégiques (ARECOMS) de la RDC a annoncé la suspension, à partir du 30 novembre 2026 et jusqu’à nouvel ordre, des exportations de cobalt, en raison d’un excédent d’offre mondial qui a fait chuter les prix d’environ 30 % en moins d’un an."
-    },
-    {
-     "h": "Mauritanie : la mine d’or de Ghabou inaugurée",
-     "q": "Quel président a inauguré la mine d’or de Ghabou le 23 novembre 2026 ? (Mohamed Ould Cheikh El Ghazouani, Mauritanie)",
-     "qcm": {
-      "a": "BD",
-      "e": "Ghabou est en Mauritanie ; le projet, développé par la société chinoise Shunda Mining (230 millions de dollars), a été inauguré par le président Ghazouani.",
-      "o": [
-       "Il se trouve au Sénégal",
-       "Il a été inauguré par Mohamed Ould Cheikh El Ghazouani",
-       "Il est développé par une société canadienne",
-       "Son investissement initial est de 230 millions de dollars"
-      ],
-      "q": "À propos du projet aurifère de Ghabou inauguré le 23 novembre 2026, quelles affirmations sont exactes ?"
-     },
-     "t": "Le lundi 23 novembre 2026, le président mauritanien Mohamed Ould Cheikh El Ghazouani a inauguré le projet aurifère de Ghabou, développé par la société chinoise Shunda Mining pour un investissement initial de 230 millions de dollars."
     }
    ]
   }
