@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "days": [
+  {
+   "date": "2026-12-12",
+   "label": "samedi 12 décembre 2026",
+   "title": "Grande parade du 66e anniversaire, Forum Mali Kura et 30 ans de la Constitution sud-africaine",
+   "items": [
+    {
+     "h": "11-Décembre : la parade sur l’avenue Pascal-Zagré",
+     "t": "Le vendredi 11 décembre 2026, le capitaine Ibrahim Traoré a présidé à Ouagadougou la grande parade militaire et civile du 66e anniversaire de l’indépendance, sur l’avenue Pascal-Zagré (quartier Ouaga 2000), avec environ 15 000 participants. Les célébrations du 11-Décembre reprenaient après cinq années d’interruption, sur le thème « Révolution progressiste populaire au Burkina Faso : une consécration des résistances à la domination coloniale et à l’impérialisme ».",
+     "q": "Sur quelle avenue de Ouagadougou s’est tenue la parade du 11 décembre 2026 ? (l’avenue Pascal-Zagré, à Ouaga 2000)",
+     "qcm": {
+      "q": "Où s’est déroulée la grande parade du 66e anniversaire de l’indépendance du Burkina Faso, le 11 décembre 2026 ?",
+      "o": [
+       "Au Stade du 4-Août",
+       "Sur l’avenue Pascal-Zagré, à Ouaga 2000",
+       "Sur la place de la Nation de Bobo-Dioulasso",
+       "À Banfora"
+      ],
+      "a": "B",
+      "e": "La parade, présidée par le capitaine Ibrahim Traoré, s’est tenue sur l’avenue Pascal-Zagré, dans le quartier Ouaga 2000 de Ouagadougou."
+     }
+    },
+    {
+     "h": "11-Décembre : trois chefs d’État étrangers à la tribune",
+     "t": "Le vendredi 11 décembre 2026, trois présidents étrangers ont assisté à la parade du 66e anniversaire de l’indépendance à Ouagadougou aux côtés du capitaine Ibrahim Traoré : John Dramani Mahama (Ghana), Duma Gideon Boko (Botswana) et Romuald Wadagni (Bénin).",
+     "q": "Quels chefs d’État étrangers ont assisté à la parade du 11 décembre 2026 à Ouagadougou ? (John Dramani Mahama du Ghana, Duma Gideon Boko du Botswana et Romuald Wadagni du Bénin)",
+     "qcm": {
+      "q": "Quels chefs d’État étrangers ont assisté à la parade du 11 décembre 2026 à Ouagadougou ?",
+      "o": [
+       "John Dramani Mahama (Ghana)",
+       "Alassane Ouattara (Côte d’Ivoire)",
+       "Romuald Wadagni (Bénin)",
+       "Duma Gideon Boko (Botswana)"
+      ],
+      "a": "ACD",
+      "e": "Les présidents du Ghana (John Dramani Mahama), du Bénin (Romuald Wadagni) et du Botswana (Duma Gideon Boko) étaient présents ; Alassane Ouattara n’y était pas."
+     }
+    },
+    {
+     "h": "Parade : des blindés fabriqués au Burkina",
+     "t": "Lors de la parade du vendredi 11 décembre 2026 à Ouagadougou, l’armée burkinabè a présenté des véhicules blindés conçus et fabriqués au Burkina Faso, dont les modèles « Rhino » et « Nanga », ainsi que des systèmes de défense antiaérienne, des pièces d’artillerie et un survol d’aéronefs de l’armée de l’Air.",
+     "q": "Citez deux blindés de fabrication burkinabè présentés lors de la parade du 11 décembre 2026. (« Rhino » et « Nanga »)",
+     "qcm": {
+      "q": "Parmi ces noms, lesquels désignent des blindés de fabrication burkinabè présentés lors de la parade du 11 décembre 2026 ?",
+      "o": [
+       "Leclerc",
+       "Rhino",
+       "Abrams",
+       "Nanga"
+      ],
+      "a": "BD",
+      "e": "Les blindés « Rhino » et « Nanga » sont des réalisations burkinabè ; le Leclerc est un char français et l’Abrams un char américain."
+     }
+    },
+    {
+     "h": "Mali : ouverture du Forum Mali Kura à Bamako",
+     "t": "Le vendredi 11 décembre 2026, la première édition du Forum Mali Kura s’est ouverte au Centre international de conférences de Bamako (11 et 12 décembre) : plus de 200 projets y sont présentés à des investisseurs, devant près de 1 000 participants, avec sept pays invités dont le Burkina Faso et le Niger.",
+     "q": "Combien de projets environ sont proposés aux investisseurs lors du premier Forum Mali Kura, ouvert le 11 décembre 2026 à Bamako ? (plus de 200)",
+     "qcm": {
+      "q": "Le premier Forum Mali Kura, ouvert le 11 décembre 2026 à Bamako, présente aux investisseurs :",
+      "o": [
+       "Une cinquantaine de projets",
+       "Une centaine de projets",
+       "Plus de 200 projets",
+       "Plus de 1 000 projets"
+      ],
+      "a": "C",
+      "e": "Plus de 200 projets, instruits par l’Agence pour la promotion des investissements du Mali, cherchent des investisseurs ; près de 1 000 personnes participent au forum."
+     }
+    },
+    {
+     "h": "Mali : 696 dossiers pour la 30e session de l’EID",
+     "t": "Selon Studio Tamani du vendredi 11 décembre 2026, la 30e session de l’Espace d’interpellation démocratique (EID), où les citoyens maliens interpellent publiquement le gouvernement sur leurs droits, a enregistré 696 dossiers.",
+     "q": "Combien de dossiers la 30e session de l’Espace d’interpellation démocratique (EID) du Mali a-t-elle enregistrés en décembre 2026 ? (696)",
+     "qcm": {
+      "q": "Au Mali, la 30e session de l’Espace d’interpellation démocratique (EID), en décembre 2026, a enregistré :",
+      "o": [
+       "696 dossiers",
+       "96 dossiers",
+       "1 696 dossiers",
+       "6 960 dossiers"
+      ],
+      "a": "A",
+      "e": "Studio Tamani a rapporté le 11 décembre 2026 que la 30e session de l’EID a enregistré 696 dossiers."
+     }
+    },
+    {
+     "h": "Angola : Manuel Homem candidat du MPLA pour 2027",
+     "t": "Le jeudi 10 décembre 2026, lors de son congrès, le MPLA, parti au pouvoir en Angola, a désigné le ministre de l’Intérieur Manuel Homem comme candidat à l’élection présidentielle prévue au plus tard en août 2027. Il doit succéder à João Lourenço, au pouvoir depuis 2017, qui a atteint la limite de deux mandats.",
+     "q": "Qui le MPLA a-t-il désigné, le 10 décembre 2026, comme candidat à la présidentielle angolaise de 2027 ? (Manuel Homem, ministre de l’Intérieur)",
+     "qcm": {
+      "q": "Le 10 décembre 2026, le MPLA (Angola) a désigné comme candidat à la présidentielle de 2027 :",
+      "o": [
+       "João Lourenço",
+       "José Eduardo dos Santos",
+       "Adalberto Costa Júnior",
+       "Manuel Homem"
+      ],
+      "a": "D",
+      "e": "Le ministre de l’Intérieur Manuel Homem a été choisi pour succéder à João Lourenço, qui ne peut pas briguer un troisième mandat."
+     }
+    },
+    {
+     "h": "Afrique du Sud : 30 ans de la Constitution",
+     "t": "Le jeudi 10 décembre 2026, le président Cyril Ramaphosa a présidé à Constitution Hill (Johannesburg) la commémoration du 30e anniversaire de la signature de la Constitution sud-africaine, promulguée par Nelson Mandela à Sharpeville le 10 décembre 1996, jour de la Journée internationale des droits de l’homme.",
+     "q": "Dans quelle ville Nelson Mandela a-t-il signé la Constitution sud-africaine le 10 décembre 1996 ? (Sharpeville)",
+     "qcm": {
+      "q": "La Constitution sud-africaine, dont le 30e anniversaire a été célébré le 10 décembre 2026, a été signée par Nelson Mandela le 10 décembre 1996 à :",
+      "o": [
+       "Soweto",
+       "Sharpeville",
+       "Pretoria",
+       "Le Cap"
+      ],
+      "a": "B",
+      "e": "Nelson Mandela a signé la Constitution à Sharpeville, en mémoire des 69 personnes tuées lors du massacre du 21 mars 1960."
+     }
+    },
+    {
+     "h": "UNICEF : 80 ans au service des enfants",
+     "t": "Le vendredi 11 décembre 2026, l’UNICEF (Fonds des Nations unies pour l’enfance) a eu 80 ans : il a été créé le 11 décembre 1946 par l’Assemblée générale des Nations unies. Sa campagne d’anniversaire s’intitule « Choisissons un avenir meilleur pour les enfants ».",
+     "q": "En quelle année l’UNICEF a-t-il été créé ? (1946, le 11 décembre, par l’Assemblée générale de l’ONU)",
+     "qcm": {
+      "q": "L’UNICEF, qui a fêté ses 80 ans le 11 décembre 2026, a été créé en :",
+      "o": [
+       "1945",
+       "1948",
+       "1946",
+       "1959"
+      ],
+      "a": "C",
+      "e": "L’UNICEF a été créé le 11 décembre 1946 par l’Assemblée générale des Nations unies."
+     }
+    },
+    {
+     "h": "Abou Dhabi : le musée Guggenheim ouvre ses portes",
+     "t": "Le vendredi 11 décembre 2026, le Guggenheim Abou Dhabi, conçu par l’architecte Frank Gehry, a ouvert au public sur l’île de Saadiyat (Émirats arabes unis), avec 30 galeries ; il avait été inauguré le 8 décembre par le prince héritier d’Abou Dhabi, cheikh Khaled ben Mohammed.",
+     "q": "Quel architecte a conçu le musée Guggenheim Abou Dhabi, ouvert au public le 11 décembre 2026 ? (Frank Gehry)",
+     "qcm": {
+      "q": "Quel architecte a conçu le Guggenheim Abou Dhabi, ouvert au public le 11 décembre 2026 sur l’île de Saadiyat ?",
+      "o": [
+       "Frank Gehry",
+       "Zaha Hadid",
+       "Jean Nouvel",
+       "Norman Foster"
+      ],
+      "a": "A",
+      "e": "Le Guggenheim Abou Dhabi est l’œuvre de Frank Gehry, déjà auteur du Guggenheim de Bilbao (Espagne)."
+     }
+    },
+    {
+     "h": "G20 : 21e sommet à Miami les 14 et 15 décembre",
+     "t": "Les chefs d’État et de gouvernement du G20 se réunissent les 14 et 15 décembre 2026 au Trump National Doral, à Doral près de Miami (Floride, États-Unis), pour le 21e sommet du groupe, présidé par Donald Trump ; l’Afrique du Sud, qui avait accueilli le sommet de 2025 à Johannesburg, n’a pas été invitée.",
+     "q": "Dans quelle ville des États-Unis se tient le sommet du G20 des 14 et 15 décembre 2026 ? (Miami, à Doral en Floride)",
+     "qcm": {
+      "q": "Le 21e sommet du G20, prévu les 14 et 15 décembre 2026, se tient :",
+      "o": [
+       "À New York",
+       "À Washington",
+       "À Johannesburg",
+       "À Miami (Doral, Floride)"
+      ],
+      "a": "D",
+      "e": "Le sommet a lieu au Trump National Doral, près de Miami ; Johannesburg avait accueilli le sommet précédent, en 2025."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "label": "vendredi 11 décembre 2026",
@@ -8,163 +175,163 @@
    "items": [
     {
      "h": "11-Décembre : une parade d’environ 15 000 hommes",
-     "t": "Dans son message à la Nation du jeudi 10 décembre 2026, à la veille du 66e anniversaire de l’indépendance, le capitaine Ibrahim Traoré a annoncé qu’environ 15 000 hommes prendraient part à la parade militaire et paramilitaire du vendredi 11 décembre 2026 à Ouagadougou. C’est la première grande célébration du 11-Décembre depuis celle de 2020 à Banfora (60e anniversaire).",
      "q": "Combien d’hommes environ ont été annoncés pour la parade du 11 décembre 2026 à Ouagadougou ? (environ 15 000)",
      "qcm": {
-      "q": "Selon le message à la Nation du 10 décembre 2026, combien d’hommes environ participent à la parade du 11-Décembre à Ouagadougou ?",
+      "a": "C",
+      "e": "Le capitaine Ibrahim Traoré a annoncé une parade mobilisant environ 15 000 hommes, dont près de 12 000 à pied.",
       "o": [
        "5 000",
        "10 000",
        "15 000",
        "25 000"
       ],
-      "a": "C",
-      "e": "Le capitaine Ibrahim Traoré a annoncé une parade mobilisant environ 15 000 hommes, dont près de 12 000 à pied."
-     }
+      "q": "Selon le message à la Nation du 10 décembre 2026, combien d’hommes environ participent à la parade du 11-Décembre à Ouagadougou ?"
+     },
+     "t": "Dans son message à la Nation du jeudi 10 décembre 2026, à la veille du 66e anniversaire de l’indépendance, le capitaine Ibrahim Traoré a annoncé qu’environ 15 000 hommes prendraient part à la parade militaire et paramilitaire du vendredi 11 décembre 2026 à Ouagadougou. C’est la première grande célébration du 11-Décembre depuis celle de 2020 à Banfora (60e anniversaire)."
     },
     {
      "h": "11-Décembre : John Dramani Mahama à Ouagadougou",
-     "t": "Le jeudi 10 décembre 2026, le président ghanéen John Dramani Mahama est arrivé à Ouagadougou, accueilli à l’aéroport par le capitaine Ibrahim Traoré, pour les festivités du 66e anniversaire de l’indépendance ; les présidents Duma Gideon Boko (Botswana) et Romuald Wadagni (Bénin) étaient également attendus.",
      "q": "Quel président ghanéen est arrivé à Ouagadougou le 10 décembre 2026 pour le 11-Décembre ? (John Dramani Mahama)",
      "qcm": {
-      "q": "Parmi ces chefs d’État, lesquels étaient annoncés à Ouagadougou pour le 66e anniversaire de l’indépendance du Burkina Faso ?",
+      "a": "AC",
+      "e": "Les présidents du Ghana (John Dramani Mahama), du Botswana (Duma Gideon Boko) et du Bénin (Romuald Wadagni) étaient attendus à Ouagadougou.",
       "o": [
        "John Dramani Mahama (Ghana)",
        "Bola Tinubu (Nigeria)",
        "Romuald Wadagni (Bénin)",
        "Alassane Ouattara (Côte d’Ivoire)"
       ],
-      "a": "AC",
-      "e": "Les présidents du Ghana (John Dramani Mahama), du Botswana (Duma Gideon Boko) et du Bénin (Romuald Wadagni) étaient attendus à Ouagadougou."
-     }
+      "q": "Parmi ces chefs d’État, lesquels étaient annoncés à Ouagadougou pour le 66e anniversaire de l’indépendance du Burkina Faso ?"
+     },
+     "t": "Le jeudi 10 décembre 2026, le président ghanéen John Dramani Mahama est arrivé à Ouagadougou, accueilli à l’aéroport par le capitaine Ibrahim Traoré, pour les festivités du 66e anniversaire de l’indépendance ; les présidents Duma Gideon Boko (Botswana) et Romuald Wadagni (Bénin) étaient également attendus."
     },
     {
      "h": "Justice : trois plateformes numériques lancées",
-     "t": "Le mercredi 9 décembre 2026 à Ouagadougou, le ministre de la Justice, Edasso Rodrigue Bayala, a lancé trois plateformes numériques consacrées aux ventes aux enchères des biens saisis et au suivi des procédures judiciaires.",
      "q": "Combien de plateformes numériques le ministère de la Justice a-t-il lancées le 9 décembre 2026 ? (trois)",
      "qcm": {
-      "q": "Quel ministre a lancé, le 9 décembre 2026, les plateformes numériques de ventes aux enchères des biens saisis et de suivi des procédures judiciaires ?",
+      "a": "A",
+      "e": "Edasso Rodrigue Bayala est le ministre de la Justice ; Rimtalba Jean Emmanuel Ouédraogo est Premier ministre et Aboubakar Nacanabo ministre de l’Économie.",
       "o": [
        "Edasso Rodrigue Bayala",
        "Rimtalba Jean Emmanuel Ouédraogo",
        "Pingdwendé Gilbert Ouédraogo",
        "Aboubakar Nacanabo"
       ],
-      "a": "A",
-      "e": "Edasso Rodrigue Bayala est le ministre de la Justice ; Rimtalba Jean Emmanuel Ouédraogo est Premier ministre et Aboubakar Nacanabo ministre de l’Économie."
-     }
+      "q": "Quel ministre a lancé, le 9 décembre 2026, les plateformes numériques de ventes aux enchères des biens saisis et de suivi des procédures judiciaires ?"
+     },
+     "t": "Le mercredi 9 décembre 2026 à Ouagadougou, le ministre de la Justice, Edasso Rodrigue Bayala, a lancé trois plateformes numériques consacrées aux ventes aux enchères des biens saisis et au suivi des procédures judiciaires."
     },
     {
      "h": "Mali : le Bôgôlan au patrimoine immatériel de l’UNESCO",
-     "t": "Le mercredi 2 décembre 2026, lors de la 21e session du Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel tenue à Xiamen (Chine), l’UNESCO a inscrit les « Pratiques et expressions culturelles liées au Bôgôlan, teinture traditionnelle au Mali » sur la Liste représentative ; le Conseil des ministres malien du 9 décembre 2026 a salué cette inscription.",
      "q": "Dans quelle ville chinoise le Bôgôlan malien a-t-il été inscrit au patrimoine immatériel de l’UNESCO ? (Xiamen)",
      "qcm": {
-      "q": "Sur quelle liste de l’UNESCO le Bôgôlan malien a-t-il été inscrit le 2 décembre 2026 ?",
+      "a": "D",
+      "e": "Le Bôgôlan, tissu teint à la boue, a été inscrit sur la Liste représentative du patrimoine culturel immatériel de l’humanité.",
       "o": [
        "Liste du patrimoine mondial",
        "Liste du patrimoine culturel immatériel nécessitant une sauvegarde urgente",
        "Registre de la Mémoire du monde",
        "Liste représentative du patrimoine culturel immatériel de l’humanité"
       ],
-      "a": "D",
-      "e": "Le Bôgôlan, tissu teint à la boue, a été inscrit sur la Liste représentative du patrimoine culturel immatériel de l’humanité."
-     }
+      "q": "Sur quelle liste de l’UNESCO le Bôgôlan malien a-t-il été inscrit le 2 décembre 2026 ?"
+     },
+     "t": "Le mercredi 2 décembre 2026, lors de la 21e session du Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel tenue à Xiamen (Chine), l’UNESCO a inscrit les « Pratiques et expressions culturelles liées au Bôgôlan, teinture traditionnelle au Mali » sur la Liste représentative ; le Conseil des ministres malien du 9 décembre 2026 a salué cette inscription."
     },
     {
      "h": "Mali : un nouveau représentant permanent à l’ONU",
-     "t": "Le Conseil des ministres malien du mercredi 9 décembre 2026, présidé par le général d’armée Assimi Goïta au palais de Koulouba, a nommé Mohamed Traoré ambassadeur, représentant permanent du Mali auprès de l’Organisation des Nations unies à New York.",
      "q": "Qui a été nommé représentant permanent du Mali auprès de l’ONU le 9 décembre 2026 ? (Mohamed Traoré)",
      "qcm": {
-      "q": "Dans quelle ville siège la mission auprès de laquelle Mohamed Traoré a été nommé représentant permanent du Mali le 9 décembre 2026 ?",
+      "a": "B",
+      "e": "Il représente le Mali auprès de l’ONU, dont le siège est à New York.",
       "o": [
        "Genève",
        "New York",
        "Addis-Abeba",
        "Bruxelles"
       ],
-      "a": "B",
-      "e": "Il représente le Mali auprès de l’ONU, dont le siège est à New York."
-     }
+      "q": "Dans quelle ville siège la mission auprès de laquelle Mohamed Traoré a été nommé représentant permanent du Mali le 9 décembre 2026 ?"
+     },
+     "t": "Le Conseil des ministres malien du mercredi 9 décembre 2026, présidé par le général d’armée Assimi Goïta au palais de Koulouba, a nommé Mohamed Traoré ambassadeur, représentant permanent du Mali auprès de l’Organisation des Nations unies à New York."
     },
     {
      "h": "Niger : l’usine d’or de Dargol inaugurée",
-     "t": "Le jeudi 10 décembre 2026, l’usine d’or de Dargol, dans la région de Tillabéri, fruit de la coopération nigéro-turque, a été inaugurée en présence du ministre turc de l’Énergie et des Ressources naturelles, Alparslan Bayraktar ; elle emploie 450 personnes, dont 90 % de Nigériens.",
      "q": "Dans quelle région du Niger se trouve l’usine d’or de Dargol inaugurée le 10 décembre 2026 ? (Tillabéri)",
      "qcm": {
-      "q": "Avec quel pays le Niger a-t-il réalisé l’usine d’or de Dargol, inaugurée le 10 décembre 2026 ?",
+      "a": "C",
+      "e": "L’usine de Dargol est un projet de coopération nigéro-turque, inauguré en présence du ministre turc Alparslan Bayraktar.",
       "o": [
        "Chine",
        "Russie",
        "Turquie",
        "Canada"
       ],
-      "a": "C",
-      "e": "L’usine de Dargol est un projet de coopération nigéro-turque, inauguré en présence du ministre turc Alparslan Bayraktar."
-     }
+      "q": "Avec quel pays le Niger a-t-il réalisé l’usine d’or de Dargol, inaugurée le 10 décembre 2026 ?"
+     },
+     "t": "Le jeudi 10 décembre 2026, l’usine d’or de Dargol, dans la région de Tillabéri, fruit de la coopération nigéro-turque, a été inaugurée en présence du ministre turc de l’Énergie et des Ressources naturelles, Alparslan Bayraktar ; elle emploie 450 personnes, dont 90 % de Nigériens."
     },
     {
      "h": "Israël : Gadi Eisenkot Premier ministre",
-     "t": "Le jeudi 10 décembre 2026, la Knesset a accordé sa confiance, par 58 voix contre 50 (12 abstentions), au 38e gouvernement d’Israël dirigé par Gadi Eisenkot, chef du parti Yashar et ancien chef d’état-major de l’armée (2015-2019), qui succède à Benjamin Netanyahu au poste de Premier ministre.",
      "q": "Qui a succédé à Benjamin Netanyahu comme Premier ministre d’Israël le 10 décembre 2026 ? (Gadi Eisenkot)",
      "qcm": {
-      "q": "Comment s’appelle le Parlement israélien qui a investi le gouvernement de Gadi Eisenkot le 10 décembre 2026 ?",
+      "a": "A",
+      "e": "La Knesset, Parlement monocaméral de 120 sièges, a voté la confiance par 58 voix contre 50.",
       "o": [
        "La Knesset",
        "La Douma",
        "Le Majlis",
        "Le Sejm"
       ],
-      "a": "A",
-      "e": "La Knesset, Parlement monocaméral de 120 sièges, a voté la confiance par 58 voix contre 50."
-     }
+      "q": "Comment s’appelle le Parlement israélien qui a investi le gouvernement de Gadi Eisenkot le 10 décembre 2026 ?"
+     },
+     "t": "Le jeudi 10 décembre 2026, la Knesset a accordé sa confiance, par 58 voix contre 50 (12 abstentions), au 38e gouvernement d’Israël dirigé par Gadi Eisenkot, chef du parti Yashar et ancien chef d’état-major de l’armée (2015-2019), qui succède à Benjamin Netanyahu au poste de Premier ministre."
     },
     {
      "h": "Climat : novembre 2026, premier mois à +2 °C",
-     "t": "Selon le service européen Copernicus sur le changement climatique, dans son bulletin publié le 10 décembre 2026, novembre 2026 est le premier mois jamais enregistré à dépasser de plus de 2 °C (+2,05 °C) la moyenne préindustrielle 1850-1900.",
      "q": "De combien novembre 2026 a-t-il dépassé la moyenne préindustrielle selon Copernicus ? (+2,05 °C)",
      "qcm": {
-      "q": "Selon Copernicus, novembre 2026 est le premier mois à avoir dépassé quel seuil de réchauffement par rapport à l’ère préindustrielle ?",
+      "a": "D",
+      "e": "Novembre 2026 a atteint +2,05 °C au-dessus de la moyenne 1850-1900, une première depuis le début des relevés.",
       "o": [
        "1 °C",
        "1,5 °C",
        "3 °C",
        "2 °C"
       ],
-      "a": "D",
-      "e": "Novembre 2026 a atteint +2,05 °C au-dessus de la moyenne 1850-1900, une première depuis le début des relevés."
-     }
+      "q": "Selon Copernicus, novembre 2026 est le premier mois à avoir dépassé quel seuil de réchauffement par rapport à l’ère préindustrielle ?"
+     },
+     "t": "Selon le service européen Copernicus sur le changement climatique, dans son bulletin publié le 10 décembre 2026, novembre 2026 est le premier mois jamais enregistré à dépasser de plus de 2 °C (+2,05 °C) la moyenne préindustrielle 1850-1900."
     },
     {
      "h": "Maurice : 5,9 milliards de dollars au sommet États-Unis–Afrique",
-     "t": "Le 18e Sommet d’affaires États-Unis–Afrique (U.S.-Africa Business Summit), coorganisé par le gouvernement mauricien et le Corporate Council on Africa, s’est tenu du 6 au 9 décembre 2026 à Maurice et a généré 5,9 milliards de dollars d’accords et d’engagements ; la prochaine édition aura lieu à Abidjan en octobre 2027.",
      "q": "Quel pays a accueilli le 18e Sommet d’affaires États-Unis–Afrique en décembre 2026 ? (Maurice)",
      "qcm": {
-      "q": "Quel montant d’accords et d’engagements a été annoncé à l’issue du 18e Sommet d’affaires États-Unis–Afrique de Maurice ?",
+      "a": "B",
+      "e": "Le sommet de Maurice (6-9 décembre 2026) a généré 5,9 milliards de dollars, contre plus de 4 milliards à l’édition précédente.",
       "o": [
        "1,5 milliard de dollars",
        "5,9 milliards de dollars",
        "12 milliards de dollars",
        "59 milliards de dollars"
       ],
-      "a": "B",
-      "e": "Le sommet de Maurice (6-9 décembre 2026) a généré 5,9 milliards de dollars, contre plus de 4 milliards à l’édition précédente."
-     }
+      "q": "Quel montant d’accords et d’engagements a été annoncé à l’issue du 18e Sommet d’affaires États-Unis–Afrique de Maurice ?"
+     },
+     "t": "Le 18e Sommet d’affaires États-Unis–Afrique (U.S.-Africa Business Summit), coorganisé par le gouvernement mauricien et le Corporate Council on Africa, s’est tenu du 6 au 9 décembre 2026 à Maurice et a généré 5,9 milliards de dollars d’accords et d’engagements ; la prochaine édition aura lieu à Abidjan en octobre 2027."
     },
     {
      "h": "CEDEAO : sommet des chefs d’État le 13 décembre à Abuja",
-     "t": "Lors du Conseil des ministres sénégalais du jeudi 10 décembre 2026, le président Bassirou Diomaye Faye a annoncé sa participation au sommet des chefs d’État de la CEDEAO prévu le dimanche 13 décembre 2026 à Abuja (Nigeria).",
      "q": "Dans quelle ville se tient le sommet de la CEDEAO du 13 décembre 2026 ? (Abuja)",
      "qcm": {
-      "q": "Quelles affirmations sont exactes au sujet du sommet de la CEDEAO annoncé pour décembre 2026 ?",
+      "a": "AC",
+      "e": "Le sommet est prévu le 13 décembre 2026 à Abuja ; le Burkina Faso, le Mali et le Niger ont quitté la CEDEAO en janvier 2025.",
       "o": [
        "Il se tient à Abuja",
        "Il se tient à Accra",
        "Il est prévu le 13 décembre 2026",
        "Le Burkina Faso y siège comme État membre"
       ],
-      "a": "AC",
-      "e": "Le sommet est prévu le 13 décembre 2026 à Abuja ; le Burkina Faso, le Mali et le Niger ont quitté la CEDEAO en janvier 2025."
-     }
+      "q": "Quelles affirmations sont exactes au sujet du sommet de la CEDEAO annoncé pour décembre 2026 ?"
+     },
+     "t": "Lors du Conseil des ministres sénégalais du jeudi 10 décembre 2026, le président Bassirou Diomaye Faye a annoncé sa participation au sommet des chefs d’État de la CEDEAO prévu le dimanche 13 décembre 2026 à Abuja (Nigeria)."
     }
    ]
   },
@@ -2089,173 +2256,6 @@
       "q": "À quel parti appartient Pedro Sánchez, président du gouvernement espagnol ?"
      },
      "t": "Ce dimanche 29 novembre 2026, plus de 38,6 millions d’électeurs espagnols sont appelés aux urnes pour des élections générales anticipées, convoquées le 5 octobre par le président du gouvernement, le socialiste Pedro Sánchez. Ses principaux adversaires sont Alberto Núñez Feijóo (Parti populaire) et Santiago Abascal (Vox)."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "label": "samedi 28 novembre 2026",
-   "title": "Relance de Perkoa, convention numérique AES et Déby à la tête de la CEEAC",
-   "items": [
-    {
-     "h": "La mine de zinc de Perkoa relancée",
-     "q": "Quel est le principal minerai exploité à la mine de Perkoa, relancée le 27 novembre 2026 ? (Le zinc)",
-     "qcm": {
-      "a": "B",
-      "e": "Perkoa est une mine polymétallique, principalement de zinc, désormais exploitée par SOPAMIB Perkouan SA.",
-      "o": [
-       "Or",
-       "Zinc",
-       "Manganèse",
-       "Uranium"
-      ],
-      "q": "La mine de Perkoa (Sanguié), relancée le 27 novembre 2026, est principalement une mine de :"
-     },
-     "t": "Le vendredi 27 novembre 2026, la mine polymétallique (principalement zinc) de Perkoa, aussi appelée Perkouan, dans la commune de Réo (province du Sanguié, région du Nando), a officiellement repris ses activités sous l’égide du président du Faso, le capitaine Ibrahim Traoré. Arrêtée depuis les inondations du 16 avril 2022, elle est désormais exploitée par SOPAMIB Perkouan SA, filiale à 100 % de la société d’État SOPAMIB, pour un investissement de 37 milliards de F CFA."
-    },
-    {
-     "h": "AES : convention-cadre sur le numérique et la poste",
-     "q": "Quels pays ont validé le 27 novembre 2026 à Ouagadougou une convention-cadre de coopération dans le numérique et la poste ? (Burkina Faso, Mali et Niger)",
-     "qcm": {
-      "a": "ACD",
-      "e": "La convention concerne les trois pays de la Confédération des États du Sahel : Burkina Faso, Mali et Niger.",
-      "o": [
-       "Burkina Faso",
-       "Sénégal",
-       "Mali",
-       "Niger"
-      ],
-      "q": "Quels pays ont validé, le 27 novembre 2026 à Ouagadougou, le projet de convention-cadre de coopération dans le numérique et la poste de l’AES ?"
-     },
-     "t": "Le vendredi 27 novembre 2026 à Ouagadougou, en marge de la 21e Semaine du numérique, les ministres chargés du numérique et de la poste du Burkina Faso, du Mali et du Niger ont validé le projet de convention-cadre de coopération dans le numérique et la poste au sein de la Confédération AES. Elle vise notamment l’interconnexion des plateformes numériques et postales des trois pays."
-    },
-    {
-     "h": "12e édition des 72h du lait local",
-     "q": "Quelle structure organise les 72 heures du lait local, dont la 12e édition s’est ouverte le 27 novembre 2026 ? (L’UMPLB, Union nationale des mini-laiteries et producteurs de lait du Burkina)",
-     "qcm": {
-      "a": "C",
-      "e": "L’Union nationale des mini-laiteries et producteurs de lait du Burkina (UMPLB) organise l’événement depuis 2015.",
-      "o": [
-       "La CNSS",
-       "La SOPAMIB",
-       "L’UMPLB",
-       "La SONABEL"
-      ],
-      "q": "Les 72 heures du lait local (12e édition ouverte le 27 novembre 2026 à Ouagadougou) sont organisées par :"
-     },
-     "t": "La 12e édition des 72 heures du lait local s’est ouverte le vendredi 27 novembre 2026 à Ouagadougou sur le thème « Autosuffisance laitière au Burkina Faso : quelle place pour les mini-laiteries dans les initiatives publiques ? ». L’événement est organisé depuis 2015 par l’Union nationale des mini-laiteries et producteurs de lait du Burkina (UMPLB)."
-    },
-    {
-     "h": "Kaya : 1er Prix national santé et sécurité au travail",
-     "q": "Quelle institution a décerné le 27 novembre 2026 à Kaya le premier Prix national sécurité et santé au travail ? (La CNSS)",
-     "qcm": {
-      "a": "D",
-      "e": "C’est la Caisse nationale de sécurité sociale (CNSS) qui a récompensé 9 entreprises à Kaya.",
-      "o": [
-       "L’ONEF",
-       "La CARFO",
-       "L’ANPE",
-       "La CNSS"
-      ],
-      "q": "Le 27 novembre 2026 à Kaya, la première édition du Prix national sécurité et santé au travail (SST) a été remise par :"
-     },
-     "t": "Le vendredi 27 novembre 2026 à Kaya, la Caisse nationale de sécurité sociale (CNSS) a récompensé 9 entreprises lors de la première remise de son Prix national sécurité et santé au travail (SST), en clôture de la 16e édition des « 72 heures » de prévention des risques professionnels ouverte le 25 novembre, sur le thème « Qualité de vie et conditions de travail (QVCT) : quelles opportunités pour les entreprises ? »."
-    },
-    {
-     "h": "Guinée-Bissau : élections reportées à 2028",
-     "q": "À quelle date la présidentielle et les législatives de Guinée-Bissau ont-elles été reportées le 26 novembre 2026 ? (Au 26 novembre 2028)",
-     "qcm": {
-      "a": "C",
-      "e": "Le décret annoncé le 26 novembre 2026 prolonge la transition de deux ans et fixe les élections au 26 novembre 2028.",
-      "o": [
-       "6 décembre 2026 (maintenues)",
-       "26 novembre 2027",
-       "26 novembre 2028",
-       "1er janvier 2029"
-      ],
-      "q": "En Guinée-Bissau, la présidentielle et les législatives prévues le 6 décembre 2026 ont été reportées au :"
-     },
-     "t": "Par un décret annoncé le jeudi 26 novembre 2026, les autorités militaires de Guinée-Bissau ont prolongé la transition de deux ans et reporté au 26 novembre 2028 la présidentielle et les législatives initialement prévues le 6 décembre 2026. Les militaires dirigent le pays depuis le coup d’État du 26 novembre 2025 contre Umaro Sissoco Embaló."
-    },
-    {
-     "h": "CEEAC : Mahamat Idriss Déby Itno président en exercice",
-     "q": "Quel chef d’État a pris la présidence en exercice de la CEEAC le 27 novembre 2026 ? (Mahamat Idriss Déby Itno, président du Tchad)",
-     "qcm": {
-      "a": "B",
-      "e": "Le président tchadien Mahamat Idriss Déby Itno a pris la présidence en exercice de la CEEAC le 27 novembre 2026.",
-      "o": [
-       "Félix Tshisekedi",
-       "Mahamat Idriss Déby Itno",
-       "Brice Clotaire Oligui Nguema",
-       "Paul Biya"
-      ],
-      "q": "Qui a pris la présidence en exercice de la CEEAC lors de sa 27e session ordinaire, le 27 novembre 2026 ?"
-     },
-     "t": "Le vendredi 27 novembre 2026, lors de la 27e session ordinaire de la Conférence des chefs d’État de la Communauté économique des États de l’Afrique centrale (CEEAC), le président tchadien Mahamat Idriss Déby Itno a pris la présidence en exercice de l’organisation, avec pour feuille de route le Plan stratégique 2026-2030."
-    },
-    {
-     "h": "Sénégal : la mine d’or de Boto inaugurée",
-     "q": "Quel groupe a développé la mine d’or de Boto (Sénégal), inaugurée le 27 novembre 2026 ? (Le groupe marocain Managem)",
-     "qcm": {
-      "a": "A",
-      "e": "Boto, dans la région de Kédougou, est un projet du groupe marocain Managem (464 millions de dollars d’investissement).",
-      "o": [
-       "Managem",
-       "Barrick",
-       "Endeavour Mining",
-       "B2Gold"
-      ],
-      "q": "La mine d’or de Boto, inaugurée le 27 novembre 2026 par le président Bassirou Diomaye Faye, a été développée par :"
-     },
-     "t": "Le vendredi 27 novembre 2026, le président sénégalais Bassirou Diomaye Faye a inauguré la mine d’or de Boto, dans la région de Kédougou, développée par le groupe marocain Managem pour un investissement de 464 millions de dollars."
-    },
-    {
-     "h": "OMS : les décès dus à la rougeole en forte baisse",
-     "q": "Selon l’OMS (27 novembre 2026), de combien les décès dus à la rougeole ont-ils baissé entre 2000 et 2025 ? (91 %)",
-     "qcm": {
-      "a": "A",
-      "e": "Environ 72 000 décès en 2025, soit 91 % de moins qu’en 2000 selon l’OMS.",
-      "o": [
-       "91 %",
-       "50 %",
-       "75 %",
-       "99 %"
-      ],
-      "q": "D’après le rapport de l’OMS publié le 27 novembre 2026, les décès dus à la rougeole ont baissé, entre 2000 et 2025, d’environ :"
-     },
-     "t": "Selon un rapport de l’OMS publié le vendredi 27 novembre 2026, la rougeole a causé environ 72 000 décès en 2025, soit une baisse de 91 % par rapport à 2000 ; plus de 60 millions de vies ont été sauvées depuis 2000, mais près de 29 millions d’enfants n’étaient pas ou insuffisamment vaccinés en 2025."
-    },
-    {
-     "h": "FAO-PAM : 16 points chauds de la faim",
-     "q": "Combien de « points chauds » de la faim le rapport FAO-PAM du 27 novembre 2026 recense-t-il pour décembre 2026 – mai 2027 ? (16)",
-     "qcm": {
-      "a": "AC",
-      "e": "Les cinq zones les plus préoccupantes sont le Soudan, le Soudan du Sud, la Somalie, le nord du Nigeria et le Yémen ; le Liban est sorti de la liste.",
-      "o": [
-       "Soudan",
-       "Liban",
-       "Yémen",
-       "Ghana"
-      ],
-      "q": "Parmi ces pays, lesquels figurent parmi les cinq zones les plus préoccupantes du rapport FAO-PAM publié le 27 novembre 2026 ?"
-     },
-     "t": "Le vendredi 27 novembre 2026, la FAO et le PAM ont publié leur rapport d’alerte précoce pour décembre 2026 à mai 2027 : 16 « points chauds » de la faim sont recensés, dont cinq jugés les plus préoccupants (Soudan, Soudan du Sud, Somalie, nord du Nigeria et Yémen) ; le Tchad entre dans la liste."
-    },
-    {
-     "h": "Dakar : 70 ans du Congrès des écrivains et artistes noirs",
-     "q": "Dans quelle ville s’est tenu en 1956 le 1er Congrès international des écrivains et artistes noirs, dont le 70e anniversaire est célébré à Dakar fin novembre 2026 ? (Paris, à la Sorbonne)",
-     "qcm": {
-      "a": "B",
-      "e": "Le congrès de 1956, organisé par Présence africaine, s’est tenu à la Sorbonne à Paris ; le 2e eut lieu à Rome en 1959.",
-      "o": [
-       "Dakar",
-       "Paris (Sorbonne)",
-       "Rome",
-       "Alger"
-      ],
-      "q": "Le 1er Congrès international des écrivains et artistes noirs (1956), dont le 70e anniversaire est célébré à Dakar du 26 au 28 novembre 2026, s’est tenu à :"
-     },
-     "t": "Du 26 au 28 novembre 2026, le Musée des Civilisations noires de Dakar accueille la célébration du 70e anniversaire du 1er Congrès international des écrivains et artistes noirs, tenu en 1956 à la Sorbonne (Paris) à l’initiative de Présence africaine."
     }
    ]
   }
