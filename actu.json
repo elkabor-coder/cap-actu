@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "days": [
+  {
+   "date": "2026-12-14",
+   "label": "lundi 14 décembre 2026",
+   "title": "Procès Zongo en vue, décisions de la CEDEAO et l’Italie championne du monde U17",
+   "items": [
+    {
+     "h": "Affaire Norbert Zongo : procès attendu début 2027",
+     "t": "Dans un communiqué du dimanche 13 décembre 2026, jour du 28e anniversaire du drame de Sapouy (13 décembre 1998), le Procureur du Faso près le TGI Ouaga I a annoncé que le procès de l’affaire Norbert Zongo se tiendra au plus tard au premier trimestre 2027 devant la chambre criminelle du TGI Ouaga I, la Cour de cassation ayant déclaré irrecevable, le 4 décembre 2026, le pourvoi de deux accusés.",
+     "q": "Devant quelle juridiction le procès de l’affaire Norbert Zongo doit-il se tenir au plus tard au premier trimestre 2027 ? (la chambre criminelle du Tribunal de grande instance Ouaga I)",
+     "qcm": {
+      "q": "Selon le communiqué du Procureur du Faso du 13 décembre 2026, devant quelle juridiction le procès de l’affaire Norbert Zongo doit-il se tenir ?",
+      "o": [
+       "La Haute Cour de justice",
+       "Le Tribunal militaire de Ouagadougou",
+       "La chambre criminelle du TGI Ouaga I",
+       "La Cour de justice de la CEDEAO"
+      ],
+      "a": "C",
+      "e": "Le procès doit se tenir au plus tard au premier trimestre 2027 devant la chambre criminelle du Tribunal de grande instance Ouaga I, après le rejet du pourvoi par la Cour de cassation le 4 décembre 2026."
+     }
+    },
+    {
+     "h": "Finances : excédent de 210,15 milliards FCFA",
+     "t": "Selon le rapport d’exécution des finances publiques examiné en Conseil des ministres le jeudi 3 décembre 2026, le Burkina Faso affichait au 30 septembre 2026 un excédent budgétaire global de 210,15 milliards FCFA, avec 3 072,77 milliards FCFA de ressources mobilisées, au-dessus de la prévision de 2 733,60 milliards.",
+     "q": "Quel excédent budgétaire global le Burkina Faso affichait-il au 30 septembre 2026 ? (210,15 milliards FCFA)",
+     "qcm": {
+      "q": "Quel était l’excédent budgétaire global du Burkina Faso au 30 septembre 2026, selon le rapport examiné en Conseil des ministres le 3 décembre 2026 ?",
+      "o": [
+       "210,15 milliards FCFA",
+       "3 072,77 milliards FCFA",
+       "85,1 milliards FCFA",
+       "596 milliards FCFA"
+      ],
+      "a": "A",
+      "e": "Le rapport fait état d’un excédent budgétaire global de 210,15 milliards FCFA à fin septembre 2026 ; 3 072,77 milliards FCFA correspond au total des ressources mobilisées."
+     }
+    },
+    {
+     "h": "Pépites d’Entreprises 2026 : Tenimpagba Yonli Pépite d’or",
+     "t": "Le samedi 12 décembre 2026 à Ouagadougou, lors de la grande finale de la 7e édition de « Pépites d’Entreprises », organisée par la chaîne BF1, Tenimpagba Yonli (FAABO Service International, Fada N’Gourma) a remporté la Pépite d’or, dotée de 15 millions FCFA et d’une voiture, parmi 396 candidats au départ.",
+     "q": "Qui a remporté la Pépite d’or de la 7e édition de Pépites d’Entreprises, le 12 décembre 2026 ? (Tenimpagba Yonli)",
+     "qcm": {
+      "q": "Quelle chaîne de télévision organise le concours « Pépites d’Entreprises », dont la 7e édition s’est achevée le 12 décembre 2026 à Ouagadougou ?",
+      "o": [
+       "RTB Télé",
+       "Burkina Info",
+       "Savane TV",
+       "BF1"
+      ],
+      "a": "D",
+      "e": "« Pépites d’Entreprises » est organisé par BF1 ; la Pépite d’or 2026 est revenue à Tenimpagba Yonli, qui gagne 15 millions FCFA et une voiture."
+     }
+    },
+    {
+     "h": "Mali : le CNT adopte le cadre du budget 2027",
+     "t": "Le mercredi 9 décembre 2026, le Conseil national de la Transition (CNT) du Mali a adopté par 124 voix la première partie du projet de loi de finances 2027, qui prévoit 4 462,6 milliards FCFA de dépenses, 3 866,6 milliards de recettes et un déficit de 596 milliards ; la Défense et les Anciens combattants reçoivent 685,5 milliards FCFA.",
+     "q": "Quel montant le budget 2027 du Mali prévoit-il pour le ministère de la Défense et des Anciens combattants ? (685,5 milliards FCFA)",
+     "qcm": {
+      "q": "Parmi ces affirmations sur le projet de loi de finances 2027 du Mali (première partie adoptée le 9 décembre 2026), lesquelles sont exactes ?",
+      "o": [
+       "Il a été adopté par le Conseil national de la Transition (CNT)",
+       "Les dépenses dépassent 6 000 milliards FCFA",
+       "La Défense et les Anciens combattants reçoivent 685,5 milliards FCFA",
+       "Il est présenté en excédent budgétaire"
+      ],
+      "a": "AC",
+      "e": "Le CNT a adopté la première partie par 124 voix ; le budget prévoit 4 462,6 milliards FCFA de dépenses, un déficit de 596 milliards et 685,5 milliards pour la Défense."
+     }
+    },
+    {
+     "h": "CEDEAO : les décisions du 70e sommet d’Abuja",
+     "t": "Le dimanche 13 décembre 2026 à Abuja (Nigeria), la 70e session ordinaire de la Conférence des chefs d’État de la CEDEAO, présidée par le Sénégalais Bassirou Diomaye Faye, a fixé à la mi-2027 l’opérationnalisation de la brigade antiterroriste, rappelé que la carte d’identité biométrique vaudra document de voyage dès le 1er janvier 2027, et visé un accord-cadre général avec l’AES d’ici la mi-2027.",
+     "q": "À partir de quelle date la carte nationale d’identité biométrique CEDEAO doit-elle être reconnue comme document de voyage valide dans l’espace communautaire ? (1er janvier 2027)",
+     "qcm": {
+      "q": "Lors du 70e sommet de la CEDEAO (Abuja, 13 décembre 2026), quelle échéance a été retenue pour un accord-cadre général entre la CEDEAO et la Confédération AES ?",
+      "o": [
+       "Fin décembre 2026",
+       "La mi-2027",
+       "L’année 2030",
+       "Le 1er janvier 2028"
+      ],
+      "a": "B",
+      "e": "Les chefs d’État ont entériné une feuille de route vers un accord-cadre général avec l’AES d’ici la mi-2027 et prolongé le mandat du négociateur en chef jusqu’au 30 juin 2027."
+     }
+    },
+    {
+     "h": "Mondial U17 : l’Italie championne, le Sénégal en bronze",
+     "t": "Le dimanche 13 décembre 2026 à Doha (Qatar), l’Italie a battu l’Espagne 3-1 en finale de la Coupe du monde U17 de la FIFA et remporte son premier titre dans cette catégorie ; le Sénégal a pris la 3e place en battant la France 1-0, et son attaquant Séga Fall Mbodji (8 buts) a reçu le Soulier d’or.",
+     "q": "Quel pays a remporté la Coupe du monde U17 2026 au Qatar ? (l’Italie, 3-1 contre l’Espagne)",
+     "qcm": {
+      "q": "Quel pays a remporté la Coupe du monde U17 de la FIFA, le 13 décembre 2026 à Doha ?",
+      "o": [
+       "Le Sénégal",
+       "L’Espagne",
+       "La France",
+       "L’Italie"
+      ],
+      "a": "D",
+      "e": "L’Italie a battu l’Espagne 3-1 en finale pour son premier titre mondial U17 ; le Sénégal a terminé 3e après sa victoire 1-0 sur la France."
+     }
+    },
+    {
+     "h": "Belgique : le gouvernement De Wever démissionne",
+     "t": "Le samedi 12 décembre 2026, le roi Philippe a accepté la démission du Premier ministre belge Bart De Wever et de son gouvernement, après l’échec des négociations sur le budget 2027 au sein de la coalition « Arizona » (N-VA, MR, Les Engagés, Vooruit, CD&V) ; le gouvernement est chargé d’expédier les affaires courantes.",
+     "q": "Quel Premier ministre belge a vu sa démission acceptée par le roi Philippe le 12 décembre 2026 ? (Bart De Wever)",
+     "qcm": {
+      "q": "Qui était le Premier ministre de Belgique dont la démission a été acceptée par le roi Philippe le 12 décembre 2026 ?",
+      "o": [
+       "Bart De Wever",
+       "Alexander De Croo",
+       "Charles Michel",
+       "Maxime Prévot"
+      ],
+      "a": "A",
+      "e": "Bart De Wever (N-VA), Premier ministre depuis février 2025, a démissionné après l’échec des négociations budgétaires ; Maxime Prévot est vice-Premier ministre."
+     }
+    },
+    {
+     "h": "Canada-Inde : accord de libre-échange conclu",
+     "t": "Le samedi 12 décembre 2026 à Ottawa, le Premier ministre canadien Mark Carney et le Premier ministre indien Narendra Modi ont annoncé la conclusion des négociations d’un accord de libre-échange qui supprime ou réduit les droits de douane sur plus de 95 % des échanges, avec l’objectif de porter le commerce bilatéral à 49 milliards de dollars d’ici 2030.",
+     "q": "Avec quel pays le Canada a-t-il conclu un accord de libre-échange le 12 décembre 2026 à Ottawa ? (l’Inde)",
+     "qcm": {
+      "q": "Sur quelle part des échanges l’accord de libre-échange Canada-Inde conclu le 12 décembre 2026 supprime-t-il ou réduit-il les droits de douane ?",
+      "o": [
+       "Environ 50 %",
+       "Environ 75 %",
+       "Plus de 95 %",
+       "Seulement les produits agricoles"
+      ],
+      "a": "C",
+      "e": "Selon l’annonce de Mark Carney et Narendra Modi à Ottawa, l’accord réduit ou supprime les droits de douane sur plus de 95 % des échanges bilatéraux."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "label": "dimanche 13 décembre 2026",
@@ -8,163 +143,163 @@
    "items": [
     {
      "h": "Bobo-Dioulasso : Mahama visite TEXFORCES-BF",
-     "t": "Le samedi 12 décembre 2026, le président ghanéen John Dramani Mahama, accueilli à l’aéroport de Bobo-Dioulasso par le Premier ministre Rimtalba Jean Emmanuel Ouédraogo, a visité le complexe industriel TEXFORCES-BF (Textile des Forces du Burkina Faso) à Logofourousso, dont il est le premier chef d’État étranger visiteur. L’usine, inaugurée le 9 septembre 2026 par le capitaine Ibrahim Traoré, peut produire 4 à 6 millions de tenues par an.",
      "q": "Quel chef d’État étranger a été le premier à visiter l’usine TEXFORCES-BF de Bobo-Dioulasso, le 12 décembre 2026 ? (John Dramani Mahama, président du Ghana)",
      "qcm": {
-      "q": "Quel chef d’État étranger a visité le complexe textile TEXFORCES-BF à Bobo-Dioulasso le 12 décembre 2026 ?",
+      "a": "C",
+      "e": "Le président ghanéen John Dramani Mahama a visité TEXFORCES-BF le 12 décembre 2026, après avoir assisté au défilé du 11-Décembre à Ouagadougou.",
       "o": [
        "Bassirou Diomaye Faye (Sénégal)",
        "Duma Gideon Boko (Botswana)",
        "John Dramani Mahama (Ghana)",
        "Abdourahamane Tiani (Niger)"
       ],
-      "a": "C",
-      "e": "Le président ghanéen John Dramani Mahama a visité TEXFORCES-BF le 12 décembre 2026, après avoir assisté au défilé du 11-Décembre à Ouagadougou."
-     }
+      "q": "Quel chef d’État étranger a visité le complexe textile TEXFORCES-BF à Bobo-Dioulasso le 12 décembre 2026 ?"
+     },
+     "t": "Le samedi 12 décembre 2026, le président ghanéen John Dramani Mahama, accueilli à l’aéroport de Bobo-Dioulasso par le Premier ministre Rimtalba Jean Emmanuel Ouédraogo, a visité le complexe industriel TEXFORCES-BF (Textile des Forces du Burkina Faso) à Logofourousso, dont il est le premier chef d’État étranger visiteur. L’usine, inaugurée le 9 septembre 2026 par le capitaine Ibrahim Traoré, peut produire 4 à 6 millions de tenues par an."
     },
     {
      "h": "Mahama devant l’ALP : « pas un divorce complet »",
-     "t": "Le jeudi 10 décembre 2026 à Ouagadougou, devant les députés de l’Assemblée législative du peuple (ALP), le président ghanéen John Dramani Mahama a plaidé pour le maintien du dialogue et de la coopération sécuritaire entre la Confédération des États du Sahel (AES) et la CEDEAO, estimant que leur séparation « n’est pas un divorce complet ». Il a aussi déclaré que l’Afrique ne peut pas continuer à exporter ses matières premières et à importer des produits finis.",
      "q": "Devant quelle institution burkinabè le président ghanéen John Dramani Mahama a-t-il pris la parole le 10 décembre 2026 ? (l’Assemblée législative du peuple, ALP)",
      "qcm": {
-      "q": "Devant quelle institution le président ghanéen John Dramani Mahama a-t-il prononcé un discours à Ouagadougou le 10 décembre 2026 ?",
+      "a": "A",
+      "e": "John Dramani Mahama s’est adressé aux députés de l’Assemblée législative du peuple (ALP), la veille du défilé du 11-Décembre.",
       "o": [
        "L’Assemblée législative du peuple (ALP)",
        "Le Conseil constitutionnel",
        "La Cour des comptes",
        "Le Conseil économique et social"
       ],
-      "a": "A",
-      "e": "John Dramani Mahama s’est adressé aux députés de l’Assemblée législative du peuple (ALP), la veille du défilé du 11-Décembre."
-     }
+      "q": "Devant quelle institution le président ghanéen John Dramani Mahama a-t-il prononcé un discours à Ouagadougou le 10 décembre 2026 ?"
+     },
+     "t": "Le jeudi 10 décembre 2026 à Ouagadougou, devant les députés de l’Assemblée législative du peuple (ALP), le président ghanéen John Dramani Mahama a plaidé pour le maintien du dialogue et de la coopération sécuritaire entre la Confédération des États du Sahel (AES) et la CEDEAO, estimant que leur séparation « n’est pas un divorce complet ». Il a aussi déclaré que l’Afrique ne peut pas continuer à exporter ses matières premières et à importer des produits finis."
     },
     {
      "h": "Liptako : 117 décorations remises à Dori",
-     "t": "Le vendredi 11 décembre 2026 à Dori, chef-lieu de la région du Liptako, le gouverneur Abdoul Karim Zongo a présidé la remise de 117 distinctions honorifiques pour le 66e anniversaire de l’indépendance : 12 dans l’Ordre de l’Étalon, 22 dans l’Ordre du mérite burkinabè, 61 dans les ordres spécifiques et 22 médailles d’honneur des collectivités. Chaque récipiendaire a reçu un plant, pour la lutte contre la désertification.",
      "q": "Dans quelle ville, chef-lieu de la région du Liptako, 117 personnes ont-elles été décorées le 11 décembre 2026 ? (Dori)",
      "qcm": {
-      "q": "Quelle ville est le chef-lieu de la région du Liptako, où 117 récipiendaires ont été décorés le 11 décembre 2026 ?",
+      "a": "D",
+      "e": "La cérémonie de décoration de la région du Liptako s’est tenue à Dori, son chef-lieu, sous la présidence du gouverneur Abdoul Karim Zongo.",
       "o": [
        "Ouahigouya",
        "Fada N’Gourma",
        "Kaya",
        "Dori"
       ],
-      "a": "D",
-      "e": "La cérémonie de décoration de la région du Liptako s’est tenue à Dori, son chef-lieu, sous la présidence du gouverneur Abdoul Karim Zongo."
-     }
+      "q": "Quelle ville est le chef-lieu de la région du Liptako, où 117 récipiendaires ont été décorés le 11 décembre 2026 ?"
+     },
+     "t": "Le vendredi 11 décembre 2026 à Dori, chef-lieu de la région du Liptako, le gouverneur Abdoul Karim Zongo a présidé la remise de 117 distinctions honorifiques pour le 66e anniversaire de l’indépendance : 12 dans l’Ordre de l’Étalon, 22 dans l’Ordre du mérite burkinabè, 61 dans les ordres spécifiques et 22 médailles d’honneur des collectivités. Chaque récipiendaire a reçu un plant, pour la lutte contre la désertification."
     },
     {
      "h": "Le président du Botswana quitte Ouagadougou",
-     "t": "Le samedi 12 décembre 2026 en début de matinée, le président du Botswana, Duma Gideon Boko, a quitté Ouagadougou pour Gaborone après une visite d’amitié et de travail commencée le 10 décembre, au cours de laquelle il a assisté, aux côtés du capitaine Ibrahim Traoré, à la cérémonie du 66e anniversaire de l’indépendance du Burkina Faso.",
      "q": "Vers quelle capitale le président du Botswana, Duma Gideon Boko, s’est-il envolé en quittant Ouagadougou le 12 décembre 2026 ? (Gaborone)",
      "qcm": {
-      "q": "Quelle est la capitale du Botswana, pays dont le président Duma Gideon Boko a assisté au 11-Décembre 2026 à Ouagadougou ?",
+      "a": "B",
+      "e": "Gaborone est la capitale du Botswana ; Windhoek est celle de la Namibie, Lusaka celle de la Zambie et Maseru celle du Lesotho.",
       "o": [
        "Windhoek",
        "Gaborone",
        "Lusaka",
        "Maseru"
       ],
-      "a": "B",
-      "e": "Gaborone est la capitale du Botswana ; Windhoek est celle de la Namibie, Lusaka celle de la Zambie et Maseru celle du Lesotho."
-     }
+      "q": "Quelle est la capitale du Botswana, pays dont le président Duma Gideon Boko a assisté au 11-Décembre 2026 à Ouagadougou ?"
+     },
+     "t": "Le samedi 12 décembre 2026 en début de matinée, le président du Botswana, Duma Gideon Boko, a quitté Ouagadougou pour Gaborone après une visite d’amitié et de travail commencée le 10 décembre, au cours de laquelle il a assisté, aux côtés du capitaine Ibrahim Traoré, à la cérémonie du 66e anniversaire de l’indépendance du Burkina Faso."
     },
     {
      "h": "Niger : le FMI prévoit environ 7 % de croissance",
-     "t": "Selon un article de Nigerdiaspora du 12 décembre 2026, le conseil d’administration du FMI a conclu le 2 décembre 2026 à Washington la consultation annuelle « au titre de l’article IV » avec le Niger : il prévoit une croissance d’environ 7 % en 2026, portée par le pétrole brut et l’agriculture irriguée, un déficit budgétaire de 3,3 % du PIB en 2027 (plafond UEMOA : 3 %) et une dette publique d’environ 49 % du PIB (seuil régional : 70 %).",
      "q": "Quel est le plafond de déficit budgétaire fixé par les critères de convergence de l’UEMOA ? (3 % du PIB)",
      "qcm": {
-      "q": "Le FMI prévoit pour le Niger un déficit budgétaire de 3,3 % du PIB en 2027. Quel est le plafond de déficit budgétaire fixé par l’UEMOA ?",
+      "a": "C",
+      "e": "Le critère de convergence de l’UEMOA limite le déficit budgétaire à 3 % du PIB ; le seuil de 70 % du PIB concerne l’encours de la dette publique.",
       "o": [
        "1 % du PIB",
        "5 % du PIB",
        "3 % du PIB",
        "70 % du PIB"
       ],
-      "a": "C",
-      "e": "Le critère de convergence de l’UEMOA limite le déficit budgétaire à 3 % du PIB ; le seuil de 70 % du PIB concerne l’encours de la dette publique."
-     }
+      "q": "Le FMI prévoit pour le Niger un déficit budgétaire de 3,3 % du PIB en 2027. Quel est le plafond de déficit budgétaire fixé par l’UEMOA ?"
+     },
+     "t": "Selon un article de Nigerdiaspora du 12 décembre 2026, le conseil d’administration du FMI a conclu le 2 décembre 2026 à Washington la consultation annuelle « au titre de l’article IV » avec le Niger : il prévoit une croissance d’environ 7 % en 2026, portée par le pétrole brut et l’agriculture irriguée, un déficit budgétaire de 3,3 % du PIB en 2027 (plafond UEMOA : 3 %) et une dette publique d’environ 49 % du PIB (seuil régional : 70 %)."
     },
     {
      "h": "CEDEAO : 70e sommet des chefs d’État à Abuja",
-     "t": "La 70e session ordinaire de la Conférence des chefs d’État et de gouvernement de la CEDEAO se tient ce dimanche 13 décembre 2026 à Abuja (Nigeria), avec le président sénégalais Bassirou Diomaye Faye. Elle suit la 97e session du Conseil des ministres (9-11 décembre), qui a installé les nouveaux commissaires de la Commission, présidée depuis 2026 par le général sénégalais Birame Diop, successeur du Gambien Omar Alieu Touray ; le budget 2026 de la CEDEAO n’était exécuté qu’à 46,4 % au 30 octobre.",
      "q": "Qui préside la Commission de la CEDEAO lors du sommet d’Abuja du 13 décembre 2026 ? (le général sénégalais Birame Diop)",
      "qcm": {
-      "q": "Qui est le président de la Commission de la CEDEAO lors du 70e sommet d’Abuja, le 13 décembre 2026 ?",
+      "a": "B",
+      "e": "Le général sénégalais Birame Diop a succédé en 2026 au Gambien Omar Alieu Touray à la tête de la Commission de la CEDEAO.",
       "o": [
        "Omar Alieu Touray",
        "Birame Diop",
        "Jean-Claude Kassi Brou",
        "Lansana Kouyaté"
       ],
-      "a": "B",
-      "e": "Le général sénégalais Birame Diop a succédé en 2026 au Gambien Omar Alieu Touray à la tête de la Commission de la CEDEAO."
-     }
+      "q": "Qui est le président de la Commission de la CEDEAO lors du 70e sommet d’Abuja, le 13 décembre 2026 ?"
+     },
+     "t": "La 70e session ordinaire de la Conférence des chefs d’État et de gouvernement de la CEDEAO se tient ce dimanche 13 décembre 2026 à Abuja (Nigeria), avec le président sénégalais Bassirou Diomaye Faye. Elle suit la 97e session du Conseil des ministres (9-11 décembre), qui a installé les nouveaux commissaires de la Commission, présidée depuis 2026 par le général sénégalais Birame Diop, successeur du Gambien Omar Alieu Touray ; le budget 2026 de la CEDEAO n’était exécuté qu’à 46,4 % au 30 octobre."
     },
     {
      "h": "Football : Mamelodi Sundowns en finale contre le PSG",
-     "t": "Le samedi 12 décembre 2026 à Doha (Qatar), au stade Jassim-bin-Hamad, le club sud-africain Mamelodi Sundowns a éliminé le club brésilien Palmeiras en demi-finale de la Coupe intercontinentale de la FIFA (0-0, 5 tirs au but à 4). Premier club africain à atteindre la finale de la compétition sous son nouveau format, il affrontera le Paris Saint-Germain, tenant du titre, le mercredi 16 décembre.",
      "q": "Quel club africain s’est qualifié le 12 décembre 2026 pour la finale de la Coupe intercontinentale de la FIFA contre le PSG ? (Mamelodi Sundowns, d’Afrique du Sud)",
      "qcm": {
-      "q": "De quel pays est le club Mamelodi Sundowns, qualifié le 12 décembre 2026 pour la finale de la Coupe intercontinentale de la FIFA ?",
+      "a": "D",
+      "e": "Mamelodi Sundowns est un club sud-africain ; il a battu Palmeiras aux tirs au but (5-4) à Doha et affrontera le PSG en finale.",
       "o": [
        "Égypte",
        "Maroc",
        "Tunisie",
        "Afrique du Sud"
       ],
-      "a": "D",
-      "e": "Mamelodi Sundowns est un club sud-africain ; il a battu Palmeiras aux tirs au but (5-4) à Doha et affrontera le PSG en finale."
-     }
+      "q": "De quel pays est le club Mamelodi Sundowns, qualifié le 12 décembre 2026 pour la finale de la Coupe intercontinentale de la FIFA ?"
+     },
+     "t": "Le samedi 12 décembre 2026 à Doha (Qatar), au stade Jassim-bin-Hamad, le club sud-africain Mamelodi Sundowns a éliminé le club brésilien Palmeiras en demi-finale de la Coupe intercontinentale de la FIFA (0-0, 5 tirs au but à 4). Premier club africain à atteindre la finale de la compétition sous son nouveau format, il affrontera le Paris Saint-Germain, tenant du titre, le mercredi 16 décembre."
     },
     {
      "h": "Chypre : deux nouveaux points de passage",
-     "t": "Le vendredi 11 décembre 2026 à New York, lors d’une réunion avec le secrétaire général de l’ONU António Guterres, le président chypriote Nikos Christodoulides et le dirigeant chypriote turc Tufan Erhürman se sont accordés sur l’ouverture de deux nouveaux points de passage sur la ligne de démarcation, à Mia Milia et dans la zone Athienou-Pyroi-Aglantzia. António Guterres quittera ses fonctions le 31 décembre 2026.",
      "q": "Quel secrétaire général de l’ONU, qui quitte ses fonctions le 31 décembre 2026, a obtenu un accord sur deux nouveaux points de passage à Chypre ? (António Guterres)",
      "qcm": {
-      "q": "Le 11 décembre 2026 à New York, quels dirigeants chypriotes se sont accordés, avec António Guterres, sur deux nouveaux points de passage à Chypre ?",
+      "a": "AC",
+      "e": "L’accord a été conclu entre le président chypriote Nikos Christodoulides et le dirigeant chypriote turc Tufan Erhürman ; Erdoğan (Turquie) et Mitsotakis (Grèce) n’y participaient pas.",
       "o": [
        "Nikos Christodoulides",
        "Recep Tayyip Erdoğan",
        "Tufan Erhürman",
        "Kyriakos Mitsotakis"
       ],
-      "a": "AC",
-      "e": "L’accord a été conclu entre le président chypriote Nikos Christodoulides et le dirigeant chypriote turc Tufan Erhürman ; Erdoğan (Turquie) et Mitsotakis (Grèce) n’y participaient pas."
-     }
+      "q": "Le 11 décembre 2026 à New York, quels dirigeants chypriotes se sont accordés, avec António Guterres, sur deux nouveaux points de passage à Chypre ?"
+     },
+     "t": "Le vendredi 11 décembre 2026 à New York, lors d’une réunion avec le secrétaire général de l’ONU António Guterres, le président chypriote Nikos Christodoulides et le dirigeant chypriote turc Tufan Erhürman se sont accordés sur l’ouverture de deux nouveaux points de passage sur la ligne de démarcation, à Mia Milia et dans la zone Athienou-Pyroi-Aglantzia. António Guterres quittera ses fonctions le 31 décembre 2026."
     },
     {
      "h": "Décès de la doyenne de l’humanité",
-     "t": "La Britannique Ethel Caterham, doyenne de l’humanité depuis mai 2025, est morte le jeudi 10 décembre 2026 dans une maison de retraite du Surrey (Angleterre), à l’âge de 117 ans et 111 jours, selon Guinness World Records. Née le 21 août 1909 à Shipton Bellinger (Hampshire), elle était la première personne britannique à atteindre 117 ans.",
      "q": "Quelle était la nationalité d’Ethel Caterham, doyenne de l’humanité décédée le 10 décembre 2026 à 117 ans ? (britannique)",
      "qcm": {
-      "q": "Ethel Caterham, doyenne de l’humanité morte le 10 décembre 2026 à 117 ans, était de nationalité :",
+      "a": "A",
+      "e": "Ethel Caterham, née en 1909 dans le Hampshire, était britannique ; elle était devenue doyenne en 2025 après le décès de la Brésilienne Inah Canabarro Lucas.",
       "o": [
        "britannique",
        "japonaise",
        "brésilienne",
        "française"
       ],
-      "a": "A",
-      "e": "Ethel Caterham, née en 1909 dans le Hampshire, était britannique ; elle était devenue doyenne en 2025 après le décès de la Brésilienne Inah Canabarro Lucas."
-     }
+      "q": "Ethel Caterham, doyenne de l’humanité morte le 10 décembre 2026 à 117 ans, était de nationalité :"
+     },
+     "t": "La Britannique Ethel Caterham, doyenne de l’humanité depuis mai 2025, est morte le jeudi 10 décembre 2026 dans une maison de retraite du Surrey (Angleterre), à l’âge de 117 ans et 111 jours, selon Guinness World Records. Née le 21 août 1909 à Shipton Bellinger (Hampshire), elle était la première personne britannique à atteindre 117 ans."
     },
     {
      "h": "UE : le vapotage sera taxé",
-     "t": "Le vendredi 11 décembre 2026 à Bruxelles, les ministres des Finances des 27 États membres de l’Union européenne se sont accordés, à l’unanimité, sur la révision de la directive sur la taxation du tabac : relèvement des taux minimaux sur les cigarettes (inchangés depuis 2011) et, pour la première fois, taxation des liquides de vapotage nicotinés et des sachets de nicotine, avec une entrée en vigueur progressive de 2028 à 2032.",
      "q": "Combien d’États membres de l’Union européenne ont approuvé le 11 décembre 2026 la taxation du vapotage ? (27)",
      "qcm": {
-      "q": "Quels produits l’Union européenne a-t-elle décidé de taxer pour la première fois, par l’accord du 11 décembre 2026 ?",
+      "a": "BD",
+      "e": "L’accord des 27 ministres des Finances crée des taux minimaux pour les liquides de vapotage nicotinés et les sachets de nicotine, en plus du relèvement des taxes sur les cigarettes.",
       "o": [
        "Les boissons sucrées",
        "Les liquides de vapotage nicotinés",
        "Les billets d’avion",
        "Les sachets de nicotine"
       ],
-      "a": "BD",
-      "e": "L’accord des 27 ministres des Finances crée des taux minimaux pour les liquides de vapotage nicotinés et les sachets de nicotine, en plus du relèvement des taxes sur les cigarettes."
-     }
+      "q": "Quels produits l’Union européenne a-t-elle décidé de taxer pour la première fois, par l’accord du 11 décembre 2026 ?"
+     },
+     "t": "Le vendredi 11 décembre 2026 à Bruxelles, les ministres des Finances des 27 États membres de l’Union européenne se sont accordés, à l’unanimité, sur la révision de la directive sur la taxation du tabac : relèvement des taux minimaux sur les cigarettes (inchangés depuis 2011) et, pour la première fois, taxation des liquides de vapotage nicotinés et des sachets de nicotine, avec une entrée en vigueur progressive de 2028 à 2032."
     }
    ]
   },
@@ -2105,173 +2240,6 @@
       "q": "Quelles affirmations sur Kimi Antonelli sont exactes ?"
      },
      "t": "Le dimanche 29 novembre 2026, l’Italien Kimi Antonelli (Mercedes), déjà sacré le 1er novembre au Mexique plus jeune champion du monde de l’histoire de la Formule 1, a remporté le Grand Prix du Qatar à Lusail, sa 10e victoire de la saison, devant son coéquipier George Russell."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "label": "30 novembre 2026",
-   "title": "RGSP à Bobo, alphabet tifinagh et alternance en Espagne",
-   "items": [
-    {
-     "h": "La 23e RGSP s’ouvre à Bobo-Dioulasso",
-     "q": "Qui préside la délégation consulaire spéciale de la CCI-BF reçue par le Premier ministre le 29 novembre 2026 ? (Roland Achille Sow)",
-     "qcm": {
-      "a": "C",
-      "e": "Roland Achille Sow préside la délégation consulaire spéciale de la CCI-BF ; Serge Gnaniodem Poda, ministre de l’Industrie, assistait à l’audience.",
-      "o": [
-       "Serge Gnaniodem Poda",
-       "Idrissa Nassa",
-       "Roland Achille Sow",
-       "Moumouni Zoungrana"
-      ],
-      "q": "Qui conduisait la délégation de la CCI-BF reçue par le Premier ministre le 29 novembre 2026 à Bobo-Dioulasso, à la veille de la 23e RGSP ?"
-     },
-     "t": "La 23e Rencontre Gouvernement/Secteur privé (RGSP) se tient les 30 novembre et 1er décembre 2026 à Bobo-Dioulasso, couplée à la 7e Semaine de l’industrie burkinabè (SIB), qui dure jusqu’au 4 décembre. La veille, dimanche 29 novembre, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a reçu une délégation de la Chambre de commerce et d’industrie du Burkina (CCI-BF) conduite par Roland Achille Sow."
-    },
-    {
-     "h": "UEMOA : Zoungrana préside le Cadre de concertation",
-     "q": "Quel ministre burkinabè a été porté à la tête du Cadre de concertation de l’UEMOA sur l’emploi le 27 novembre 2026 ? (Pr Moumouni Zoungrana)",
-     "qcm": {
-      "a": "A",
-      "e": "Moumouni Zoungrana est ministre de l’Enseignement secondaire et de la Formation professionnelle et technique ; la session s’est tenue au CICAD de Diamniadio, près de Dakar.",
-      "o": [
-       "de l’Enseignement secondaire et de la Formation professionnelle et technique",
-       "de la Fonction publique",
-       "de l’Économie et des Finances",
-       "de la Santé"
-      ],
-      "q": "Le Pr Moumouni Zoungrana, désigné le 27 novembre 2026 président du Cadre de concertation de l’UEMOA sur l’emploi et la formation professionnelle, est ministre burkinabè chargé :"
-     },
-     "t": "À la clôture de la 17e session de la Conférence ministérielle du Cadre de concertation de l’UEMOA sur l’emploi et la formation professionnelle, le 27 novembre 2026 à Diamniadio (Dakar), le ministre burkinabè Pr Moumouni Zoungrana a été désigné président du Cadre de concertation. Un programme avec le BIT vise l’insertion de 100 000 jeunes."
-    },
-    {
-     "h": "Langue tamasheq : un alphabet tifinagh de 33 lettres",
-     "q": "Combien de caractères compte l’alphabet tifinagh présenté par la communauté tamasheq le 28 novembre 2026 à Ouagadougou ? (33)",
-     "qcm": {
-      "a": "D",
-      "e": "L’alphabet tifinagh présenté compte 33 caractères ; un lexique administratif de 220 mots a aussi été conçu.",
-      "o": [
-       "26",
-       "28",
-       "36",
-       "33"
-      ],
-      "q": "Le 28 novembre 2026 à Ouagadougou, la sous-commission nationale de la langue tamasheq a présenté l’alphabet tifinagh. Combien de caractères compte-t-il ?"
-     },
-     "t": "Le samedi 28 novembre 2026 à Ouagadougou, la sous-commission nationale de la langue tamasheq, créée en 1992, a présenté le tifinagh, écriture propre aux Kel Tamasheq, comptant 33 caractères, ainsi qu’un premier lexique administratif de 220 mots. Le Burkina recense 59 langues nationales."
-    },
-    {
-     "h": "SIPSIS : cinq priorités pour la santé dans l’AES",
-     "q": "Quel laboratoire burkinabè est le premier accrédité à la norme ISO 15189, selon le SIPSIS 2026 ? (Le laboratoire de biologie médicale du Centre Muraz)",
-     "qcm": {
-      "a": "B",
-      "e": "Le laboratoire de biologie médicale du Centre Muraz, à Bobo-Dioulasso, est présenté comme le premier accrédité ISO 15189 au Burkina.",
-      "o": [
-       "Le CHU Yalgado Ouédraogo",
-       "Le Centre Muraz",
-       "Le CHU Sourô Sanou",
-       "Le Laboratoire national de santé publique"
-      ],
-      "q": "Selon les travaux du 2e SIPSIS clos le 28 novembre 2026, quelle structure possède le premier laboratoire de biologie médicale accrédité ISO 15189 au Burkina Faso ?"
-     },
-     "t": "La 2e édition du Salon international des professionnels de santé et de l’intégration des soins (SIPSIS) s’est close le samedi 28 novembre 2026 à Ouagadougou, sous la présidence du ministre de la Santé Robert Lucien Jean-Claude Kargougou, avec 514 participants. Le laboratoire de biologie médicale du Centre Muraz y a été cité comme le premier du Burkina accrédité ISO 15189."
-    },
-    {
-     "h": "Sports traditionnels : le Niger gagne à Dédougou",
-     "q": "Quel pays a remporté le classement par équipes du 2e Grand Meeting des sports traditionnels de Dédougou (26-28 novembre 2026) ? (Le Niger)",
-     "qcm": {
-      "a": "AC",
-      "e": "Le meeting comportait la lutte, le tir à l’arc et les sports équestres ; le Niger a gagné le classement par équipes.",
-      "o": [
-       "La lutte",
-       "Le cyclisme",
-       "Le tir à l’arc",
-       "La natation"
-      ],
-      "q": "Parmi ces disciplines, lesquelles figuraient au programme du 2e Grand Meeting des sports traditionnels de Dédougou (26-28 novembre 2026) ?"
-     },
-     "t": "La 2e édition du Grand Meeting des sports traditionnels s’est tenue du 26 au 28 novembre 2026 à Dédougou (région du Bankui), avec environ 300 athlètes du Burkina, du Mali et du Niger en lutte, tir à l’arc et sports équestres. Au classement par équipes, le Niger termine 1er devant le Burkina Faso et le Mali ; le Burkinabè Kévin Mossé remporte la lutte individuelle."
-    },
-    {
-     "h": "AES : vers une régulation commune des marchés publics",
-     "q": "Quels pays étaient représentés aux travaux sur la régulation commune des marchés publics de l’AES, les 26 et 27 novembre 2026 à Ouagadougou ? (Burkina Faso, Mali et Niger)",
-     "qcm": {
-      "a": "B",
-      "e": "Le Mali était représenté par l’ARMDS (Autorité de régulation des marchés publics et des délégations de service public) ; le Burkina et le Niger, par leur ARCOP.",
-      "o": [
-       "L’ARCOP",
-       "L’ARMDS",
-       "L’ARCEP",
-       "La DGCMEF"
-      ],
-      "q": "Comment s’appelle l’autorité malienne de régulation des marchés publics ayant participé aux travaux de l’AES les 26 et 27 novembre 2026 à Ouagadougou ?"
-     },
-     "t": "Les 26 et 27 novembre 2026 à Ouagadougou, les autorités de régulation de la commande publique du Burkina Faso et du Niger (ARCOP) et du Mali (ARMDS) ont travaillé à un mécanisme commun de coopération au sein de la Confédération des États du Sahel : harmonisation des règles, procédures numériques, prévention des fraudes et traitement des recours."
-    },
-    {
-     "h": "Espagne : la droite remporte les législatives",
-     "q": "Quel parti est arrivé en tête des élections générales espagnoles du 29 novembre 2026 ? (Le Parti populaire d’Alberto Núñez Feijóo)",
-     "qcm": {
-      "a": "B",
-      "e": "Le Congrès compte 350 députés : la majorité absolue est de 176 sièges, dépassée ensemble par le PP et Vox.",
-      "o": [
-       "151",
-       "176",
-       "201",
-       "226"
-      ],
-      "q": "Combien de sièges faut-il pour la majorité absolue au Congrès des députés espagnol, renouvelé le 29 novembre 2026 ?"
-     },
-     "t": "Aux élections générales anticipées du dimanche 29 novembre 2026, le Parti populaire (PP) d’Alberto Núñez Feijóo est arrivé en tête ; avec Vox (Santiago Abascal), il dépasse la majorité absolue de 176 sièges sur 350 au Congrès des députés. Le Premier ministre socialiste sortant Pedro Sánchez (PSOE) a reconnu sa défaite."
-    },
-    {
-     "h": "Guinée : premières élections régionales",
-     "q": "Qui étaient les électeurs des premières élections régionales de Guinée, le 29 novembre 2026 ? (Les conseillers communaux)",
-     "qcm": {
-      "a": "BC",
-      "e": "Scrutin indirect réservé aux conseillers communaux ; conseillers régionaux et communaux éliront les deux tiers des sénateurs le 20 décembre 2026.",
-      "o": [
-       "Le scrutin était au suffrage universel direct",
-       "Les électeurs étaient les conseillers communaux",
-       "Elles préparent l’élection des sénateurs prévue le 20 décembre 2026",
-       "Elles ont été reportées à 2028"
-      ],
-      "q": "Le 29 novembre 2026, la Guinée a tenu ses premières élections régionales. Quelles affirmations sont exactes ?"
-     },
-     "t": "Le dimanche 29 novembre 2026, la Guinée a organisé ses premières élections des conseillers régionaux, au suffrage indirect : ce sont les conseillers communaux élus le 31 mai 2026 qui votent. Les conseillers régionaux et communaux éliront à leur tour, le 20 décembre 2026, les deux tiers des membres du Sénat créé par la Constitution de septembre 2025."
-    },
-    {
-     "h": "TIDM : l’Argentine déboutée sur le projet Sea Lion",
-     "q": "Quelle juridiction a rejeté le 28 novembre 2026 la demande argentine contre le projet pétrolier Sea Lion près des Malouines ? (Le Tribunal international du droit de la mer)",
-     "qcm": {
-      "a": "D",
-      "e": "Le TIDM, créé par la Convention des Nations unies sur le droit de la mer (Montego Bay, 1982), siège à Hambourg (Allemagne).",
-      "o": [
-       "La Haye",
-       "Genève",
-       "New York",
-       "Hambourg"
-      ],
-      "q": "Le Tribunal international du droit de la mer (TIDM), qui s’est prononcé le 28 novembre 2026 sur le projet Sea Lion près des Malouines, a son siège à :"
-     },
-     "t": "Le samedi 28 novembre 2026, le Tribunal international du droit de la mer (TIDM) a rejeté la demande de l’Argentine visant à suspendre le projet pétrolier Sea Lion, au nord des îles Malouines (Falkland), estimant que l’affaire ne pouvait être dissociée du différend de souveraineté sur l’archipel."
-    },
-    {
-     "h": "Lewis Pugh traverse le détroit d’Ormuz à la nage",
-     "q": "Quel détroit Lewis Pugh a-t-il traversé à la nage, selon ONU Info du 28 novembre 2026 ? (Le détroit d’Ormuz)",
-     "qcm": {
-      "a": "A",
-      "e": "Le détroit d’Ormuz sépare l’Iran de la péninsule arabique (Oman, Émirats) et relie le golfe Persique au golfe d’Oman.",
-      "o": [
-       "golfe d’Oman",
-       "golfe d’Aden",
-       "golfe de Guinée",
-       "golfe du Mexique"
-      ],
-      "q": "Le détroit d’Ormuz, traversé à la nage par Lewis Pugh (ONU Info, 28 novembre 2026), relie le golfe Persique au :"
-     },
-     "t": "Selon ONU Info (28 novembre 2026), le nageur britannique Lewis Pugh, Patron des océans de l’ONU, a parcouru à la nage 15 km du détroit d’Ormuz en trois jours, pour alerter sur les dégâts environnementaux du conflit au Moyen-Orient."
     }
    ]
   }
