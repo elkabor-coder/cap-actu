@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "days": [
+  {
+   "date": "2026-12-15",
+   "label": "mardi 15 décembre 2026",
+   "title": "Reprise de la saison faunique, l’AES reçoit l’Iran et l’ONU salue Guterres",
+   "items": [
+    {
+     "h": "Faune : la saison de chasse et de vision relancée",
+     "t": "Le lundi 14 décembre 2026, au ranch de gibier de Nazinga (commune de Pô, province du Nahouri), le ministre d’État, ministre de la Guerre et de la Défense patriotique, le Général de division Célestin Simporé, représentant le Premier ministre, a lancé la campagne d’exploitation faunique 2026-2027, interrompue depuis près de cinq ans pour raisons de sécurité. Couvrant le complexe Pô-Nazinga-Sissili, elle comprend la chasse sportive, la capture d’animaux et le tourisme de vision, jusqu’au 31 mai 2027.",
+     "q": "Jusqu’à quelle date court la campagne d’exploitation faunique 2026-2027 lancée le 14 décembre 2026 ? (le 31 mai 2027)",
+     "qcm": {
+      "q": "Dans quel site la campagne d’exploitation faunique 2026-2027 a-t-elle été officiellement lancée le 14 décembre 2026 ?",
+      "o": [
+       "Le Parc national du W",
+       "Le ranch de gibier de Nazinga",
+       "Le Parc national d’Arly",
+       "La forêt classée de Dindéresso"
+      ],
+      "a": "B",
+      "e": "La cérémonie de lancement s’est tenue au ranch de gibier de Nazinga, dans la province du Nahouri, au cœur du complexe d’aires protégées Pô-Nazinga-Sissili."
+     }
+    },
+    {
+     "h": "FAO : visite officielle de Qu Dongyu au Burkina",
+     "t": "Le directeur général de l’Organisation des Nations unies pour l’alimentation et l’agriculture (FAO), Qu Dongyu, a effectué une visite officielle au Burkina Faso du 12 au 15 décembre 2026 ; le dimanche 13 décembre, il a visité à Loumbila le Centre de promotion de l’aviculture et de multiplication des animaux performants (CPAMAP) et la ferme piscicole Speed Fish Farm, et salué les efforts du pays pour la sécurité alimentaire.",
+     "q": "Qui est le directeur général de la FAO en visite au Burkina du 12 au 15 décembre 2026 ? (Qu Dongyu)",
+     "qcm": {
+      "q": "Concernant la FAO, dont le directeur général a visité le Burkina du 12 au 15 décembre 2026, quelles affirmations sont exactes ?",
+      "o": [
+       "Son directeur général est Qu Dongyu",
+       "Son siège est à Genève",
+       "Son siège est à Rome",
+       "Elle est dirigée par António Guterres"
+      ],
+      "a": "AC",
+      "e": "La FAO, institution spécialisée de l’ONU pour l’alimentation et l’agriculture, a son siège à Rome (Italie) et est dirigée par le Chinois Qu Dongyu ; António Guterres est le Secrétaire général de l’ONU."
+     }
+    },
+    {
+     "h": "Niamey : première réunion ministérielle AES-Iran",
+     "t": "Le lundi 14 décembre 2026 à Niamey s’est tenue la première réunion de consultations entre les ministres des Affaires étrangères de la Confédération des États du Sahel (Burkina Faso, Mali, Niger) et l’Iran, représenté par son ministre Abbas Araghchi, sous la conduite du ministre burkinabè Karamoko Jean-Marie Traoré, président du Conseil des ministres de l’AES. Le communiqué conjoint prévoit un comité technique de suivi et une 2e réunion à Téhéran en 2027.",
+     "q": "Quel ministre iranien des Affaires étrangères a pris part à la réunion AES-Iran du 14 décembre 2026 à Niamey ? (Abbas Araghchi)",
+     "qcm": {
+      "q": "Selon le communiqué conjoint de la réunion du 14 décembre 2026 à Niamey, où se tiendra la 2e réunion des ministres des Affaires étrangères AES-Iran en 2027 ?",
+      "o": [
+       "Ouagadougou",
+       "Bamako",
+       "Niamey",
+       "Téhéran"
+      ],
+      "a": "D",
+      "e": "Les ministres de l’AES et leur homologue iranien Abbas Araghchi ont convenu de tenir leur 2e réunion à Téhéran (Iran) en 2027, à une date fixée par voie diplomatique."
+     }
+    },
+    {
+     "h": "Fêtes de fin d’année : opération de sécurisation",
+     "t": "Annoncée le mardi 8 décembre 2026 par le ministre de la Sécurité, Mahamadou Sana, lors de la montée des couleurs à son ministère, une vaste campagne de sécurisation du territoire national se déroule du 15 décembre 2026 au 15 janvier 2027, avec un appel au respect du Code de la route.",
+     "q": "Quel ministre a annoncé l’opération de sécurisation des fêtes de fin d’année 2026 ? (Mahamadou Sana, ministre de la Sécurité)",
+     "qcm": {
+      "q": "Quelle est la période de la vaste opération de sécurisation des fêtes de fin d’année annoncée par le ministère de la Sécurité du Burkina Faso ?",
+      "o": [
+       "Du 1er au 31 décembre 2026",
+       "Du 11 décembre 2026 au 11 janvier 2027",
+       "Du 15 décembre 2026 au 15 janvier 2027",
+       "Du 20 décembre 2026 au 5 janvier 2027"
+      ],
+      "a": "C",
+      "e": "Le ministre de la Sécurité, Mahamadou Sana, a annoncé une campagne de sécurisation du territoire national du 15 décembre 2026 au 15 janvier 2027."
+     }
+    },
+    {
+     "h": "G20 : le sommet de Miami sans l’Afrique du Sud",
+     "t": "Les 14 et 15 décembre 2026, le 21e sommet des chefs d’État et de gouvernement du G20 se tient au Trump National Doral, à Doral près de Miami (Floride), sous la présidence de Donald Trump : c’est le premier sommet du G20 accueilli par les États-Unis depuis 17 ans. L’Afrique du Sud, hôte du sommet de 2025 à Johannesburg, n’a pas été invitée ; l’Union africaine y est représentée par son président, le Burundais Évariste Ndayishimiye.",
+     "q": "Dans quel État américain se tient le sommet du G20 des 14 et 15 décembre 2026 ? (la Floride, à Doral près de Miami)",
+     "qcm": {
+      "q": "Quel pays membre du G20 n’a pas été invité par les États-Unis au sommet de Miami des 14 et 15 décembre 2026 ?",
+      "o": [
+       "L’Afrique du Sud",
+       "Le Brésil",
+       "L’Inde",
+       "L’Argentine"
+      ],
+      "a": "A",
+      "e": "Donald Trump avait annoncé dès novembre 2025 que l’Afrique du Sud, qui avait accueilli le sommet du G20 de 2025 à Johannesburg, ne serait pas invitée en 2026."
+     }
+    },
+    {
+     "h": "ONU : l’Assemblée générale rend hommage à Guterres",
+     "t": "Le lundi 14 décembre 2026 à New York, l’Assemblée générale des Nations unies, présidée par Khalilur Rahman, a adopté par acclamation une résolution saluant les dix années d’António Guterres à la tête de l’ONU ; son second mandat de Secrétaire général s’achève le 31 décembre 2026 et son successeur, dont la sélection est encore en cours, doit entrer en fonction le 1er janvier 2027.",
+     "q": "À quelle date s’achève le mandat d’António Guterres comme Secrétaire général de l’ONU ? (le 31 décembre 2026)",
+     "qcm": {
+      "q": "Quelles affirmations sur António Guterres, salué par l’Assemblée générale de l’ONU le 14 décembre 2026, sont exactes ?",
+      "o": [
+       "Il est de nationalité espagnole",
+       "Son mandat de Secrétaire général s’achève le 31 décembre 2026",
+       "Il a effectué trois mandats à la tête de l’ONU",
+       "Il est de nationalité portugaise"
+      ],
+      "a": "BD",
+      "e": "Le Portugais António Guterres, Secrétaire général depuis le 1er janvier 2017, termine le 31 décembre 2026 son second mandat de cinq ans, soit dix ans à la tête de l’ONU."
+     }
+    },
+    {
+     "h": "Soudan du Sud : premières élections en février 2027",
+     "t": "Selon ONU Info du 14 décembre 2026, le Soudan du Sud doit organiser les 11 et 12 février 2027 ses premières élections générales depuis son indépendance en 2011 ; ce scrutin, initialement prévu le 22 décembre 2026, a été reporté, et l’ONU appelle à un dialogue inclusif d’ici là.",
+     "q": "Quelles sont les dates des premières élections générales du Soudan du Sud ? (les 11 et 12 février 2027)",
+     "qcm": {
+      "q": "Le Soudan du Sud, qui prépare ses premières élections générales pour février 2027, a accédé à l’indépendance en quelle année ?",
+      "o": [
+       "2005",
+       "2008",
+       "2011",
+       "2014"
+      ],
+      "a": "C",
+      "e": "Le Soudan du Sud est devenu indépendant le 9 juillet 2011, ce qui en fait le plus jeune État d’Afrique ; ses premières élections générales sont prévues les 11 et 12 février 2027."
+     }
+    },
+    {
+     "h": "Bénin : premier message de Wadagni sur l’état de la Nation",
+     "t": "Le lundi 14 décembre 2026, à l’Assemblée nationale à Porto-Novo, le président béninois Romuald Wadagni, investi le 24 mai 2026, a prononcé son premier message sur l’état de la Nation devant les députés, promettant qu’à l’issue de son septennat le Bénin ne connaîtra plus de coupures d’électricité.",
+     "q": "Quelle est la durée du mandat présidentiel de Romuald Wadagni, investi le 24 mai 2026 ? (7 ans, un septennat)",
+     "qcm": {
+      "q": "Dans quelle ville siège l’Assemblée nationale du Bénin, devant laquelle Romuald Wadagni a prononcé son premier message sur l’état de la Nation le 14 décembre 2026 ?",
+      "o": [
+       "Cotonou",
+       "Porto-Novo",
+       "Parakou",
+       "Abomey"
+      ],
+      "a": "B",
+      "e": "Porto-Novo est la capitale officielle du Bénin et le siège de l’Assemblée nationale, même si Cotonou est la capitale économique et le siège du gouvernement."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "label": "lundi 14 décembre 2026",
@@ -8,131 +143,131 @@
    "items": [
     {
      "h": "Affaire Norbert Zongo : procès attendu début 2027",
-     "t": "Dans un communiqué du dimanche 13 décembre 2026, jour du 28e anniversaire du drame de Sapouy (13 décembre 1998), le Procureur du Faso près le TGI Ouaga I a annoncé que le procès de l’affaire Norbert Zongo se tiendra au plus tard au premier trimestre 2027 devant la chambre criminelle du TGI Ouaga I, la Cour de cassation ayant déclaré irrecevable, le 4 décembre 2026, le pourvoi de deux accusés.",
      "q": "Devant quelle juridiction le procès de l’affaire Norbert Zongo doit-il se tenir au plus tard au premier trimestre 2027 ? (la chambre criminelle du Tribunal de grande instance Ouaga I)",
      "qcm": {
-      "q": "Selon le communiqué du Procureur du Faso du 13 décembre 2026, devant quelle juridiction le procès de l’affaire Norbert Zongo doit-il se tenir ?",
+      "a": "C",
+      "e": "Le procès doit se tenir au plus tard au premier trimestre 2027 devant la chambre criminelle du Tribunal de grande instance Ouaga I, après le rejet du pourvoi par la Cour de cassation le 4 décembre 2026.",
       "o": [
        "La Haute Cour de justice",
        "Le Tribunal militaire de Ouagadougou",
        "La chambre criminelle du TGI Ouaga I",
        "La Cour de justice de la CEDEAO"
       ],
-      "a": "C",
-      "e": "Le procès doit se tenir au plus tard au premier trimestre 2027 devant la chambre criminelle du Tribunal de grande instance Ouaga I, après le rejet du pourvoi par la Cour de cassation le 4 décembre 2026."
-     }
+      "q": "Selon le communiqué du Procureur du Faso du 13 décembre 2026, devant quelle juridiction le procès de l’affaire Norbert Zongo doit-il se tenir ?"
+     },
+     "t": "Dans un communiqué du dimanche 13 décembre 2026, jour du 28e anniversaire du drame de Sapouy (13 décembre 1998), le Procureur du Faso près le TGI Ouaga I a annoncé que le procès de l’affaire Norbert Zongo se tiendra au plus tard au premier trimestre 2027 devant la chambre criminelle du TGI Ouaga I, la Cour de cassation ayant déclaré irrecevable, le 4 décembre 2026, le pourvoi de deux accusés."
     },
     {
      "h": "Finances : excédent de 210,15 milliards FCFA",
-     "t": "Selon le rapport d’exécution des finances publiques examiné en Conseil des ministres le jeudi 3 décembre 2026, le Burkina Faso affichait au 30 septembre 2026 un excédent budgétaire global de 210,15 milliards FCFA, avec 3 072,77 milliards FCFA de ressources mobilisées, au-dessus de la prévision de 2 733,60 milliards.",
      "q": "Quel excédent budgétaire global le Burkina Faso affichait-il au 30 septembre 2026 ? (210,15 milliards FCFA)",
      "qcm": {
-      "q": "Quel était l’excédent budgétaire global du Burkina Faso au 30 septembre 2026, selon le rapport examiné en Conseil des ministres le 3 décembre 2026 ?",
+      "a": "A",
+      "e": "Le rapport fait état d’un excédent budgétaire global de 210,15 milliards FCFA à fin septembre 2026 ; 3 072,77 milliards FCFA correspond au total des ressources mobilisées.",
       "o": [
        "210,15 milliards FCFA",
        "3 072,77 milliards FCFA",
        "85,1 milliards FCFA",
        "596 milliards FCFA"
       ],
-      "a": "A",
-      "e": "Le rapport fait état d’un excédent budgétaire global de 210,15 milliards FCFA à fin septembre 2026 ; 3 072,77 milliards FCFA correspond au total des ressources mobilisées."
-     }
+      "q": "Quel était l’excédent budgétaire global du Burkina Faso au 30 septembre 2026, selon le rapport examiné en Conseil des ministres le 3 décembre 2026 ?"
+     },
+     "t": "Selon le rapport d’exécution des finances publiques examiné en Conseil des ministres le jeudi 3 décembre 2026, le Burkina Faso affichait au 30 septembre 2026 un excédent budgétaire global de 210,15 milliards FCFA, avec 3 072,77 milliards FCFA de ressources mobilisées, au-dessus de la prévision de 2 733,60 milliards."
     },
     {
      "h": "Pépites d’Entreprises 2026 : Tenimpagba Yonli Pépite d’or",
-     "t": "Le samedi 12 décembre 2026 à Ouagadougou, lors de la grande finale de la 7e édition de « Pépites d’Entreprises », organisée par la chaîne BF1, Tenimpagba Yonli (FAABO Service International, Fada N’Gourma) a remporté la Pépite d’or, dotée de 15 millions FCFA et d’une voiture, parmi 396 candidats au départ.",
      "q": "Qui a remporté la Pépite d’or de la 7e édition de Pépites d’Entreprises, le 12 décembre 2026 ? (Tenimpagba Yonli)",
      "qcm": {
-      "q": "Quelle chaîne de télévision organise le concours « Pépites d’Entreprises », dont la 7e édition s’est achevée le 12 décembre 2026 à Ouagadougou ?",
+      "a": "D",
+      "e": "« Pépites d’Entreprises » est organisé par BF1 ; la Pépite d’or 2026 est revenue à Tenimpagba Yonli, qui gagne 15 millions FCFA et une voiture.",
       "o": [
        "RTB Télé",
        "Burkina Info",
        "Savane TV",
        "BF1"
       ],
-      "a": "D",
-      "e": "« Pépites d’Entreprises » est organisé par BF1 ; la Pépite d’or 2026 est revenue à Tenimpagba Yonli, qui gagne 15 millions FCFA et une voiture."
-     }
+      "q": "Quelle chaîne de télévision organise le concours « Pépites d’Entreprises », dont la 7e édition s’est achevée le 12 décembre 2026 à Ouagadougou ?"
+     },
+     "t": "Le samedi 12 décembre 2026 à Ouagadougou, lors de la grande finale de la 7e édition de « Pépites d’Entreprises », organisée par la chaîne BF1, Tenimpagba Yonli (FAABO Service International, Fada N’Gourma) a remporté la Pépite d’or, dotée de 15 millions FCFA et d’une voiture, parmi 396 candidats au départ."
     },
     {
      "h": "Mali : le CNT adopte le cadre du budget 2027",
-     "t": "Le mercredi 9 décembre 2026, le Conseil national de la Transition (CNT) du Mali a adopté par 124 voix la première partie du projet de loi de finances 2027, qui prévoit 4 462,6 milliards FCFA de dépenses, 3 866,6 milliards de recettes et un déficit de 596 milliards ; la Défense et les Anciens combattants reçoivent 685,5 milliards FCFA.",
      "q": "Quel montant le budget 2027 du Mali prévoit-il pour le ministère de la Défense et des Anciens combattants ? (685,5 milliards FCFA)",
      "qcm": {
-      "q": "Parmi ces affirmations sur le projet de loi de finances 2027 du Mali (première partie adoptée le 9 décembre 2026), lesquelles sont exactes ?",
+      "a": "AC",
+      "e": "Le CNT a adopté la première partie par 124 voix ; le budget prévoit 4 462,6 milliards FCFA de dépenses, un déficit de 596 milliards et 685,5 milliards pour la Défense.",
       "o": [
        "Il a été adopté par le Conseil national de la Transition (CNT)",
        "Les dépenses dépassent 6 000 milliards FCFA",
        "La Défense et les Anciens combattants reçoivent 685,5 milliards FCFA",
        "Il est présenté en excédent budgétaire"
       ],
-      "a": "AC",
-      "e": "Le CNT a adopté la première partie par 124 voix ; le budget prévoit 4 462,6 milliards FCFA de dépenses, un déficit de 596 milliards et 685,5 milliards pour la Défense."
-     }
+      "q": "Parmi ces affirmations sur le projet de loi de finances 2027 du Mali (première partie adoptée le 9 décembre 2026), lesquelles sont exactes ?"
+     },
+     "t": "Le mercredi 9 décembre 2026, le Conseil national de la Transition (CNT) du Mali a adopté par 124 voix la première partie du projet de loi de finances 2027, qui prévoit 4 462,6 milliards FCFA de dépenses, 3 866,6 milliards de recettes et un déficit de 596 milliards ; la Défense et les Anciens combattants reçoivent 685,5 milliards FCFA."
     },
     {
      "h": "CEDEAO : les décisions du 70e sommet d’Abuja",
-     "t": "Le dimanche 13 décembre 2026 à Abuja (Nigeria), la 70e session ordinaire de la Conférence des chefs d’État de la CEDEAO, présidée par le Sénégalais Bassirou Diomaye Faye, a fixé à la mi-2027 l’opérationnalisation de la brigade antiterroriste, rappelé que la carte d’identité biométrique vaudra document de voyage dès le 1er janvier 2027, et visé un accord-cadre général avec l’AES d’ici la mi-2027.",
      "q": "À partir de quelle date la carte nationale d’identité biométrique CEDEAO doit-elle être reconnue comme document de voyage valide dans l’espace communautaire ? (1er janvier 2027)",
      "qcm": {
-      "q": "Lors du 70e sommet de la CEDEAO (Abuja, 13 décembre 2026), quelle échéance a été retenue pour un accord-cadre général entre la CEDEAO et la Confédération AES ?",
+      "a": "B",
+      "e": "Les chefs d’État ont entériné une feuille de route vers un accord-cadre général avec l’AES d’ici la mi-2027 et prolongé le mandat du négociateur en chef jusqu’au 30 juin 2027.",
       "o": [
        "Fin décembre 2026",
        "La mi-2027",
        "L’année 2030",
        "Le 1er janvier 2028"
       ],
-      "a": "B",
-      "e": "Les chefs d’État ont entériné une feuille de route vers un accord-cadre général avec l’AES d’ici la mi-2027 et prolongé le mandat du négociateur en chef jusqu’au 30 juin 2027."
-     }
+      "q": "Lors du 70e sommet de la CEDEAO (Abuja, 13 décembre 2026), quelle échéance a été retenue pour un accord-cadre général entre la CEDEAO et la Confédération AES ?"
+     },
+     "t": "Le dimanche 13 décembre 2026 à Abuja (Nigeria), la 70e session ordinaire de la Conférence des chefs d’État de la CEDEAO, présidée par le Sénégalais Bassirou Diomaye Faye, a fixé à la mi-2027 l’opérationnalisation de la brigade antiterroriste, rappelé que la carte d’identité biométrique vaudra document de voyage dès le 1er janvier 2027, et visé un accord-cadre général avec l’AES d’ici la mi-2027."
     },
     {
      "h": "Mondial U17 : l’Italie championne, le Sénégal en bronze",
-     "t": "Le dimanche 13 décembre 2026 à Doha (Qatar), l’Italie a battu l’Espagne 3-1 en finale de la Coupe du monde U17 de la FIFA et remporte son premier titre dans cette catégorie ; le Sénégal a pris la 3e place en battant la France 1-0, et son attaquant Séga Fall Mbodji (8 buts) a reçu le Soulier d’or.",
      "q": "Quel pays a remporté la Coupe du monde U17 2026 au Qatar ? (l’Italie, 3-1 contre l’Espagne)",
      "qcm": {
-      "q": "Quel pays a remporté la Coupe du monde U17 de la FIFA, le 13 décembre 2026 à Doha ?",
+      "a": "D",
+      "e": "L’Italie a battu l’Espagne 3-1 en finale pour son premier titre mondial U17 ; le Sénégal a terminé 3e après sa victoire 1-0 sur la France.",
       "o": [
        "Le Sénégal",
        "L’Espagne",
        "La France",
        "L’Italie"
       ],
-      "a": "D",
-      "e": "L’Italie a battu l’Espagne 3-1 en finale pour son premier titre mondial U17 ; le Sénégal a terminé 3e après sa victoire 1-0 sur la France."
-     }
+      "q": "Quel pays a remporté la Coupe du monde U17 de la FIFA, le 13 décembre 2026 à Doha ?"
+     },
+     "t": "Le dimanche 13 décembre 2026 à Doha (Qatar), l’Italie a battu l’Espagne 3-1 en finale de la Coupe du monde U17 de la FIFA et remporte son premier titre dans cette catégorie ; le Sénégal a pris la 3e place en battant la France 1-0, et son attaquant Séga Fall Mbodji (8 buts) a reçu le Soulier d’or."
     },
     {
      "h": "Belgique : le gouvernement De Wever démissionne",
-     "t": "Le samedi 12 décembre 2026, le roi Philippe a accepté la démission du Premier ministre belge Bart De Wever et de son gouvernement, après l’échec des négociations sur le budget 2027 au sein de la coalition « Arizona » (N-VA, MR, Les Engagés, Vooruit, CD&V) ; le gouvernement est chargé d’expédier les affaires courantes.",
      "q": "Quel Premier ministre belge a vu sa démission acceptée par le roi Philippe le 12 décembre 2026 ? (Bart De Wever)",
      "qcm": {
-      "q": "Qui était le Premier ministre de Belgique dont la démission a été acceptée par le roi Philippe le 12 décembre 2026 ?",
+      "a": "A",
+      "e": "Bart De Wever (N-VA), Premier ministre depuis février 2025, a démissionné après l’échec des négociations budgétaires ; Maxime Prévot est vice-Premier ministre.",
       "o": [
        "Bart De Wever",
        "Alexander De Croo",
        "Charles Michel",
        "Maxime Prévot"
       ],
-      "a": "A",
-      "e": "Bart De Wever (N-VA), Premier ministre depuis février 2025, a démissionné après l’échec des négociations budgétaires ; Maxime Prévot est vice-Premier ministre."
-     }
+      "q": "Qui était le Premier ministre de Belgique dont la démission a été acceptée par le roi Philippe le 12 décembre 2026 ?"
+     },
+     "t": "Le samedi 12 décembre 2026, le roi Philippe a accepté la démission du Premier ministre belge Bart De Wever et de son gouvernement, après l’échec des négociations sur le budget 2027 au sein de la coalition « Arizona » (N-VA, MR, Les Engagés, Vooruit, CD&V) ; le gouvernement est chargé d’expédier les affaires courantes."
     },
     {
      "h": "Canada-Inde : accord de libre-échange conclu",
-     "t": "Le samedi 12 décembre 2026 à Ottawa, le Premier ministre canadien Mark Carney et le Premier ministre indien Narendra Modi ont annoncé la conclusion des négociations d’un accord de libre-échange qui supprime ou réduit les droits de douane sur plus de 95 % des échanges, avec l’objectif de porter le commerce bilatéral à 49 milliards de dollars d’ici 2030.",
      "q": "Avec quel pays le Canada a-t-il conclu un accord de libre-échange le 12 décembre 2026 à Ottawa ? (l’Inde)",
      "qcm": {
-      "q": "Sur quelle part des échanges l’accord de libre-échange Canada-Inde conclu le 12 décembre 2026 supprime-t-il ou réduit-il les droits de douane ?",
+      "a": "C",
+      "e": "Selon l’annonce de Mark Carney et Narendra Modi à Ottawa, l’accord réduit ou supprime les droits de douane sur plus de 95 % des échanges bilatéraux.",
       "o": [
        "Environ 50 %",
        "Environ 75 %",
        "Plus de 95 %",
        "Seulement les produits agricoles"
       ],
-      "a": "C",
-      "e": "Selon l’annonce de Mark Carney et Narendra Modi à Ottawa, l’accord réduit ou supprime les droits de douane sur plus de 95 % des échanges bilatéraux."
-     }
+      "q": "Sur quelle part des échanges l’accord de libre-échange Canada-Inde conclu le 12 décembre 2026 supprime-t-il ou réduit-il les droits de douane ?"
+     },
+     "t": "Le samedi 12 décembre 2026 à Ottawa, le Premier ministre canadien Mark Carney et le Premier ministre indien Narendra Modi ont annoncé la conclusion des négociations d’un accord de libre-échange qui supprime ou réduit les droits de douane sur plus de 95 % des échanges, avec l’objectif de porter le commerce bilatéral à 49 milliards de dollars d’ici 2030."
     }
    ]
   },
@@ -2073,173 +2208,6 @@
       "q": "Le 1er décembre 2026, Kim Jong-un est arrivé à Pékin pour une visite d’État. Quel dirigeant doit-il y rencontrer ?"
      },
      "t": "Le dirigeant nord-coréen Kim Jong-un est arrivé à Pékin le mardi 1er décembre 2026 à bord de son train blindé, pour une visite d’État en Chine annoncée la veille par le ministère chinois des Affaires étrangères. Il doit s’entretenir avec le président Xi Jinping des relations bilatérales."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "label": "mardi 1er décembre 2026",
-   "title": "Parenté à plaisanterie à l’UNESCO, promotion « Relance » et procès Duterte",
-   "items": [
-    {
-     "h": "Parenté à plaisanterie : dossier AES examiné par l’UNESCO",
-     "q": "Dans quelle ville chinoise se tient la 21e session du Comité du patrimoine culturel immatériel de l’UNESCO (30 novembre – 5 décembre 2026) ? (Xiamen)",
-     "qcm": {
-      "a": "B",
-      "e": "La candidature commune des trois pays de l’AES porte sur les pratiques et expressions liées à la parenté et l’alliance à plaisanterie, examinée le 2 décembre 2026.",
-      "o": [
-       "Le Fespaco",
-       "La parenté et l’alliance à plaisanterie",
-       "Le Faso Danfani",
-       "La Semaine nationale de la culture"
-      ],
-      "q": "Quelle pratique le Burkina Faso, le Mali et le Niger présentent-ils ensemble à l’UNESCO lors de la 21e session du Comité du patrimoine immatériel (Xiamen, 2026) ?"
-     },
-     "t": "La 21e session du Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel de l’UNESCO se tient du 30 novembre au 5 décembre 2026 à Xiamen (Chine), sous la présidence du vice-ministre chinois Gao Zheng. Le mercredi 2 décembre 2026, elle examine la candidature commune du Burkina Faso, du Mali et du Niger pour les « pratiques et expressions liées à la parenté et l’alliance à plaisanterie », défendue par le ministre Pingdwendé Gilbert Ouédraogo."
-    },
-    {
-     "h": "IFPB : 943 lauréats pour la promotion « Relance »",
-     "q": "Quel nom porte la 2e promotion de l’Institut des finances publiques du Burkina, sortie le 28 novembre 2026 ? (Relance)",
-     "qcm": {
-      "a": "D",
-      "e": "La 2e promotion de l’IFPB, baptisée « Relance », compte 943 lauréats répartis entre les cycles A, B et C.",
-      "o": [
-       "700",
-       "877",
-       "1 200",
-       "943"
-      ],
-      "q": "Combien de lauréats compte la promotion « Relance » de l’IFPB, sortie le 28 novembre 2026 ?"
-     },
-     "t": "Le samedi 28 novembre 2026 à Ouagadougou, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a présidé la sortie de la 2e promotion de l’Institut des finances publiques du Burkina (IFPB), baptisée « Relance » : 943 lauréats (391 du cycle A, 300 du cycle B, 252 du cycle C). Le directeur général de l’IFPB est Barthélemy Dabré."
-    },
-    {
-     "h": "VIH : campagne nationale de dépistage jusqu’au 8 décembre",
-     "q": "Quelle est la prévalence du VIH au Burkina Faso citée lors de la campagne de dépistage de novembre-décembre 2026 ? (0,5 %)",
-     "qcm": {
-      "a": "AC",
-      "e": "La campagne, ouverte à tous, court du 26 novembre au 8 décembre 2026, vise 150 000 personnes et associe dépistage du VIH et de la syphilis.",
-      "o": [
-       "Elle dure jusqu’au 8 décembre 2026",
-       "Elle vise 1,5 million de personnes",
-       "Elle couple le dépistage du VIH et de la syphilis",
-       "Elle est réservée aux femmes enceintes"
-      ],
-      "q": "Quelles affirmations sur la campagne de dépistage lancée au Burkina le 26 novembre 2026 sont exactes ?"
-     },
-     "t": "Le ministère de la Santé a lancé le 26 novembre 2026 une campagne nationale de conseil et de dépistage volontaire du VIH, couplée au dépistage de la syphilis, jusqu’au 8 décembre 2026, avec un objectif de 150 000 personnes. Le Burkina compte environ 90 000 personnes vivant avec le VIH et une prévalence de 0,5 %."
-    },
-    {
-     "h": "Diaspora : 1re session du conseil de la SNGD",
-     "q": "Quelle période couvre la Stratégie nationale de gestion de la diaspora (SNGD) du Burkina ? (2025-2029)",
-     "qcm": {
-      "a": "A",
-      "e": "La SNGD, adoptée en avril 2025, couvre la période 2025-2029.",
-      "o": [
-       "2025-2029",
-       "2023-2027",
-       "2026-2030",
-       "2024-2028"
-      ],
-      "q": "Quelle est la période couverte par la Stratégie nationale de gestion de la diaspora (SNGD), dont le conseil de supervision s’est réuni le 30 novembre 2026 ?"
-     },
-     "t": "Le lundi 30 novembre 2026 à Ouagadougou, le ministère des Affaires étrangères a tenu la première session du conseil d’orientation et de supervision de la Stratégie nationale de gestion de la diaspora (SNGD) 2025-2029, adoptée en avril 2025. Plus de 15,8 milliards de F CFA sont à mobiliser sur trois ans."
-    },
-    {
-     "h": "50 ans de la mission médicale chinoise",
-     "q": "En quelle année la première mission médicale chinoise est-elle arrivée au Burkina ? (1976)",
-     "qcm": {
-      "a": "C",
-      "e": "La première mission médicale chinoise est arrivée en 1976, d’où le cinquantenaire célébré en 2026.",
-      "o": [
-       "1960",
-       "1983",
-       "1976",
-       "1994"
-      ],
-      "q": "En quelle année la première mission médicale chinoise est-elle arrivée sur le territoire burkinabè ?"
-     },
-     "t": "Dans une tribune publiée le 30 novembre 2026 par Sidwaya, l’ambassadeur de Chine au Burkina, Deyong Zhao, a rappelé les 50 ans de la mission médicale chinoise, arrivée pour la première fois au Burkina en 1976 : plus de 100 000 patients pris en charge et plus de 5 000 interventions chirurgicales. La Chine a aussi construit l’hôpital de l’amitié de Koudougou (1988)."
-    },
-    {
-     "h": "Niger : mesures contre trois sociétés pétrolières",
-     "q": "Quelle société exploite l’oléoduc d’exportation du pétrole nigérien vers le Bénin ? (WAPCO)",
-     "qcm": {
-      "a": "AC",
-      "e": "Les mesures visent CNPC-NP, la SORAZ et WAPCO ; Orano (uranium) et TotalEnergies n’étaient pas concernés.",
-      "o": [
-       "CNPC-NP",
-       "Orano",
-       "SORAZ",
-       "TotalEnergies"
-      ],
-      "q": "Parmi ces sociétés, lesquelles ont été visées par les mesures annoncées par le Niger le 28 novembre 2026 ?"
-     },
-     "t": "Le samedi 28 novembre 2026, les autorités du Niger ont annoncé des mesures contre trois sociétés pétrolières liées au groupe chinois CNPC — CNPC-NP, la Société de raffinage de Zinder (SORAZ) et WAPCO, exploitant de l’oléoduc Niger-Bénin — qu’elles accusent de ne pas respecter le protocole de partenariat signé le 18 mai 2026."
-    },
-    {
-     "h": "Journée mondiale de lutte contre le sida",
-     "q": "Depuis quelle année la Journée mondiale de lutte contre le sida est-elle célébrée le 1er décembre ? (1988)",
-     "qcm": {
-      "a": "B",
-      "e": "En 2025, on compte environ 1,2 million de nouvelles infections ; 570 000 correspond aux décès et 32,1 millions aux personnes sous traitement.",
-      "o": [
-       "Environ 570 000",
-       "Environ 1,2 million",
-       "Environ 9 millions",
-       "Environ 32,1 millions"
-      ],
-      "q": "Combien de nouvelles infections à VIH l’ONUSIDA a-t-il recensées dans le monde en 2025 ?"
-     },
-     "t": "Ce mardi 1er décembre 2026, la Journée mondiale de lutte contre le sida, célébrée depuis 1988, a pour thème « Mettre fin au sida commence par la garantie de l’accès ». Selon l’ONUSIDA, qui fête ses 30 ans, le monde a enregistré en 2025 environ 1,2 million de nouvelles infections et 570 000 décès liés au sida, et 32,1 millions de personnes étaient sous traitement."
-    },
-    {
-     "h": "CPI : ouverture du procès de Rodrigo Duterte",
-     "q": "Devant quelle juridiction le procès de l’ex-président philippin Rodrigo Duterte s’est-il ouvert le 30 novembre 2026 ? (la Cour pénale internationale, à La Haye)",
-     "qcm": {
-      "a": "B",
-      "e": "Rodrigo Duterte est poursuivi pour crimes contre l’humanité liés à sa campagne antidrogue ; il a plaidé non coupable.",
-      "o": [
-       "De génocide",
-       "De crimes contre l’humanité",
-       "De crime d’agression",
-       "De corruption"
-      ],
-      "q": "De quoi l’ancien président philippin Rodrigo Duterte est-il accusé devant la CPI, dont le procès s’est ouvert le 30 novembre 2026 ?"
-     },
-     "t": "Le lundi 30 novembre 2026, le procès de l’ancien président philippin Rodrigo Duterte s’est ouvert devant la Cour pénale internationale (CPI) à La Haye (Pays-Bas). Poursuivi pour crimes contre l’humanité liés à sa « guerre contre la drogue », il a plaidé non coupable."
-    },
-    {
-     "h": "CEEAC : le retrait du Rwanda acté",
-     "q": "Quel pays a vu son retrait de la CEEAC acté lors du sommet de Sipopo du 27 novembre 2026 ? (le Rwanda)",
-     "qcm": {
-      "a": "D",
-      "e": "Le retrait du Rwanda, annoncé en juin 2025, a été acté lors du 27e sommet ordinaire de la CEEAC à Sipopo.",
-      "o": [
-       "Le Burundi",
-       "L’Angola",
-       "Le Cameroun",
-       "Le Rwanda"
-      ],
-      "q": "Quel État membre a vu son retrait de la CEEAC acté par les chefs d’État le 27 novembre 2026 ?"
-     },
-     "t": "Réunis le vendredi 27 novembre 2026 à Sipopo (Guinée équatoriale) pour le 27e sommet ordinaire de la Communauté économique des États de l’Afrique centrale (CEEAC), les chefs d’État ont acté le retrait du Rwanda, que Kigali avait annoncé en juin 2025."
-    },
-    {
-     "h": "F1 : Antonelli gagne au Qatar",
-     "q": "Qui a remporté le Grand Prix de F1 du Qatar le 29 novembre 2026 ? (Kimi Antonelli, Mercedes)",
-     "qcm": {
-      "a": "BC",
-      "e": "L’Italien Kimi Antonelli (Mercedes), plus jeune champion du monde de l’histoire, a gagné le GP du Qatar le 29 novembre 2026.",
-      "o": [
-       "Il pilote pour Ferrari",
-       "Il est devenu le plus jeune champion du monde de F1 en 2026",
-       "Il est de nationalité italienne",
-       "Il a terminé 2e du GP du Qatar 2026"
-      ],
-      "q": "Quelles affirmations sur Kimi Antonelli sont exactes ?"
-     },
-     "t": "Le dimanche 29 novembre 2026, l’Italien Kimi Antonelli (Mercedes), déjà sacré le 1er novembre au Mexique plus jeune champion du monde de l’histoire de la Formule 1, a remporté le Grand Prix du Qatar à Lusail, sa 10e victoire de la saison, devant son coéquipier George Russell."
     }
    ]
   }
