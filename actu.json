@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "days": [
+  {
+   "date": "2026-12-17",
+   "label": "jeudi 17 décembre 2026",
+   "title": "Centre de cancérologie à Tengandogo, préparatifs de l’An III de l’AES et accord UE-Inde",
+   "items": [
+    {
+     "h": "Santé : un centre de cancérologie avec cyclotron à Tengandogo",
+     "t": "Le mercredi 16 décembre 2026, le Président du Faso, le capitaine Ibrahim Traoré, a inauguré le centre de cancérologie du CHU de Tengandogo à Ouagadougou, d’un coût de 57 milliards FCFA. Il comprend un service de radiothérapie et un service de médecine nucléaire doté d’un cyclotron, d’un PET-Scan (TEP-Scan) et d’un SPECT-Scan ; selon la Présidence, le Burkina est le premier pays d’Afrique francophone à disposer d’un cyclotron fonctionnel.",
+     "q": "Quel est le coût du centre de cancérologie du CHU de Tengandogo inauguré le 16 décembre 2026 ? (57 milliards FCFA)",
+     "qcm": {
+      "q": "Dans quel hôpital se trouve le centre de cancérologie avec cyclotron inauguré le 16 décembre 2026 à Ouagadougou ?",
+      "o": [
+       "CHU Yalgado Ouédraogo",
+       "CHU Sourô Sanou",
+       "CHU de Bogodogo",
+       "CHU de Tengandogo"
+      ],
+      "a": "D",
+      "e": "Le centre de cancérologie (57 milliards FCFA) a été inauguré au CHU de Tengandogo, à Ouagadougou ; le CHU Sourô Sanou se trouve à Bobo-Dioulasso."
+     }
+    },
+    {
+     "h": "AES : Ouagadougou prépare l’An III de la Confédération",
+     "t": "Du mercredi 16 au vendredi 18 décembre 2026, les hauts fonctionnaires du Burkina Faso, du Mali et du Niger sont réunis à Ouagadougou, sous la présidence du ministre burkinabè des Affaires étrangères Karamoko Jean Marie Traoré, pour évaluer la feuille de route de l’An II de la Confédération des États du Sahel (AES) et préparer celle de l’An III. Leurs conclusions iront au Conseil des ministres confédéral, puis au Collège des chefs d’État, dont la 3e session ordinaire se tiendra à Ouagadougou.",
+     "q": "Qui a présidé l’ouverture de la réunion préparatoire de l’An III de l’AES le 16 décembre 2026 à Ouagadougou ? (Karamoko Jean Marie Traoré, ministre des Affaires étrangères du Burkina)",
+     "qcm": {
+      "q": "Dans quelle ville a été signé, le 6 juillet 2024, le traité fondateur de la Confédération des États du Sahel ?",
+      "o": [
+       "Ouagadougou",
+       "Bamako",
+       "Niamey",
+       "Dori"
+      ],
+      "a": "C",
+      "e": "Le traité instituant la Confédération AES a été signé à Niamey (Niger) le 6 juillet 2024 ; Ouagadougou accueille cette année les travaux préparatoires de l’An III."
+     }
+    },
+    {
+     "h": "Burkina–États-Unis : un dialogue sur la sécurité lancé",
+     "t": "Le lundi 14 décembre 2026 à Ouagadougou s’est tenue la première réunion de cadrage d’un dialogue entre le Burkina Faso et les États-Unis, coprésidée par Hermann Yirigouin Toé, secrétaire général du ministère des Affaires étrangères, et Joann Lockard, ambassadrice des États-Unis au Burkina. Trois axes ont été retenus : sécurité et souveraineté ; prospérité économique et résilience ; éducation et capital humain.",
+     "q": "Combien d’axes compte le dialogue Burkina–États-Unis lancé le 14 décembre 2026 ? (3 : sécurité et souveraineté ; prospérité économique et résilience ; éducation et capital humain)",
+     "qcm": {
+      "q": "Qui ont coprésidé la réunion de cadrage du dialogue Burkina–États-Unis du 14 décembre 2026 à Ouagadougou ?",
+      "o": [
+       "Hermann Yirigouin Toé",
+       "Joann Lockard",
+       "Mahamadou Sana",
+       "Edasso Rodrigue Bayala"
+      ],
+      "a": "AB",
+      "e": "La réunion a été coprésidée par Hermann Yirigouin Toé, secrétaire général du ministère des Affaires étrangères, et Joann Lockard, ambassadrice des États-Unis ; Mahamadou Sana est ministre de la Sécurité et Edasso Rodrigue Bayala ministre de la Justice."
+     }
+    },
+    {
+     "h": "IA souveraine : 40 experts retenus",
+     "t": "Le Burkina Faso a présenté le 14 décembre 2026 les 40 spécialistes retenus, parmi 152 candidatures venues de neuf pays, pour concevoir un modèle d’intelligence artificielle (modèle de langage) souverain ; ils sont répartis en cinq groupes de travail. Le projet est piloté par le ministère de la Transition digitale, des Postes et des Communications électroniques, dans le cadre de la stratégie nationale d’IA 2026-2030 estimée à 30 milliards FCFA.",
+     "q": "Combien de groupes de travail réunissent les experts du modèle d’IA souverain du Burkina ? (5)",
+     "qcm": {
+      "q": "Combien d’experts ont été retenus pour concevoir le modèle d’intelligence artificielle souverain du Burkina Faso, présentés le 14 décembre 2026 ?",
+      "o": [
+       "40",
+       "25",
+       "152",
+       "300"
+      ],
+      "a": "A",
+      "e": "40 experts ont été retenus sur 152 candidatures provenant de neuf pays."
+     }
+    },
+    {
+     "h": "UE-Inde : l’accord de libre-échange signé à Bruxelles",
+     "t": "Le mercredi 16 décembre 2026 à Bruxelles, l’Union européenne et l’Inde, représentée par le Premier ministre Narendra Modi, ont signé leur accord de libre-échange, conclu en janvier 2026 après près de 20 ans de négociations. Il crée une zone de près de 2 milliards d’habitants ; les échanges UE-Inde dépassent 180 milliards d’euros par an et l’entrée en vigueur est visée d’ici mi-2027.",
+     "q": "Où l’accord de libre-échange UE-Inde a-t-il été signé le 16 décembre 2026 ? (à Bruxelles, en Belgique)",
+     "qcm": {
+      "q": "Combien d’habitants environ la zone de libre-échange UE-Inde signée le 16 décembre 2026 réunit-elle ?",
+      "o": [
+       "500 millions",
+       "Près de 2 milliards",
+       "Près de 4 milliards",
+       "800 millions"
+      ],
+      "a": "B",
+      "e": "L’accord relie environ 450 millions d’Européens et plus de 1,4 milliard d’Indiens, soit près de 2 milliards de personnes."
+     }
+    },
+    {
+     "h": "ONU : dernière conférence de presse de Guterres",
+     "t": "Le mercredi 16 décembre 2026 à New York, António Guterres a tenu sa dernière conférence de presse de fin d’année comme Secrétaire général de l’ONU, fonction qu’il occupe depuis janvier 2017 et qui s’achève le 31 décembre 2026. À cette date, le Conseil de sécurité n’était toujours pas parvenu à s’entendre sur son successeur.",
+     "q": "À quelle date s’achève le mandat d’António Guterres à la tête de l’ONU ? (le 31 décembre 2026)",
+     "qcm": {
+      "q": "Quelles affirmations sur António Guterres sont exactes ?",
+      "o": [
+       "Il est de nationalité brésilienne",
+       "Il a été Premier ministre du Portugal",
+       "Son mandat de Secrétaire général s’achève le 31 décembre 2026",
+       "Il a pris ses fonctions à l’ONU en janvier 2012"
+      ],
+      "a": "BC",
+      "e": "Ancien Premier ministre portugais, Guterres dirige l’ONU depuis le 1er janvier 2017 et son mandat s’achève le 31 décembre 2026."
+     }
+    },
+    {
+     "h": "Conseil de sécurité : le Libéria à la présidence",
+     "t": "Le mercredi 16 décembre 2026, à l’initiative du Libéria, qui préside le Conseil de sécurité de l’ONU en décembre 2026, le Conseil a débattu de la paix durable au-delà des cessez-le-feu, avec notamment le président de la Commission de la CEDEAO, le général Birame Diop. Le Libéria a accueilli la MINUL, mission de l’ONU dont les derniers Casques bleus sont partis en mars 2018.",
+     "q": "En quelle année les derniers Casques bleus de la MINUL ont-ils quitté le Libéria ? (en 2018, en mars)",
+     "qcm": {
+      "q": "Quel pays africain préside le Conseil de sécurité de l’ONU en décembre 2026 ?",
+      "o": [
+       "Sénégal",
+       "Ghana",
+       "Sierra Leone",
+       "Libéria"
+      ],
+      "a": "D",
+      "e": "Le Libéria, membre non permanent du Conseil, en assure la présidence tournante en décembre 2026."
+     }
+    },
+    {
+     "h": "Maroc : une première ambassadrice en Israël",
+     "t": "Le lundi 14 décembre 2026, lors d’un Conseil des ministres présidé par le roi Mohammed VI au Palais royal de Rabat, la diplomate Zineb Bentahila, jusque-là numéro deux de l’ambassade du Maroc à Washington, a été nommée première ambassadrice du Maroc en Israël, parmi 17 ambassadeurs désignés. Le bureau de liaison marocain, ouvert en 2021, devient ainsi une ambassade.",
+     "q": "Qui est la première ambassadrice du Maroc en Israël, nommée le 14 décembre 2026 ? (Zineb Bentahila)",
+     "qcm": {
+      "q": "En quelle année le Maroc a-t-il rétabli ses relations avec Israël dans le cadre des accords d’Abraham ?",
+      "o": [
+       "2016",
+       "2018",
+       "2020",
+       "2023"
+      ],
+      "a": "C",
+      "e": "Le Maroc a rejoint les accords d’Abraham en 2020 ; un bureau de liaison a été ouvert en 2021, avant le passage au rang d’ambassade en 2026."
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "label": "mercredi 16 décembre 2026",
@@ -8,147 +143,147 @@
    "items": [
     {
      "h": "Santé : un CHRU de 500 lits lancé à Fada N’Gourma",
-     "t": "Le mardi 15 décembre 2026, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a posé la première pierre du Centre hospitalier universitaire régional (CHRU) de Fada N’Gourma (région du Goulmou) : 500 lits, près de 81 milliards FCFA financés pour l’essentiel sur ressources propres, travaux prévus sur 3 ans. C’est le premier des 9 CHRU (4 500 lits au total) décidés en Conseil des ministres le 20 novembre 2026.",
      "q": "Combien de CHRU le gouvernement a-t-il décidé de construire dans le programme lancé à Fada N’Gourma le 15 décembre 2026 ? (9 CHRU, pour 4 500 lits)",
      "qcm": {
-      "q": "Quelle est la capacité du CHRU de Fada N’Gourma dont la première pierre a été posée le 15 décembre 2026 ?",
+      "a": "D",
+      "e": "Le futur CHRU comptera 500 lits pour près de 81 milliards FCFA ; 169 lits, c’est la capacité de l’ancien CHR de Fada, ouvert en 1972.",
       "o": [
        "300 lits",
        "169 lits",
        "1 000 lits",
        "500 lits"
       ],
-      "a": "D",
-      "e": "Le futur CHRU comptera 500 lits pour près de 81 milliards FCFA ; 169 lits, c’est la capacité de l’ancien CHR de Fada, ouvert en 1972."
-     }
+      "q": "Quelle est la capacité du CHRU de Fada N’Gourma dont la première pierre a été posée le 15 décembre 2026 ?"
+     },
+     "t": "Le mardi 15 décembre 2026, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a posé la première pierre du Centre hospitalier universitaire régional (CHRU) de Fada N’Gourma (région du Goulmou) : 500 lits, près de 81 milliards FCFA financés pour l’essentiel sur ressources propres, travaux prévus sur 3 ans. C’est le premier des 9 CHRU (4 500 lits au total) décidés en Conseil des ministres le 20 novembre 2026."
     },
     {
      "h": "Ouagadougou : les mini-échangeurs de Yalgado et Kossodo rebaptisés",
-     "t": "Le mardi 15 décembre 2026, la commune de Ouagadougou, sous la présidence de Maurice Konaté, président de la délégation spéciale, a baptisé le mini-échangeur de Yalgado (près du CHU Yalgado-Ouédraogo) « Waortēnga » ; le même jour, le mini-échangeur de Kossodo a pris le nom de « Révolution progressiste populaire (RPP) ».",
      "q": "Quel nom a reçu le mini-échangeur de Yalgado le 15 décembre 2026 ? (Waortēnga)",
      "qcm": {
-      "q": "Quel nom le mini-échangeur de Kossodo à Ouagadougou a-t-il reçu le 15 décembre 2026 ?",
+      "a": "B",
+      "e": "Kossodo est devenu « RPP » ; « Waortēnga » est le nouveau nom du mini-échangeur de Yalgado, et les deux autres noms ont été donnés le 9 décembre 2026 aux échangeurs du Nord et de l’Ouest.",
       "o": [
        "Waortēnga",
        "Révolution progressiste populaire (RPP)",
        "Princesse Nabi Poaka Pabré",
        "Révolte du Bani-Volta Bona Kélé 1915-1916"
       ],
-      "a": "B",
-      "e": "Kossodo est devenu « RPP » ; « Waortēnga » est le nouveau nom du mini-échangeur de Yalgado, et les deux autres noms ont été donnés le 9 décembre 2026 aux échangeurs du Nord et de l’Ouest."
-     }
+      "q": "Quel nom le mini-échangeur de Kossodo à Ouagadougou a-t-il reçu le 15 décembre 2026 ?"
+     },
+     "t": "Le mardi 15 décembre 2026, la commune de Ouagadougou, sous la présidence de Maurice Konaté, président de la délégation spéciale, a baptisé le mini-échangeur de Yalgado (près du CHU Yalgado-Ouédraogo) « Waortēnga » ; le même jour, le mini-échangeur de Kossodo a pris le nom de « Révolution progressiste populaire (RPP) »."
     },
     {
      "h": "Mali : la 5e Semaine de la Justice est ouverte",
-     "t": "Le lundi 14 décembre 2026, au Centre international de conférences de Bamako (CICB), le ministre de la Justice et des Droits de l’Homme, Mamoudou Kassogué, a lancé la 5e édition de la Semaine de la Justice (du 14 au 19 décembre 2026), sur le thème « Le renouveau de la Justice, socle de la refondation de l’État ».",
      "q": "Qui est le ministre malien de la Justice qui a ouvert la 5e Semaine de la Justice le 14 décembre 2026 ? (Mamoudou Kassogué)",
      "qcm": {
-      "q": "Qui a lancé, le 14 décembre 2026 à Bamako, la 5e Semaine de la Justice au Mali ?",
+      "a": "C",
+      "e": "Mamoudou Kassogué est le ministre malien de la Justice ; Edasso Rodrigue Bayala est le ministre de la Justice du Burkina Faso.",
       "o": [
        "Assimi Goïta, président de la Transition",
        "Abdoulaye Diop, ministre des Affaires étrangères",
        "Mamoudou Kassogué, ministre de la Justice et des Droits de l’Homme",
        "Edasso Rodrigue Bayala, ministre de la Justice"
       ],
-      "a": "C",
-      "e": "Mamoudou Kassogué est le ministre malien de la Justice ; Edasso Rodrigue Bayala est le ministre de la Justice du Burkina Faso."
-     }
+      "q": "Qui a lancé, le 14 décembre 2026 à Bamako, la 5e Semaine de la Justice au Mali ?"
+     },
+     "t": "Le lundi 14 décembre 2026, au Centre international de conférences de Bamako (CICB), le ministre de la Justice et des Droits de l’Homme, Mamoudou Kassogué, a lancé la 5e édition de la Semaine de la Justice (du 14 au 19 décembre 2026), sur le thème « Le renouveau de la Justice, socle de la refondation de l’État »."
     },
     {
      "h": "Mali : plus de 106 milliards FCFA annoncés au forum de Bamako",
-     "t": "Selon Studio Tamani du lundi 14 décembre 2026, le Forum international de l’investissement tenu les 11 et 12 décembre 2026 à Bamako s’est soldé par plus de 106 milliards FCFA d’investissements annoncés, avec près de 5 000 participants.",
      "q": "Quel montant d’investissements a été annoncé au forum de l’investissement de Bamako des 11 et 12 décembre 2026 ? (plus de 106 milliards FCFA)",
      "qcm": {
-      "q": "Selon le bilan publié le 14 décembre 2026, combien d’investissements ont été annoncés au forum de l’investissement de Bamako (11-12 décembre 2026) ?",
+      "a": "A",
+      "e": "Le forum s’est achevé sur plus de 106 milliards FCFA d’investissements annoncés et près de 5 000 participants.",
       "o": [
        "Plus de 106 milliards FCFA",
        "Plus de 6 milliards FCFA",
        "Plus de 1 060 milliards FCFA",
        "Plus de 16 milliards FCFA"
       ],
-      "a": "A",
-      "e": "Le forum s’est achevé sur plus de 106 milliards FCFA d’investissements annoncés et près de 5 000 participants."
-     }
+      "q": "Selon le bilan publié le 14 décembre 2026, combien d’investissements ont été annoncés au forum de l’investissement de Bamako (11-12 décembre 2026) ?"
+     },
+     "t": "Selon Studio Tamani du lundi 14 décembre 2026, le Forum international de l’investissement tenu les 11 et 12 décembre 2026 à Bamako s’est soldé par plus de 106 milliards FCFA d’investissements annoncés, avec près de 5 000 participants."
     },
     {
      "h": "G20 : la « déclaration de Doral » adoptée à Miami",
-     "t": "Le mardi 15 décembre 2026, à l’issue du 21e sommet du G20 à Doral, près de Miami (États-Unis), les dirigeants ont adopté la « déclaration de Doral », centrée sur la croissance, l’allègement des réglementations, la sécurité énergétique et l’intelligence artificielle ; selon Al Jazeera, le Brésil a refusé de la signer. Les États-Unis passent la présidence du G20 au Royaume-Uni pour 2027.",
      "q": "Quel pays assure la présidence du G20 en 2027 ? (le Royaume-Uni)",
      "qcm": {
-      "q": "Quel pays succède aux États-Unis à la présidence du G20 en 2027 ?",
+      "a": "C",
+      "e": "La déclaration de Doral salue la présidence britannique du G20 en 2027 ; l’Inde (2023), le Brésil (2024) et l’Afrique du Sud (2025) l’ont exercée avant les États-Unis (2026).",
       "o": [
        "Afrique du Sud",
        "Brésil",
        "Royaume-Uni",
        "Inde"
       ],
-      "a": "C",
-      "e": "La déclaration de Doral salue la présidence britannique du G20 en 2027 ; l’Inde (2023), le Brésil (2024) et l’Afrique du Sud (2025) l’ont exercée avant les États-Unis (2026)."
-     }
+      "q": "Quel pays succède aux États-Unis à la présidence du G20 en 2027 ?"
+     },
+     "t": "Le mardi 15 décembre 2026, à l’issue du 21e sommet du G20 à Doral, près de Miami (États-Unis), les dirigeants ont adopté la « déclaration de Doral », centrée sur la croissance, l’allègement des réglementations, la sécurité énergétique et l’intelligence artificielle ; selon Al Jazeera, le Brésil a refusé de la signer. Les États-Unis passent la présidence du G20 au Royaume-Uni pour 2027."
     },
     {
      "h": "ONU : la Libye, cinq ans de blocage électoral",
-     "t": "Le mardi 15 décembre 2026, devant le Conseil de sécurité de l’ONU, la représentante spéciale du Secrétaire général pour la Libye, la Ghanéenne Hanna Serwaa Tetteh, a décrit cinq ans de blocage électoral et une économie qui se dégrade (inflation de 20 % en octobre 2026) ; 76 membres du Haut Conseil d’État soutiennent l’accord politique du 30 août 2026 conclu sous l’égide de l’ONU.",
      "q": "Quelle est la nationalité de Hanna Serwaa Tetteh, représentante spéciale de l’ONU pour la Libye ? (ghanéenne)",
      "qcm": {
-      "q": "Qui est la représentante spéciale du Secrétaire général de l’ONU pour la Libye, qui a fait le point devant le Conseil de sécurité le 15 décembre 2026 ?",
+      "a": "D",
+      "e": "La diplomate ghanéenne Hanna Serwaa Tetteh dirige la mission de l’ONU en Libye ; Ngozi Okonjo-Iweala dirige l’OMC et Navi Pillay a reçu le prix Nobel de la paix 2026.",
       "o": [
        "Navi Pillay",
        "Amina J. Mohammed",
        "Ngozi Okonjo-Iweala",
        "Hanna Serwaa Tetteh"
       ],
-      "a": "D",
-      "e": "La diplomate ghanéenne Hanna Serwaa Tetteh dirige la mission de l’ONU en Libye ; Ngozi Okonjo-Iweala dirige l’OMC et Navi Pillay a reçu le prix Nobel de la paix 2026."
-     }
+      "q": "Qui est la représentante spéciale du Secrétaire général de l’ONU pour la Libye, qui a fait le point devant le Conseil de sécurité le 15 décembre 2026 ?"
+     },
+     "t": "Le mardi 15 décembre 2026, devant le Conseil de sécurité de l’ONU, la représentante spéciale du Secrétaire général pour la Libye, la Ghanéenne Hanna Serwaa Tetteh, a décrit cinq ans de blocage électoral et une économie qui se dégrade (inflation de 20 % en octobre 2026) ; 76 membres du Haut Conseil d’État soutiennent l’accord politique du 30 août 2026 conclu sous l’égide de l’ONU."
     },
     {
      "h": "Somalie : Somali Airlines revole après 35 ans",
-     "t": "Le dimanche 13 décembre 2026, à l’aéroport international Aden Adde de Mogadiscio, le président Hassan Sheikh Mohamud a relancé la compagnie nationale Somali Airlines, fondée en 1964 et clouée au sol depuis 1991 (effondrement de l’État central) ; le premier vol a relié Mogadiscio à Nairobi (Kenya) avec 164 passagers.",
      "q": "En quelle année Somali Airlines avait-elle cessé de voler avant sa relance du 13 décembre 2026 ? (en 1991)",
      "qcm": {
-      "q": "Vers quelle ville Somali Airlines a-t-elle effectué son premier vol après sa relance, le 13 décembre 2026 ?",
+      "a": "B",
+      "e": "Le premier vol de la compagnie relancée a relié Mogadiscio à Nairobi, capitale du Kenya, avec 164 passagers à bord.",
       "o": [
        "Addis-Abeba",
        "Nairobi",
        "Dubaï",
        "Djibouti"
       ],
-      "a": "B",
-      "e": "Le premier vol de la compagnie relancée a relié Mogadiscio à Nairobi, capitale du Kenya, avec 164 passagers à bord."
-     }
+      "q": "Vers quelle ville Somali Airlines a-t-elle effectué son premier vol après sa relance, le 13 décembre 2026 ?"
+     },
+     "t": "Le dimanche 13 décembre 2026, à l’aéroport international Aden Adde de Mogadiscio, le président Hassan Sheikh Mohamud a relancé la compagnie nationale Somali Airlines, fondée en 1964 et clouée au sol depuis 1991 (effondrement de l’État central) ; le premier vol a relié Mogadiscio à Nairobi (Kenya) avec 164 passagers."
     },
     {
      "h": "Visas : 30,5 % des voyages intra-africains sans visa",
-     "t": "Selon la 11e édition de l’Indice d’ouverture des visas en Afrique, publiée par la Banque africaine de développement (BAD) et la Commission de l’Union africaine et lancée à Abidjan le 10 décembre 2026, 30,5 % des déplacements entre pays africains se font sans visa (28,2 % en 2025) ; le Togo rejoint le Bénin, la Gambie et le Rwanda en tête, ces quatre pays accordant l’entrée sans visa à tous les Africains.",
      "q": "Quel pays a rejoint le Bénin, la Gambie et le Rwanda en tête de l’Indice d’ouverture des visas en Afrique 2026 ? (le Togo)",
      "qcm": {
-      "q": "Parmi ces pays, lesquels figurent ex aequo en tête de l’Indice d’ouverture des visas en Afrique 2026 ?",
+      "a": "AC",
+      "e": "Le Bénin, la Gambie, le Rwanda et le Togo sont premiers ex aequo, tandis que l’Égypte et l’Érythrée font partie des six pays en recul.",
       "o": [
        "Bénin",
        "Égypte",
        "Togo",
        "Érythrée"
       ],
-      "a": "AC",
-      "e": "Le Bénin, la Gambie, le Rwanda et le Togo sont premiers ex aequo, tandis que l’Égypte et l’Érythrée font partie des six pays en recul."
-     }
+      "q": "Parmi ces pays, lesquels figurent ex aequo en tête de l’Indice d’ouverture des visas en Afrique 2026 ?"
+     },
+     "t": "Selon la 11e édition de l’Indice d’ouverture des visas en Afrique, publiée par la Banque africaine de développement (BAD) et la Commission de l’Union africaine et lancée à Abidjan le 10 décembre 2026, 30,5 % des déplacements entre pays africains se font sans visa (28,2 % en 2025) ; le Togo rejoint le Bénin, la Gambie et le Rwanda en tête, ces quatre pays accordant l’entrée sans visa à tous les Africains."
     },
     {
      "h": "Kazakhstan : 35 ans d’indépendance",
-     "t": "Ce mercredi 16 décembre 2026, le Kazakhstan célèbre le 35e anniversaire de son indépendance, proclamée le 16 décembre 1991 : il fut la dernière république soviétique à proclamer son indépendance avant la dissolution de l’URSS. Sa capitale est Astana.",
      "q": "Quand le Kazakhstan a-t-il proclamé son indépendance ? (le 16 décembre 1991)",
      "qcm": {
-      "q": "Quelle est la capitale du Kazakhstan, qui fête le 16 décembre 2026 ses 35 ans d’indépendance ?",
+      "a": "A",
+      "e": "Astana est la capitale du Kazakhstan ; Almaty en est l’ancienne capitale, Bichkek est la capitale du Kirghizistan et Tachkent celle de l’Ouzbékistan.",
       "o": [
        "Astana",
        "Almaty",
        "Bichkek",
        "Tachkent"
       ],
-      "a": "A",
-      "e": "Astana est la capitale du Kazakhstan ; Almaty en est l’ancienne capitale, Bichkek est la capitale du Kirghizistan et Tachkent celle de l’Ouzbékistan."
-     }
+      "q": "Quelle est la capitale du Kazakhstan, qui fête le 16 décembre 2026 ses 35 ans d’indépendance ?"
+     },
+     "t": "Ce mercredi 16 décembre 2026, le Kazakhstan célèbre le 35e anniversaire de son indépendance, proclamée le 16 décembre 1991 : il fut la dernière république soviétique à proclamer son indépendance avant la dissolution de l’URSS. Sa capitale est Astana."
     }
    ]
   },
@@ -2073,157 +2208,6 @@
       "q": "Le 3 décembre 2026, la France a signé une déclaration conjointe sur la « dissuasion avancée » avec un pays dirigé par Mette Frederiksen. Lequel ?"
      },
      "t": "Le 3 décembre 2026, le président français Emmanuel Macron et la Première ministre danoise Mette Frederiksen ont adopté une déclaration conjointe fixant un cadre de coopération franco-danoise en matière de « dissuasion avancée », concept présenté par Emmanuel Macron le 2 mars 2026 à l’Île Longue ; la coopération est dite complémentaire de la mission nucléaire de l’OTAN."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "label": "3 décembre 2026",
-   "title": "Parenté à plaisanterie à l’UNESCO, Hakimi à nouveau sacré et mort de Warren Buffett",
-   "items": [
-    {
-     "h": "La parenté à plaisanterie inscrite à l’UNESCO",
-     "q": "Dans quelle ville s’est tenue la session de l’UNESCO qui a inscrit la parenté à plaisanterie de l’AES le 2 décembre 2026 ? (Xiamen, en Chine)",
-     "qcm": {
-      "a": "ACD",
-      "e": "L’élément inscrit s’intitule « Pratiques et expressions de la parenté et de l’alliance à plaisanterie au Niger, au Mali et au Burkina Faso », les trois pays de l’AES.",
-      "o": [
-       "Le Burkina Faso",
-       "Le Sénégal",
-       "Le Niger",
-       "Le Mali"
-      ],
-      "q": "Quels pays portent l’élément « parenté et alliance à plaisanterie » inscrit au patrimoine culturel immatériel de l’humanité le 2 décembre 2026 ?"
-     },
-     "t": "Le mercredi 2 décembre 2026, à Xiamen (Chine), la 21e session du Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel de l’UNESCO a inscrit les « Pratiques et expressions de la parenté et de l’alliance à plaisanterie au Niger, au Mali et au Burkina Faso » sur la liste du patrimoine culturel immatériel de l’humanité. L’attestation a été remise au ministre burkinabè de la Culture, Pingdwendé Gilbert Ouédraogo, par Nayef Al-Fayez, sous-directeur général de l’UNESCO pour la culture."
-    },
-    {
-     "h": "11-Décembre : le Premier ministre lance les conférences",
-     "q": "Quelle opération liée à la Confédération est prévue le 10 décembre 2026 dans le programme du 11-Décembre ? (La délivrance de cartes d’identité AES)",
-     "qcm": {
-      "a": "C",
-      "e": "Le 11-Décembre 2026 est présenté comme le 66e anniversaire de l’indépendance (le 65e l’était en 2025) ; la date du 11 décembre rappelle la proclamation de la République, le 11 décembre 1958.",
-      "o": [
-       "Le 64e",
-       "Le 65e",
-       "Le 66e",
-       "Le 68e"
-      ],
-      "q": "Le 11-Décembre 2026 est célébré au Burkina Faso comme le combien-ième anniversaire de l’indépendance ?"
-     },
-     "t": "Le mercredi 2 décembre 2026, le Premier ministre Rimtalba Jean Emmanuel Ouédraogo a lancé les conférences publiques du 11-Décembre, célébré cette année comme le 66e anniversaire de l’indépendance. Au programme : cross populaire et méga-aérobic le 8 décembre, consultations médicales gratuites et délivrance de cartes d’identité AES le 10 décembre, puis grande parade militaire et paramilitaire le 11 décembre sur l’avenue Pascal-Zagré à Ouagadougou."
-    },
-    {
-     "h": "Mali : nouveau DG pour la SOREM",
-     "q": "Qui préside le Conseil des ministres du Mali, tenu le 2 décembre 2026 au palais de Koulouba ? (Le général d’armée Assimi Goïta, président de la Transition)",
-     "qcm": {
-      "a": "B",
-      "e": "Cheick Ahmadou Tidiane Ba a été nommé au titre du ministère des Mines ; Birama Coulibaly est le secrétaire général du Gouvernement malien.",
-      "o": [
-       "Birama Coulibaly",
-       "Cheick Ahmadou Tidiane Ba",
-       "Amadou Sy Savane",
-       "Assa Badiallo Touré"
-      ],
-      "q": "Qui a été nommé directeur général de la Société de recherche et d’exploitation des ressources minérales du Mali le 2 décembre 2026 ?"
-     },
-     "t": "Le mercredi 2 décembre 2026, le Conseil des ministres présidé au palais de Koulouba par le général d’armée Assimi Goïta a nommé Cheick Ahmadou Tidiane Ba directeur général de la Société de recherche et d’exploitation des ressources minérales du Mali (SOREM). Il a aussi annoncé la rentrée judiciaire du 3 décembre 2026, sur le thème de la justice et des autorités coutumières et religieuses face au terrorisme dans l’espace AES."
-    },
-    {
-     "h": "UEMOA : trois filières pour l’intégration régionale",
-     "q": "Dans quelle ville se trouve le siège de la Commission de l’UEMOA ? (Ouagadougou)",
-     "qcm": {
-      "a": "BCD",
-      "e": "Les trois filières prioritaires présentées sont le riz, le coton-textile et le phosphate-engrais ; le cacao n’en fait pas partie.",
-      "o": [
-       "Le cacao-chocolat",
-       "Le riz",
-       "Le phosphate-engrais",
-       "Le coton-textile"
-      ],
-      "q": "Quelles filières la Commission de l’UEMOA a-t-elle présentées aux partenaires techniques et financiers le 1er décembre 2026 ?"
-     },
-     "t": "Le mardi 1er décembre 2026 à Ouagadougou, siège de l’institution, la Commission de l’UEMOA, présidée par Abdoulaye Diop, a rencontré les partenaires techniques et financiers pour bâtir des chaînes de valeur régionales compétitives dans trois filières : le riz, le coton-textile et le phosphate-engrais."
-    },
-    {
-     "h": "CAF Awards : Achraf Hakimi conserve son titre",
-     "q": "Qui a été élue joueuse africaine de l’année aux CAF Awards 2026 ? (La Malawite Temwa Chawinga)",
-     "qcm": {
-      "a": "D",
-      "e": "Le Marocain Achraf Hakimi (PSG) a conservé le titre qu’il avait remporté en 2025 à Rabat.",
-      "o": [
-       "Sadio Mané",
-       "Brahim Díaz",
-       "Pape Gueye",
-       "Achraf Hakimi"
-      ],
-      "q": "Qui a été désigné joueur africain de l’année aux CAF Awards 2026, le 2 décembre à Lagos ?"
-     },
-     "t": "Le mercredi 2 décembre 2026 à Lagos (Nigeria), le Marocain Achraf Hakimi (Paris Saint-Germain) a été sacré joueur africain de l’année pour la deuxième fois consécutive, devant les Sénégalais Sadio Mané et Pape Gueye. La Malawite Temwa Chawinga (Kansas City Current) a été élue joueuse de l’année et l’Ivoirien Yan Diomandé (Real Madrid) meilleur jeune ; le Maroc a remporté sept distinctions."
-    },
-    {
-     "h": "Mort de Warren Buffett, « l’Oracle d’Omaha »",
-     "q": "Quel était le surnom de l’investisseur Warren Buffett, mort le 1er décembre 2026 ? (L’Oracle d’Omaha)",
-     "qcm": {
-      "a": "A",
-      "e": "Warren Buffett a bâti Berkshire Hathaway, dont Greg Abel est devenu directeur général en janvier 2026.",
-      "o": [
-       "Berkshire Hathaway",
-       "BlackRock",
-       "Vanguard",
-       "Goldman Sachs"
-      ],
-      "q": "Quel conglomérat Warren Buffett, décédé le 1er décembre 2026, a-t-il dirigé pendant six décennies ?"
-     },
-     "t": "L’investisseur américain Warren Buffett, surnommé « l’Oracle d’Omaha », est mort le mardi 1er décembre 2026 à l’âge de 96 ans, a annoncé Berkshire Hathaway, le conglomérat qu’il a dirigé pendant six décennies. Greg Abel lui avait succédé comme directeur général en janvier 2026, et son fils Howard Buffett comme président du conseil en septembre 2026."
-    },
-    {
-     "h": "ONU : Espinosa se retire de la course",
-     "q": "Quand s’achève le mandat du secrétaire général de l’ONU António Guterres ? (Le 31 décembre 2026)",
-     "qcm": {
-      "a": "B",
-      "e": "Le Conseil de sécurité recommande un candidat avec au moins 9 voix sur 15 et sans veto ; l’Assemblée générale le nomme ensuite.",
-      "o": [
-       "5",
-       "9",
-       "10",
-       "15"
-      ],
-      "q": "Combien de voix favorables sur 15, sans veto d’un membre permanent, faut-il au Conseil de sécurité pour recommander un candidat au poste de secrétaire général de l’ONU ?"
-     },
-     "t": "Selon les dépêches du 2 décembre 2026, l’Équatorienne María Fernanda Espinosa, ancienne présidente de l’Assemblée générale de l’ONU, s’est retirée de la course au poste de secrétaire général, le Conseil de sécurité peinant à départager les candidats, parmi lesquels la Costaricienne Rebeca Grynspan et l’Émirienne Lana Nusseibeh. Le mandat d’António Guterres s’achève le 31 décembre 2026."
-    },
-    {
-     "h": "Gambie : Ousman Sonko condamné à perpétuité en Suisse",
-     "q": "À quelle peine Ousman Sonko a-t-il été condamné en appel en Suisse le 1er décembre 2026 ? (La réclusion à perpétuité)",
-     "qcm": {
-      "a": "C",
-      "e": "La compétence universelle permet à un État de juger les crimes les plus graves, comme les crimes contre l’humanité, quel que soit le lieu où ils ont été commis.",
-      "o": [
-       "L’immunité de juridiction",
-       "Le principe de territorialité",
-       "La compétence universelle",
-       "La double incrimination"
-      ],
-      "q": "Quel principe a permis à la Suisse de juger l’ex-ministre gambien Ousman Sonko pour des crimes commis en Gambie ?"
-     },
-     "t": "Le mardi 1er décembre 2026, la justice suisse a condamné en appel l’ancien ministre gambien de l’Intérieur Ousman Sonko à la réclusion à perpétuité pour crimes contre l’humanité commis sous le régime de Yahya Jammeh. En première instance, en mai 2024, le Tribunal pénal fédéral suisse l’avait condamné à 20 ans de prison."
-    },
-    {
-     "h": "Guinée-Bissau : les dirigeants de la transition éligibles",
-     "q": "Quel article de la Charte de transition de Guinée-Bissau a été supprimé le 30 novembre 2026 ? (L’article 23)",
-     "qcm": {
-      "a": "D",
-      "e": "C’est le Conseil national de transition (CNT), organe législatif de la transition, qui a voté la révision rendant éligibles le président et le Premier ministre.",
-      "o": [
-       "La Cour suprême",
-       "La Commission de la CEDEAO",
-       "L’Assemblée nationale populaire",
-       "Le Conseil national de transition"
-      ],
-      "q": "Quel organe a approuvé, le 30 novembre 2026, la révision de la Charte de transition de Guinée-Bissau ?"
-     },
-     "t": "Le 30 novembre 2026, le Conseil national de transition (CNT) de Guinée-Bissau, qui compte 65 membres, a approuvé une révision de la Charte de transition supprimant l’article 23, qui interdisait au président et au Premier ministre de la transition d’être candidats. Le président de la transition, le général Horta N’Tam, devient ainsi éligible ; l’Union africaine a appelé les autorités à reconsidérer le calendrier électoral."
     }
    ]
   }
